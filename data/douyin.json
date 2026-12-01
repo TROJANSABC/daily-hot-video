@@ -1,16 +1,16 @@
 {
   "id": "douyin",
   "name": "抖音",
-  "updatedAt": "2026-11-30T17:33:55+08:00",
+  "updatedAt": "2026-12-02T01:07:16+08:00",
   "status": "ok",
   "items": [
     {
       "rank": 1,
-      "title": "金正恩将访华",
-      "hot": 11111908,
+      "title": "U17世界杯国少2:4塞尔维亚",
+      "hot": 12129196,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=p4lyqW1QaOu1uYUpA2ghr1P1Czo%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912%3A4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooLOFBawQIA0divAritzkZVEwPO9PA4YNwX9I~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=p3eFs5m5EviKucWrT%2FG1X150dfU%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -20,38 +20,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796000535,
-        "group_id": "6643896504182379790",
-        "hot_value": 11111908,
+        "event_time": 1796092726,
+        "group_id": "7713166949166290226",
+        "hot_value": 12129196,
         "hotlist_param": "{\"version\":1}",
         "label": 3,
         "position": 1,
         "related_words": null,
-        "sentence_id": "2771692",
-        "sentence_tag": 3001,
-        "video_count": 9,
-        "word": "金正恩将访华",
+        "sentence_id": "2773713",
+        "sentence_tag": 5000,
+        "video_count": 13,
+        "word": "U17世界杯国少2:4塞尔维亚",
         "word_cover": {
-          "uri": "tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz",
+          "uri": "tos-cn-p-0015/ooLOFBawQIA0divAritzkZVEwPO9PA4YNwX9I",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=p4lyqW1QaOu1uYUpA2ghr1P1Czo%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=m1t%2BBo%2FaHu58dhuUeewFRmf7xXg%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o8e8BAfFA2sIlE41jmNiiWjhIBKPmDjMhgByAz~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=eibeZL94eQ4z2tJprhAheUcCpOM%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooLOFBawQIA0divAritzkZVEwPO9PA4YNwX9I~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=p3eFs5m5EviKucWrT%2FG1X150dfU%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ooLOFBawQIA0divAritzkZVEwPO9PA4YNwX9I~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=z5e%2FP6hsKK65odQbEoCPfMHFnHE%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/ooLOFBawQIA0divAritzkZVEwPO9PA4YNwX9I~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=C%2BSzLPkZQR2Vp4Td8V8TUHQZQG4%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "金正恩将访华",
-      "category": "其他"
+      "summary": "U17世界杯国少2:4负塞尔维亚",
+      "category": "体育"
     },
     {
       "rank": 2,
-      "title": "中国男篮致歉",
-      "hot": 11102498,
+      "title": "“中餐”申遗成功",
+      "hot": 11706677,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2GacIBuABrPXTTVP7b%2F3uDeCBK0%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F",
+      "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=7MbkVWQU92Pr8iwfxmBiMrOPFZM%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -61,79 +61,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795995371,
-        "group_id": "6760163579325863181",
-        "hot_value": 11102498,
+        "event_time": 1796107615,
+        "group_id": "7712425388996613426",
+        "hot_value": 11706677,
         "hotlist_param": "{\"version\":1}",
         "label": 3,
         "position": 2,
         "related_words": null,
-        "sentence_id": "2771628",
-        "sentence_tag": 5000,
-        "video_count": 13,
-        "word": "中国男篮致歉",
+        "sentence_id": "2774271",
+        "sentence_tag": 20002,
+        "video_count": 15,
+        "word": "“中餐”申遗成功",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw",
+          "uri": "tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2GacIBuABrPXTTVP7b%2F3uDeCBK0%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=gOVSvZKN8aUb%2B59NtsGLrVNGJWo%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooJKEBfDoIkz9CrAqaV4YDKLZBeAJEXNFFYaQw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Y7ta6EeUT4MU9s%2BHtiAO8gtf6tc%3D&from=3218412987"
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=7MbkVWQU92Pr8iwfxmBiMrOPFZM%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=VqzvWkhO2hDou1dR1Qm8ed0U5PQ%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oglAADMNzIAZmuYCSHkJNfBJQgE4fBDArIP9KF~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=peILEobp6qlseqBdLKEnLysI1fY%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "中国男篮就失利致歉",
-      "category": "体育"
-    },
-    {
-      "rank": 3,
-      "title": "同奏长三角一体化澎湃的时代交响",
-      "hot": 11036432,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%90%8C%E5%A5%8F%E9%95%BF%E4%B8%89%E8%A7%92%E4%B8%80%E4%BD%93%E5%8C%96%E6%BE%8E%E6%B9%83%E7%9A%84%E6%97%B6%E4%BB%A3%E4%BA%A4%E5%93%8D",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=KowWDbX8J%2F64ZZX9ZzG0w6OIZh0%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1796022555,
-        "group_id": "7712839432889668879",
-        "hot_value": 11036432,
-        "hotlist_param": "{\"version\":1}",
-        "label": 1,
-        "position": 3,
-        "related_words": null,
-        "sentence_id": "2772476",
-        "sentence_tag": 3001,
-        "video_count": 1,
-        "word": "同奏长三角一体化澎湃的时代交响",
-        "word_cover": {
-          "uri": "tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay",
-          "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=KowWDbX8J%2F64ZZX9ZzG0w6OIZh0%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yehCJHEtipO7ZlVeospvhmXLCUs%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oweUrAetA0cIrBQ1ymCiihQhIB5PP6GMigB0Ay~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=j8pGU6UlEpB4PbKhRJKspJOithk%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "长三角一体化奏响时代交响",
+      "summary": "中餐申遗成功",
       "category": "社会民生"
     },
     {
-      "rank": 4,
-      "title": "巴基斯坦航天员顺利出舱",
-      "hot": 11014637,
+      "rank": 3,
+      "title": "发展智能经济新形态新趋势",
+      "hot": 11145843,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=zW3Uj196JYlICtoln7avKUgwgr4%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Ip5eNTkaRToieZ5X9h4UEkgo%2Blw%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -143,38 +102,79 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795993489,
-        "group_id": "7712447726915966259",
-        "hot_value": 11014637,
+        "event_time": 1796129337,
+        "group_id": "7713671335055037730",
+        "hot_value": 11145843,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 3,
+        "related_words": null,
+        "sentence_id": "2775172",
+        "sentence_tag": 7000,
+        "video_count": 1,
+        "word": "发展智能经济新形态新趋势",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff",
+          "url_list": [
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Ip5eNTkaRToieZ5X9h4UEkgo%2Blw%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=t7FGHmFHdhjWCZauEjFKrI6C7BU%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMiorAQ5oPDEgJAyQAIAB7qOSDFs9DXEcxQ0ff~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=dbr0yf3AcW5G8nZZ3ukkuvhgXPg%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "发展智能经济新形态新趋势",
+      "category": "科技"
+    },
+    {
+      "rank": 4,
+      "title": "亚冠北京国安0:1拉查武里",
+      "hot": 11131236,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890%3A1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/o44XSaiPNQ75EAAlFwKIA8gAAAw1IkuDiBvyP~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=pUzs5At3SelVLpoCGn5un6Z5Y1s%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796124681,
+        "group_id": "7713589797784737083",
+        "hot_value": 11131236,
         "hotlist_param": "{\"version\":1}",
         "label": 3,
         "position": 4,
         "related_words": null,
-        "sentence_id": "2771608",
-        "sentence_tag": 6000,
-        "video_count": 7,
-        "word": "巴基斯坦航天员顺利出舱",
+        "sentence_id": "2775024",
+        "sentence_tag": 5002,
+        "video_count": 3,
+        "word": "亚冠北京国安0:1拉查武里",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1",
+          "uri": "tos-cn-i-0813c001/o44XSaiPNQ75EAAlFwKIA8gAAAw1IkuDiBvyP",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=zW3Uj196JYlICtoln7avKUgwgr4%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=hd4LKgSXCuHUOR6G%2BbfPFHKqeFg%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oADBDHtAAK2Dwgn1Eie9P5fzADAFMrErgQyQA1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=iC%2BM70Zlz5KM74GV7a8Ki%2FTuvZI%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/o44XSaiPNQ75EAAlFwKIA8gAAAw1IkuDiBvyP~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=pUzs5At3SelVLpoCGn5un6Z5Y1s%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/o44XSaiPNQ75EAAlFwKIA8gAAAw1IkuDiBvyP~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wqrAf9znV%2F%2F7xudIijqInoqlYC8%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/o44XSaiPNQ75EAAlFwKIA8gAAAw1IkuDiBvyP~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=fqpH4jjyk5XtHYCJ7uGccpTxWm8%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "巴基斯坦航天员顺利出舱",
-      "category": "科技"
+      "summary": "亚冠北京国安0:1负拉查武里",
+      "category": "体育"
     },
     {
       "rank": 5,
-      "title": "贾冰冷面复刻",
-      "hot": 10428166,
+      "title": "让世界见识到中餐的厉害",
+      "hot": 10285100,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E5%A4%8D%E5%88%BB",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUPaSMU6sF5ZqnDTiiZvwIEl1ZOg6aAByAPWx~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=l0gsZDcPQhc%2BzJp2yFxdKWS3WJI%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0iIIDYfsERIhzAeulh1hJinP3aBbcgAAk0oNB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ZJU%2FrR2cCmaMkyl8ACH3PuTrfJA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -184,38 +184,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795945954,
-        "group_id": "7589253877720257818",
-        "hot_value": 10428166,
+        "event_time": 1796095104,
+        "group_id": "7701333253136110858",
+        "hot_value": 10285100,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 8,
         "position": 5,
         "related_words": null,
-        "sentence_id": "2771177",
+        "sentence_id": "2773822",
         "sentence_tag": 9000,
-        "video_count": 3,
-        "word": "贾冰冷面复刻",
+        "video_count": 4,
+        "word": "让世界见识到中餐的厉害",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oUPaSMU6sF5ZqnDTiiZvwIEl1ZOg6aAByAPWx",
+          "uri": "tos-cn-p-0015/o0iIIDYfsERIhzAeulh1hJinP3aBbcgAAk0oNB",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUPaSMU6sF5ZqnDTiiZvwIEl1ZOg6aAByAPWx~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=l0gsZDcPQhc%2BzJp2yFxdKWS3WJI%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUPaSMU6sF5ZqnDTiiZvwIEl1ZOg6aAByAPWx~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=VbfgQgYSAXaXtgh%2BNKhCXeZKJVE%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUPaSMU6sF5ZqnDTiiZvwIEl1ZOg6aAByAPWx~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yMX3BCcuiaIClR85s%2BGkCvfrCgQ%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0iIIDYfsERIhzAeulh1hJinP3aBbcgAAk0oNB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ZJU%2FrR2cCmaMkyl8ACH3PuTrfJA%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/o0iIIDYfsERIhzAeulh1hJinP3aBbcgAAk0oNB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=%2FwrayZTsmwML94DYHIeg82fZQx0%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0iIIDYfsERIhzAeulh1hJinP3aBbcgAAk0oNB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=v7vBMAceMcj8NIlkpeoEPLeWzdw%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "贾冰复刻冷面造型",
-      "category": "娱乐"
+      "summary": "让世界见识中餐的厉害",
+      "category": "生活"
     },
     {
       "rank": 6,
-      "title": "神舟二十三号返回全记录",
-      "hot": 10418427,
+      "title": "2026旅行最快乐瞬间",
+      "hot": 9810136,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMM5TIiCrQGy04BAiTPwauaBpAEDJIWvaIPc3~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=hJHweHLPTiFxILz063TVnO9y80c%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=I6ASVdDy7JU%2BQ0uScYTq9rRwlCk%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -225,38 +225,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795999658,
-        "group_id": "7087074985999488268",
-        "hot_value": 10418427,
+        "event_time": 1796112251,
+        "group_id": "7710480497575449919",
+        "hot_value": 9810136,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
+        "label": 0,
         "position": 6,
         "related_words": null,
-        "sentence_id": "2771672",
-        "sentence_tag": 6000,
-        "video_count": 8,
-        "word": "神舟二十三号返回全记录",
+        "sentence_id": "2774462",
+        "sentence_tag": 10000,
+        "video_count": 7,
+        "word": "2026旅行最快乐瞬间",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oMM5TIiCrQGy04BAiTPwauaBpAEDJIWvaIPc3",
+          "uri": "tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMM5TIiCrQGy04BAiTPwauaBpAEDJIWvaIPc3~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=hJHweHLPTiFxILz063TVnO9y80c%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMM5TIiCrQGy04BAiTPwauaBpAEDJIWvaIPc3~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2BKL1vEsPw0veWiCC%2FyNa15USTHQ%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oMM5TIiCrQGy04BAiTPwauaBpAEDJIWvaIPc3~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=zKO6yXSpFSqB7HWBSvtsZnPJD5I%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=I6ASVdDy7JU%2BQ0uScYTq9rRwlCk%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=7Wf9ZGo7C2WJiASXHV87y203hlQ%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oknAVfjOQw29DPuICmxEAUBoNEDFEoqyriYeFY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=t1i1ZgL96JTqxqvix%2BYLlUdcFno%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "神舟二十三号返回全程记录",
-      "category": "科技"
+      "summary": "2026旅行最快乐瞬间",
+      "category": "生活"
     },
     {
       "rank": 7,
-      "title": "桑托斯压哨上篮绝杀快船",
-      "hot": 9198152,
+      "title": "被泉州提线木偶戏惊艳到了",
+      "hot": 8296391,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%A1%91%E6%89%98%E6%96%AF%E5%8E%8B%E5%93%A8%E4%B8%8A%E7%AF%AE%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0gM0QhQG4ojeE6zAIeOAeHjTLfchsCDKyy26Z~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=w9mUQm%2BHQvErvqhCFJK38GuoeH0%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oA1gDYNGAByIrAie5AiIc5cCqhAigwfIkHYBii~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=gm48uETPKzJgEtUMxk6HqNpXnr0%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -266,38 +266,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796011362,
-        "group_id": "7711979411936318770",
-        "hot_value": 9198152,
+        "event_time": 1796091141,
+        "group_id": "7713208129873253668",
+        "hot_value": 8296391,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 7,
         "related_words": null,
-        "sentence_id": "2772087",
-        "sentence_tag": 5000,
-        "video_count": 3,
-        "word": "桑托斯压哨上篮绝杀快船",
+        "sentence_id": "2773646",
+        "sentence_tag": 20002,
+        "video_count": 2,
+        "word": "被泉州提线木偶戏惊艳到了",
         "word_cover": {
-          "uri": "tos-cn-p-0015/o0gM0QhQG4ojeE6zAIeOAeHjTLfchsCDKyy26Z",
+          "uri": "tos-cn-p-0015/oA1gDYNGAByIrAie5AiIc5cCqhAigwfIkHYBii",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0gM0QhQG4ojeE6zAIeOAeHjTLfchsCDKyy26Z~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=w9mUQm%2BHQvErvqhCFJK38GuoeH0%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0gM0QhQG4ojeE6zAIeOAeHjTLfchsCDKyy26Z~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=f91t%2F2N3Nf%2Blg2N9hcSvoGShaNk%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o0gM0QhQG4ojeE6zAIeOAeHjTLfchsCDKyy26Z~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2B0QFJLlvBYLwpT2Sbt7ZSPf6wzk%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oA1gDYNGAByIrAie5AiIc5cCqhAigwfIkHYBii~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=gm48uETPKzJgEtUMxk6HqNpXnr0%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oA1gDYNGAByIrAie5AiIc5cCqhAigwfIkHYBii~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J4KgElHw%2F6sooRRoegGK7vqUY8s%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oA1gDYNGAByIrAie5AiIc5cCqhAigwfIkHYBii~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=i%2FW4782bUkBYwfTtGX%2FhqyZs4CI%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "桑托斯压哨绝杀快船",
-      "category": "体育"
+      "summary": "泉州提线木偶戏惊艳众人",
+      "category": "其他"
     },
     {
       "rank": 8,
-      "title": "神舟二十三号返回任务圆满成功",
-      "hot": 9189673,
+      "title": "固体草莓奶茶挖着吃好上头",
+      "hot": 8213599,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osBMyNABIBvhREiB4feqAS0AuXTrlg3tApAoi1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=7fnv1v1IXQWNFPtnfEjRVrUnxLU%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/ocOggDDJfQrlFY4tIDfB9AYFP5UoDgA1AEAmuQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=TV5VjEmqVi%2FgYGvbAUWJj6miLrM%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -307,38 +307,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795993454,
-        "group_id": "7595832239796475179",
-        "hot_value": 9189673,
+        "event_time": 1796101714,
+        "group_id": "7711241647891944755",
+        "hot_value": 8213599,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 8,
         "related_words": null,
-        "sentence_id": "2771607",
-        "sentence_tag": 6000,
-        "video_count": 15,
-        "word": "神舟二十三号返回任务圆满成功",
+        "sentence_id": "2774047",
+        "sentence_tag": 9000,
+        "video_count": 3,
+        "word": "固体草莓奶茶挖着吃好上头",
         "word_cover": {
-          "uri": "tos-cn-p-0015/osBMyNABIBvhREiB4feqAS0AuXTrlg3tApAoi1",
+          "uri": "tos-cn-p-0015/ocOggDDJfQrlFY4tIDfB9AYFP5UoDgA1AEAmuQ",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osBMyNABIBvhREiB4feqAS0AuXTrlg3tApAoi1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=7fnv1v1IXQWNFPtnfEjRVrUnxLU%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/osBMyNABIBvhREiB4feqAS0AuXTrlg3tApAoi1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yP3SLQmuYfx8qtG8DhNmyCMqFls%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/osBMyNABIBvhREiB4feqAS0AuXTrlg3tApAoi1~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=diN4N1ICETfCbf6OM4TknenDQ%2BI%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ocOggDDJfQrlFY4tIDfB9AYFP5UoDgA1AEAmuQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=TV5VjEmqVi%2FgYGvbAUWJj6miLrM%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ocOggDDJfQrlFY4tIDfB9AYFP5UoDgA1AEAmuQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=f5e%2FAseDJv2rOonLo%2BkGvfNyBKM%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocOggDDJfQrlFY4tIDfB9AYFP5UoDgA1AEAmuQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=p0qOHWFrjd9XM4ZQd15q1nuqyQ4%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "神舟二十三号返回任务圆满成功",
-      "category": "科技"
+      "summary": "固体草莓奶茶挖着吃上头",
+      "category": "生活"
     },
     {
       "rank": 9,
-      "title": "大宋舞王丝滑摇",
-      "hot": 9179357,
+      "title": "金正恩抵达北京",
+      "hot": 8198612,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%8B%E8%88%9E%E7%8E%8B%E4%B8%9D%E6%BB%91%E6%91%87",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYt7rEQiTED8wdARIucABXpL4nFZ9CYEFGgZff~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=dRmINCQLnjMsVcjUOLeBVya%2BWQ8%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooLhBf8PAiqNIaZU5C1giBYOIgezAP9w0AkSvn~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Mt47WGgmDehnvCdAMFuyE3CZtGA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -348,38 +348,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796005611,
-        "group_id": "7712508929141462281",
-        "hot_value": 9179357,
+        "event_time": 1796105617,
+        "group_id": "6579891422671934724",
+        "hot_value": 8198612,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
+        "label": 0,
         "position": 9,
         "related_words": null,
-        "sentence_id": "2771867",
-        "sentence_tag": 10000,
-        "video_count": 3,
-        "word": "大宋舞王丝滑摇",
+        "sentence_id": "2774189",
+        "sentence_tag": 3001,
+        "video_count": 15,
+        "word": "金正恩抵达北京",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oYt7rEQiTED8wdARIucABXpL4nFZ9CYEFGgZff",
+          "uri": "tos-cn-p-0015/ooLhBf8PAiqNIaZU5C1giBYOIgezAP9w0AkSvn",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYt7rEQiTED8wdARIucABXpL4nFZ9CYEFGgZff~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=dRmINCQLnjMsVcjUOLeBVya%2BWQ8%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYt7rEQiTED8wdARIucABXpL4nFZ9CYEFGgZff~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=S677TBHb5AIpD8CK0z6tTmjO6O0%3D&from=3218412987",
-            "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYt7rEQiTED8wdARIucABXpL4nFZ9CYEFGgZff~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8jf%2FihCLG4zEFBzxW5nvIQp%2FNW4%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooLhBf8PAiqNIaZU5C1giBYOIgezAP9w0AkSvn~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Mt47WGgmDehnvCdAMFuyE3CZtGA%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/ooLhBf8PAiqNIaZU5C1giBYOIgezAP9w0AkSvn~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=sGd0XUkDnTAr3UbMQooajH4t180%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/ooLhBf8PAiqNIaZU5C1giBYOIgezAP9w0AkSvn~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=9svSK80oJXqUvGFr%2BwaYEla9cu8%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "大宋舞王丝滑摇走红",
-      "category": "娱乐"
+      "summary": "金正恩抵达北京",
+      "category": "其他"
     },
     {
       "rank": 10,
-      "title": "向鹏黄友政确认加盟德甲联赛",
-      "hot": 9174300,
+      "title": "上海地铁回应计次票无法激活",
+      "hot": 7900053,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%90%91%E9%B9%8F%E9%BB%84%E5%8F%8B%E6%94%BF%E7%A1%AE%E8%AE%A4%E5%8A%A0%E7%9B%9F%E5%BE%B7%E7%94%B2%E8%81%94%E8%B5%9B",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUlDFCs5LAe9Vo6MEBIrEfA4evDwrIArLEW9w6~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=CvzXM9vkf3GqzwLpZudVSGzVePw%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E5%9B%9E%E5%BA%94%E8%AE%A1%E6%AC%A1%E7%A5%A8%E6%97%A0%E6%B3%95%E6%BF%80%E6%B4%BB",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/os84JECGMQ8jeOfxAWXEaR7b3C89WfBQQrA6BH~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=oC3YYOdAu%2Bdd8tbWaTvM4uwqkjA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -389,38 +389,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795998104,
-        "group_id": "7712455424029332763",
-        "hot_value": 9174300,
+        "event_time": 1796089642,
+        "group_id": "7713699030203045130",
+        "hot_value": 7900053,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 10,
         "related_words": null,
-        "sentence_id": "2771656",
-        "sentence_tag": 5000,
-        "video_count": 7,
-        "word": "向鹏黄友政确认加盟德甲联赛",
+        "sentence_id": "2773578",
+        "sentence_tag": 23000,
+        "video_count": 6,
+        "word": "上海地铁回应计次票无法激活",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oUlDFCs5LAe9Vo6MEBIrEfA4evDwrIArLEW9w6",
+          "uri": "tos-cn-p-0015/os84JECGMQ8jeOfxAWXEaR7b3C89WfBQQrA6BH",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUlDFCs5LAe9Vo6MEBIrEfA4evDwrIArLEW9w6~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=CvzXM9vkf3GqzwLpZudVSGzVePw%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUlDFCs5LAe9Vo6MEBIrEfA4evDwrIArLEW9w6~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0oDuDGmQnSSso3ROyBeRdsrB5Sk%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUlDFCs5LAe9Vo6MEBIrEfA4evDwrIArLEW9w6~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=tMfDurROxzQPd1V9%2FEy3L%2FKux3Q%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/os84JECGMQ8jeOfxAWXEaR7b3C89WfBQQrA6BH~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=oC3YYOdAu%2Bdd8tbWaTvM4uwqkjA%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/os84JECGMQ8jeOfxAWXEaR7b3C89WfBQQrA6BH~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Ft3okg2QvoEQw0LbFhpu0fYan64%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/os84JECGMQ8jeOfxAWXEaR7b3C89WfBQQrA6BH~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=%2Bg0muFaNZlLp%2FuiuHdEYDXs7Vwg%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "向鹏黄友政加盟德甲联赛",
-      "category": "体育"
+      "summary": "上海地铁回应计次票无法激活",
+      "category": "社会民生"
     },
     {
       "rank": 11,
-      "title": "阿森纳2:2曼城",
-      "hot": 9081727,
+      "title": "12月必跳的丁程鑫舞蹈挑战",
+      "hot": 7814824,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B32%3A2%E6%9B%BC%E5%9F%8E",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oosY9GgvrQCEAIA7yBDFyYSEQODFv9AADgfeRP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ADJZO3xMtCbvNVNHK9%2F0kooArQM%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/12%E6%9C%88%E5%BF%85%E8%B7%B3%E7%9A%84%E4%B8%81%E7%A8%8B%E9%91%AB%E8%88%9E%E8%B9%88%E6%8C%91%E6%88%98",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oM0HwgBAPE0WiBBAlgYFBIrOQIvCa3b2vuim6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=cX3fEsY4js8mnpyEhBM%2Fl%2FUJwEw%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -430,38 +430,40 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796000282,
-        "group_id": "6850790403956823307",
-        "hot_value": 9081727,
+        "event_time": 1796123294,
+        "group_id": "7712914314239235355",
+        "hot_value": 7814824,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 9,
         "position": 11,
         "related_words": null,
-        "sentence_id": "2771689",
-        "sentence_tag": 5000,
-        "video_count": 4,
-        "word": "阿森纳2:2曼城",
+        "sentence_id": "2774978",
+        "sentence_tag": 1001,
+        "video_count": 6,
+        "word": "12月必跳的丁程鑫舞蹈挑战",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oosY9GgvrQCEAIA7yBDFyYSEQODFv9AADgfeRP",
+          "uri": "tos-cn-p-0015/oM0HwgBAPE0WiBBAlgYFBIrOQIvCa3b2vuim6",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oosY9GgvrQCEAIA7yBDFyYSEQODFv9AADgfeRP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ADJZO3xMtCbvNVNHK9%2F0kooArQM%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oosY9GgvrQCEAIA7yBDFyYSEQODFv9AADgfeRP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=XOir%2FNU%2FNbBngaG%2Fc10WicZZeG0%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oosY9GgvrQCEAIA7yBDFyYSEQODFv9AADgfeRP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=h8HRjs4ZMbei9gfe9URSEAyDChk%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oM0HwgBAPE0WiBBAlgYFBIrOQIvCa3b2vuim6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=cX3fEsY4js8mnpyEhBM%2Fl%2FUJwEw%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oM0HwgBAPE0WiBBAlgYFBIrOQIvCa3b2vuim6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=06VHxFap9Ue%2FdYVAxK65tIslQSY%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oM0HwgBAPE0WiBBAlgYFBIrOQIvCa3b2vuim6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wFRVicbnvCneMdO4lLBKUXS5GqQ%3D&from=3218412987"
           ]
         },
-        "word_sub_board": null,
+        "word_sub_board": [
+          3
+        ],
         "word_type": 1
       },
-      "summary": "阿森纳2:2战平曼城",
-      "category": "体育"
+      "summary": "12月必跳丁程鑫舞蹈挑战",
+      "category": "娱乐"
     },
     {
       "rank": 12,
-      "title": "中国男篮加时不敌黎巴嫩",
-      "hot": 9050527,
+      "title": "XLG官宣ZmjjKK加入",
+      "hot": 7806961,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0i9tzIIx0CKMqBYBwfGiNAnBeE0znkNENCr3A~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=SSpwSD82Yb5E4%2FdIiqPOX3TYCDI%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-dy/28276c6bdf4a4220a364f4316f69bdd3~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J5XQ0swln5y5oICINoSrek8qPOE%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -471,38 +473,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795993681,
-        "group_id": "6983896942322455838",
-        "hot_value": 9050527,
+        "event_time": 1796098759,
+        "group_id": "7708661437962523958",
+        "hot_value": 7806961,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 12,
         "related_words": null,
-        "sentence_id": "2771611",
-        "sentence_tag": 5000,
-        "video_count": 13,
-        "word": "中国男篮加时不敌黎巴嫩",
+        "sentence_id": "2773945",
+        "sentence_tag": 12000,
+        "video_count": 4,
+        "word": "XLG官宣ZmjjKK加入",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/o0i9tzIIx0CKMqBYBwfGiNAnBeE0znkNENCr3A",
+          "uri": "tos-cn-i-dy/28276c6bdf4a4220a364f4316f69bdd3",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0i9tzIIx0CKMqBYBwfGiNAnBeE0znkNENCr3A~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=SSpwSD82Yb5E4%2FdIiqPOX3TYCDI%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0i9tzIIx0CKMqBYBwfGiNAnBeE0znkNENCr3A~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Ysvgo%2F9%2BZXpZYuTCMLpQG7civaw%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0i9tzIIx0CKMqBYBwfGiNAnBeE0znkNENCr3A~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=4CT9CGqPPV68bVSkki4QelSwFBU%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-i-dy/28276c6bdf4a4220a364f4316f69bdd3~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J5XQ0swln5y5oICINoSrek8qPOE%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-i-dy/28276c6bdf4a4220a364f4316f69bdd3~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=cFODsQUh7amcLo1bFgHsoY1CX1M%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/28276c6bdf4a4220a364f4316f69bdd3~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Wnf9yfI8FTiTRePeTTstqVVzFo4%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "中国男篮加时惜败黎巴嫩",
+      "summary": "XLG官宣ZmjjKK加入",
       "category": "体育"
     },
     {
       "rank": 13,
-      "title": "谣言扰人心 正道定前程",
-      "hot": 9026779,
+      "title": "天赐杯子默队战胜TCG",
+      "hot": 7759737,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%B0%A3%E8%A8%80%E6%89%B0%E4%BA%BA%E5%BF%83%20%E6%AD%A3%E9%81%93%E5%AE%9A%E5%89%8D%E7%A8%8B",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oEeZCfAQIxGAGG0LcuCY4WxQPL7B7BDmQKSJeP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=4Q7nJVOD5i61i66kdO%2B6N4Rllk4%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEL7IuD9WAnceoD9ATgFrDqPEfwYrNEB2EFtNA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=OLOp8oqerVK7esR1UV2jg36%2BHgY%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -512,38 +514,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796007030,
-        "group_id": "7664233647700071723",
-        "hot_value": 9026779,
+        "event_time": 1796126590,
+        "group_id": "7713265900406068534",
+        "hot_value": 7759737,
         "hotlist_param": "{\"version\":1}",
-        "label": 16,
+        "label": 1,
         "position": 13,
         "related_words": null,
-        "sentence_id": "2771922",
-        "sentence_tag": 4003,
-        "video_count": 1,
-        "word": "谣言扰人心 正道定前程",
+        "sentence_id": "2775087",
+        "sentence_tag": 12000,
+        "video_count": 2,
+        "word": "天赐杯子默队战胜TCG",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oEeZCfAQIxGAGG0LcuCY4WxQPL7B7BDmQKSJeP",
+          "uri": "tos-cn-p-0015/oEL7IuD9WAnceoD9ATgFrDqPEfwYrNEB2EFtNA",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oEeZCfAQIxGAGG0LcuCY4WxQPL7B7BDmQKSJeP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=4Q7nJVOD5i61i66kdO%2B6N4Rllk4%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oEeZCfAQIxGAGG0LcuCY4WxQPL7B7BDmQKSJeP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=cYvqd4Zx%2FllwgaK1vAOJoFczSf0%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEeZCfAQIxGAGG0LcuCY4WxQPL7B7BDmQKSJeP~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=vSoEzIyGBXjNTfof2p1n5X7t4O4%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEL7IuD9WAnceoD9ATgFrDqPEfwYrNEB2EFtNA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=OLOp8oqerVK7esR1UV2jg36%2BHgY%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oEL7IuD9WAnceoD9ATgFrDqPEfwYrNEB2EFtNA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=9%2BE%2FXjkZEOSuYXY%2Fat2k%2FOooaz8%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oEL7IuD9WAnceoD9ATgFrDqPEfwYrNEB2EFtNA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qirEr2lvP3GU0%2BpLDlUz0G17OyE%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "辟谣正人心 正道定前程",
-      "category": "社会民生"
+      "summary": "天赐杯子默队战胜TCG",
+      "category": "体育"
     },
     {
       "rank": 14,
-      "title": "简约的秋冬韩系松弛风look",
-      "hot": 9001966,
+      "title": "丁俊晖击败卡特进16强",
+      "hot": 7753012,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogBiqhzKA7AEwByJiApyPaLiAkIMPCPPAAuwj~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Gun7xUrqkfb9HdfN%2Fh%2FAApq3H2c%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYwAiAE2Qw7ia3yB2I9wc2t3IvXPNBFJWYW3i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wc8sSGploo%2F1rvMq1qNKnjCtKN4%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -553,38 +555,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796006034,
-        "group_id": "7712865828207662378",
-        "hot_value": 9001966,
+        "event_time": 1796079851,
+        "group_id": "7713608227174667535",
+        "hot_value": 7753012,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 14,
         "related_words": null,
-        "sentence_id": "2771884",
-        "sentence_tag": 16000,
-        "video_count": 3,
-        "word": "简约的秋冬韩系松弛风look",
+        "sentence_id": "2773420",
+        "sentence_tag": 5000,
+        "video_count": 13,
+        "word": "丁俊晖击败卡特进16强",
         "word_cover": {
-          "uri": "tos-cn-i-0813c000-ce/ogBiqhzKA7AEwByJiApyPaLiAkIMPCPPAAuwj",
+          "uri": "tos-cn-p-0015/oYwAiAE2Qw7ia3yB2I9wc2t3IvXPNBFJWYW3i",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogBiqhzKA7AEwByJiApyPaLiAkIMPCPPAAuwj~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Gun7xUrqkfb9HdfN%2Fh%2FAApq3H2c%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogBiqhzKA7AEwByJiApyPaLiAkIMPCPPAAuwj~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=IzPAGFSJSAaXp9%2FO9O6D1m5uTDM%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/ogBiqhzKA7AEwByJiApyPaLiAkIMPCPPAAuwj~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=lREG09ZdsuE7OCtfMnfG5dVJ%2FW4%3D&from=3218412987"
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYwAiAE2Qw7ia3yB2I9wc2t3IvXPNBFJWYW3i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wc8sSGploo%2F1rvMq1qNKnjCtKN4%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oYwAiAE2Qw7ia3yB2I9wc2t3IvXPNBFJWYW3i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=L7HTnK9I3ma0%2FdIYgaOlceP5p4Y%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYwAiAE2Qw7ia3yB2I9wc2t3IvXPNBFJWYW3i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=LcKDyLvnAAlQWBQSuQC2EMaHel8%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "秋冬韩系松弛风穿搭",
-      "category": "生活"
+      "summary": "丁俊晖击败卡特进16强",
+      "category": "体育"
     },
     {
       "rank": 15,
-      "title": "孙志洋任武汉市委书记",
-      "hot": 8965040,
+      "title": "浦项铁人2:1上海海港",
+      "hot": 7746876,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%AD%99%E5%BF%97%E6%B4%8B%E4%BB%BB%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oI3F8BCWQm7GQemQefwdZQc2WyAzODhvGIEAAB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=UOkz%2F5boctW%2B8p%2FLMc3Fu12daGE%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%B5%A6%E9%A1%B9%E9%93%81%E4%BA%BA2%3A1%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF",
+      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oMIBOFWZWCioBfDRIfkTrECAE8tQhH6e6E1A7s~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=CMsJOE0bziF9o06Bh%2FoTuCuOZtw%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -594,38 +596,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796008621,
-        "group_id": "7710887156601148699",
-        "hot_value": 8965040,
+        "event_time": 1796126916,
+        "group_id": "7712866183053923642",
+        "hot_value": 7746876,
         "hotlist_param": "{\"version\":1}",
         "label": 0,
         "position": 15,
         "related_words": null,
-        "sentence_id": "2771998",
-        "sentence_tag": 3001,
+        "sentence_id": "2775099",
+        "sentence_tag": 5000,
         "video_count": 1,
-        "word": "孙志洋任武汉市委书记",
+        "word": "浦项铁人2:1上海海港",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oI3F8BCWQm7GQemQefwdZQc2WyAzODhvGIEAAB",
+          "uri": "tos-cn-p-0015/oMIBOFWZWCioBfDRIfkTrECAE8tQhH6e6E1A7s",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oI3F8BCWQm7GQemQefwdZQc2WyAzODhvGIEAAB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=UOkz%2F5boctW%2B8p%2FLMc3Fu12daGE%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oI3F8BCWQm7GQemQefwdZQc2WyAzODhvGIEAAB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=wzQICbXxTVZOPq%2B0L%2BOU3dTo49w%3D&from=3218412987",
-            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oI3F8BCWQm7GQemQefwdZQc2WyAzODhvGIEAAB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=pSzwqWQKazGRrldiirz8LrXCPaI%3D&from=3218412987"
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oMIBOFWZWCioBfDRIfkTrECAE8tQhH6e6E1A7s~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=CMsJOE0bziF9o06Bh%2FoTuCuOZtw%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMIBOFWZWCioBfDRIfkTrECAE8tQhH6e6E1A7s~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=yR0XoxgnSzXl%2BJFY%2FY4yMXVS5A0%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMIBOFWZWCioBfDRIfkTrECAE8tQhH6e6E1A7s~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=yheWn0KfrA%2BYsieu%2B72sfo5ADbg%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "孙志洋任武汉市委书记",
-      "category": "社会民生"
+      "summary": "浦项铁人2:1胜上海海港",
+      "category": "体育"
     },
     {
       "rank": 16,
-      "title": "王楚钦孙颖莎2:1胜印度组合",
-      "hot": 8896637,
+      "title": "虞书欣云初令切换狠人主母人格",
+      "hot": 7738659,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2%3A1%E8%83%9C%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIsYBraNEeZCAFrgbACQXgAQIE0DBuDpAQIf9o~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=UL7eejpnlVkA%2FbnFut210rRWvn8%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%91%E5%88%9D%E4%BB%A4%E5%88%87%E6%8D%A2%E7%8B%A0%E4%BA%BA%E4%B8%BB%E6%AF%8D%E4%BA%BA%E6%A0%BC",
+      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4pOI1Fo2enghvBOEHDAI5Du9RrwjBIAToEOfZ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=XwMULKrMKg4LzhFLuu0JLvelbig%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -635,38 +637,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795957144,
-        "group_id": "7712730152749143332",
-        "hot_value": 8896637,
+        "event_time": 1796116868,
+        "group_id": "7713590478549456143",
+        "hot_value": 7738659,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 8,
         "position": 16,
         "related_words": null,
-        "sentence_id": "2771442",
-        "sentence_tag": 5000,
-        "video_count": 6,
-        "word": "王楚钦孙颖莎2:1胜印度组合",
+        "sentence_id": "2774687",
+        "sentence_tag": 2002,
+        "video_count": 1,
+        "word": "虞书欣云初令切换狠人主母人格",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oIsYBraNEeZCAFrgbACQXgAQIE0DBuDpAQIf9o",
+          "uri": "tos-cn-p-0015c000-ce/o4pOI1Fo2enghvBOEHDAI5Du9RrwjBIAToEOfZ",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIsYBraNEeZCAFrgbACQXgAQIE0DBuDpAQIf9o~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=UL7eejpnlVkA%2FbnFut210rRWvn8%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oIsYBraNEeZCAFrgbACQXgAQIE0DBuDpAQIf9o~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=e0IUDFWvTBFfoRzGgSDQ22Ibw3Q%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oIsYBraNEeZCAFrgbACQXgAQIE0DBuDpAQIf9o~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=at3j37mo%2Bwb4O7CxSUPLKMyHNxo%3D&from=3218412987"
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4pOI1Fo2enghvBOEHDAI5Du9RrwjBIAToEOfZ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=XwMULKrMKg4LzhFLuu0JLvelbig%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4pOI1Fo2enghvBOEHDAI5Du9RrwjBIAToEOfZ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=NT4RkmwaRJDfi5PfMM8nNPsPM6s%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4pOI1Fo2enghvBOEHDAI5Du9RrwjBIAToEOfZ~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wfK97%2FlxF5d%2B7PIS4mjrTHd0Klw%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "王楚钦孙颖莎2:1胜印度组合",
-      "category": "体育"
+      "summary": "虞书欣云初令切换狠人主母人格",
+      "category": "娱乐"
     },
     {
       "rank": 17,
-      "title": "航天员出舱为什么要抬着走",
-      "hot": 8892106,
+      "title": "云初令定档",
+      "hot": 7736116,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%8A%AC%E7%9D%80%E8%B5%B0",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/okQRZr7ALBP9Zg9TwQQAIFEA6fDNBDDJcfcw9N~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=pxwflSDpPJFn6zydpzdZhSx%2FUFg%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocQIwAhIBpXKEu1iTixkAFi3OB9if1AkeCBSso~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=lZwXJ%2B1TmaZC%2B4So0%2BNLdYjfJS8%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -676,38 +678,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796020507,
-        "group_id": "6972754668276585769",
-        "hot_value": 8892106,
+        "event_time": 1796092938,
+        "group_id": "7530580226784613642",
+        "hot_value": 7736116,
         "hotlist_param": "{\"version\":1}",
-        "label": 1,
+        "label": 8,
         "position": 17,
         "related_words": null,
-        "sentence_id": "2772386",
-        "sentence_tag": 20001,
-        "video_count": 1,
-        "word": "航天员出舱为什么要抬着走",
+        "sentence_id": "2773726",
+        "sentence_tag": 2002,
+        "video_count": 3,
+        "word": "云初令定档",
         "word_cover": {
-          "uri": "tos-cn-p-0015/okQRZr7ALBP9Zg9TwQQAIFEA6fDNBDDJcfcw9N",
+          "uri": "tos-cn-p-0015c000-ce/ocQIwAhIBpXKEu1iTixkAFi3OB9if1AkeCBSso",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/okQRZr7ALBP9Zg9TwQQAIFEA6fDNBDDJcfcw9N~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=pxwflSDpPJFn6zydpzdZhSx%2FUFg%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/okQRZr7ALBP9Zg9TwQQAIFEA6fDNBDDJcfcw9N~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=wuizCrejTBuEN%2FVy9mTyRu5XJkA%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/okQRZr7ALBP9Zg9TwQQAIFEA6fDNBDDJcfcw9N~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=KAxVGch%2Bg5i2%2FHfUI2NA8l7%2BlGo%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocQIwAhIBpXKEu1iTixkAFi3OB9if1AkeCBSso~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=lZwXJ%2B1TmaZC%2B4So0%2BNLdYjfJS8%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocQIwAhIBpXKEu1iTixkAFi3OB9if1AkeCBSso~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=%2FA6G%2BDFcwtSSVxhFi%2FHQk8l8NaQ%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ocQIwAhIBpXKEu1iTixkAFi3OB9if1AkeCBSso~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=VYiB70YFpdhwkpROSiqCHAY20LU%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "航天员出舱为何要抬着走",
-      "category": "科技"
+      "summary": "云初令定档",
+      "category": "娱乐"
     },
     {
       "rank": 18,
-      "title": "航天员张志远顺利出舱",
-      "hot": 8808458,
+      "title": "在日中国留学生将人推下站台致死",
+      "hot": 7732723,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%BC%A0%E5%BF%97%E8%BF%9C%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4whprbUfABRBMDbAO6MTfIgVF9JKDWnSDEIAQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=qAvYjNPhIKuzURWbofGoYEVjL4M%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%9C%A8%E6%97%A5%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E4%BA%BA%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E8%87%B4%E6%AD%BB",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ocNBDGCAciVD8cuzJfU9sAf7AnAFOLErgQ2Q8P~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=iwrQTcpbMR2rgBChXv1mcQRViyo%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -717,38 +719,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795993564,
-        "group_id": "7712794754292307242",
-        "hot_value": 8808458,
+        "event_time": 1796092504,
+        "group_id": "7713236769738872083",
+        "hot_value": 7732723,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
+        "label": 17,
         "position": 18,
         "related_words": null,
-        "sentence_id": "2771609",
-        "sentence_tag": 6000,
-        "video_count": 8,
-        "word": "航天员张志远顺利出舱",
+        "sentence_id": "2773706",
+        "sentence_tag": 4003,
+        "video_count": 3,
+        "word": "在日中国留学生将人推下站台致死",
         "word_cover": {
-          "uri": "tos-cn-p-0015/o4whprbUfABRBMDbAO6MTfIgVF9JKDWnSDEIAQ",
+          "uri": "tos-cn-p-0015/ocNBDGCAciVD8cuzJfU9sAf7AnAFOLErgQ2Q8P",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4whprbUfABRBMDbAO6MTfIgVF9JKDWnSDEIAQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=qAvYjNPhIKuzURWbofGoYEVjL4M%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o4whprbUfABRBMDbAO6MTfIgVF9JKDWnSDEIAQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=KOwbFaaBPYMIaqtInh7Iwa07uAI%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/o4whprbUfABRBMDbAO6MTfIgVF9JKDWnSDEIAQ~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=fCTMPmGWcALLOjhTACCT1cATLBI%3D&from=3218412987"
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ocNBDGCAciVD8cuzJfU9sAf7AnAFOLErgQ2Q8P~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=iwrQTcpbMR2rgBChXv1mcQRViyo%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocNBDGCAciVD8cuzJfU9sAf7AnAFOLErgQ2Q8P~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=IKBPb8gebgwQp86dtnpsGVF87bE%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/ocNBDGCAciVD8cuzJfU9sAf7AnAFOLErgQ2Q8P~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=VfVCi8QxtGsedVjdjQ%2FOXq2LGQg%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "航天员张志远顺利出舱",
-      "category": "科技"
+      "summary": "在日中国留学生推人下站台致死",
+      "category": "社会民生"
     },
     {
       "rank": 19,
-      "title": "阿图什杯阿克苏益民队夺冠",
-      "hot": 8757574,
+      "title": "雪化作泪滴",
+      "hot": 7718935,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%98%BF%E5%9B%BE%E4%BB%80%E6%9D%AF%E9%98%BF%E5%85%8B%E8%8B%8F%E7%9B%8A%E6%B0%91%E9%98%9F%E5%A4%BA%E5%86%A0",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oUigFgSrDA2EAifFiycBU9GBCTMfIAQoAVbgIB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=sSVeL32KZJ290T3iFWS2lfMV1JE%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E9%9B%AA%E5%8C%96%E4%BD%9C%E6%B3%AA%E6%BB%B4",
+      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYjIjVaWcOJzQiivQOVBwxOBOgnMPKIo2IAA6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=cjFZv%2Bq1zFLFqZdGvRITaz31WvA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -758,38 +760,40 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795959536,
-        "group_id": "7709348196833744163",
-        "hot_value": 8757574,
+        "event_time": 1796122035,
+        "group_id": "7581504855039218982",
+        "hot_value": 7718935,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 17,
         "position": 19,
         "related_words": null,
-        "sentence_id": "2771483",
-        "sentence_tag": 5000,
-        "video_count": 5,
-        "word": "阿图什杯阿克苏益民队夺冠",
+        "sentence_id": "2774934",
+        "sentence_tag": 1002,
+        "video_count": 10,
+        "word": "雪化作泪滴",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oUigFgSrDA2EAifFiycBU9GBCTMfIAQoAVbgIB",
+          "uri": "tos-cn-p-0015/oYjIjVaWcOJzQiivQOVBwxOBOgnMPKIo2IAA6",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oUigFgSrDA2EAifFiycBU9GBCTMfIAQoAVbgIB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=sSVeL32KZJ290T3iFWS2lfMV1JE%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oUigFgSrDA2EAifFiycBU9GBCTMfIAQoAVbgIB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ejlY3MsXoUiLex5Hk6T3K8Ru4k8%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oUigFgSrDA2EAifFiycBU9GBCTMfIAQoAVbgIB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=bn9mFCRsNwaqVjoJV%2F%2BNlSh%2F4s8%3D&from=3218412987"
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYjIjVaWcOJzQiivQOVBwxOBOgnMPKIo2IAA6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=cjFZv%2Bq1zFLFqZdGvRITaz31WvA%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYjIjVaWcOJzQiivQOVBwxOBOgnMPKIo2IAA6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=R6CpwN8%2BVDK1QCxVJI2uLc54AXI%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYjIjVaWcOJzQiivQOVBwxOBOgnMPKIo2IAA6~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Ps%2FoZUWQTCfcsa%2FaD5zoVbBRjgA%3D&from=3218412987"
           ]
         },
-        "word_sub_board": null,
+        "word_sub_board": [
+          3
+        ],
         "word_type": 1
       },
-      "summary": "阿图什杯阿克苏益民队夺冠",
-      "category": "体育"
+      "summary": "雪化作泪滴",
+      "category": "其他"
     },
     {
       "rank": 20,
-      "title": "马刺大胜凯尔特人",
-      "hot": 8501747,
+      "title": "我做表情你配音挑战",
+      "hot": 7714255,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E5%A4%A7%E8%83%9C%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogdgdWuhAfsAL8Dr9bqBAX50zEIlIBFMK0ODfD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0EVFjmldYwthN2ydJfZAbZeXpQ0%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%88%91%E5%81%9A%E8%A1%A8%E6%83%85%E4%BD%A0%E9%85%8D%E9%9F%B3%E6%8C%91%E6%88%98",
+      "cover": "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUthsIw2PAGRADikicTENO26MPAaBXRmVBFL7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=h72AUuIiQhMg61%2Fm7dg%2BYqW1nAI%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -799,38 +803,40 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795997403,
-        "group_id": "6862343356735821069",
-        "hot_value": 8501747,
+        "event_time": 1796131908,
+        "group_id": "7413072680465519922",
+        "hot_value": 7714255,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 9,
         "position": 20,
         "related_words": null,
-        "sentence_id": "2771643",
-        "sentence_tag": 5000,
-        "video_count": 7,
-        "word": "马刺大胜凯尔特人",
+        "sentence_id": "2775226",
+        "sentence_tag": 1001,
+        "video_count": 1,
+        "word": "我做表情你配音挑战",
         "word_cover": {
-          "uri": "tos-cn-p-0015/ogdgdWuhAfsAL8Dr9bqBAX50zEIlIBFMK0ODfD",
+          "uri": "tos-cn-p-0015c000-ce/oUthsIw2PAGRADikicTENO26MPAaBXRmVBFL7",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogdgdWuhAfsAL8Dr9bqBAX50zEIlIBFMK0ODfD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0EVFjmldYwthN2ydJfZAbZeXpQ0%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ogdgdWuhAfsAL8Dr9bqBAX50zEIlIBFMK0ODfD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=y8YlJz16gukoujExgytCOLTGv%2B0%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ogdgdWuhAfsAL8Dr9bqBAX50zEIlIBFMK0ODfD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=7ChPa1wSZhTz8gy5n2QL50vvfio%3D&from=3218412987"
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUthsIw2PAGRADikicTENO26MPAaBXRmVBFL7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=h72AUuIiQhMg61%2Fm7dg%2BYqW1nAI%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUthsIw2PAGRADikicTENO26MPAaBXRmVBFL7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=E9Kf0sVr9krUTExFk6YGFh6mcTY%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oUthsIw2PAGRADikicTENO26MPAaBXRmVBFL7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ceLYJTG9JTrD%2BKJcglJR33t0Mxo%3D&from=3218412987"
           ]
         },
-        "word_sub_board": null,
+        "word_sub_board": [
+          3
+        ],
         "word_type": 1
       },
-      "summary": "马刺大胜凯尔特人",
-      "category": "体育"
+      "summary": "我做表情你配音挑战",
+      "category": "娱乐"
     },
     {
       "rank": 21,
-      "title": "潮汕的年味儿已进入倒计时",
-      "hot": 8274095,
+      "title": "十万狂花入梦来大结局",
+      "hot": 7705115,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%BD%AE%E6%B1%95%E7%9A%84%E5%B9%B4%E5%91%B3%E5%84%BF%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%80%92%E8%AE%A1%E6%97%B6",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/okB1P6RkzBYwiAhwBVcMP0EBiAwiaINuQIw8X~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=w5PuQvQMTlIBpWXTw%2FYR7ykIRfA%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o471I4aTaPhWJIopAhAYiScIzBBivwaMXlQwI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ht%2FamaCVnoWVNIWo2aoVrHxYe0I%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -840,38 +846,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796003379,
-        "group_id": "7712837985917834559",
-        "hot_value": 8274095,
+        "event_time": 1796106837,
+        "group_id": "7392178908831880460",
+        "hot_value": 7705115,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
+        "label": 5,
         "position": 21,
         "related_words": null,
-        "sentence_id": "2771778",
-        "sentence_tag": 20002,
+        "sentence_id": "2774233",
+        "sentence_tag": 2002,
         "video_count": 3,
-        "word": "潮汕的年味儿已进入倒计时",
+        "word": "十万狂花入梦来大结局",
         "word_cover": {
-          "uri": "tos-cn-p-0015/okB1P6RkzBYwiAhwBVcMP0EBiAwiaINuQIw8X",
+          "uri": "tos-cn-p-0015/o471I4aTaPhWJIopAhAYiScIzBBivwaMXlQwI",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/okB1P6RkzBYwiAhwBVcMP0EBiAwiaINuQIw8X~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=w5PuQvQMTlIBpWXTw%2FYR7ykIRfA%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/okB1P6RkzBYwiAhwBVcMP0EBiAwiaINuQIw8X~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=FMXlxeQ%2Fysbau3smd7wOzA%2BC2PU%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/okB1P6RkzBYwiAhwBVcMP0EBiAwiaINuQIw8X~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=qaQ5zveayzriFcoVifhved7rQPg%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o471I4aTaPhWJIopAhAYiScIzBBivwaMXlQwI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ht%2FamaCVnoWVNIWo2aoVrHxYe0I%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o471I4aTaPhWJIopAhAYiScIzBBivwaMXlQwI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KRaJggirD9Bg0FPro6HPf%2BY4X38%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o471I4aTaPhWJIopAhAYiScIzBBivwaMXlQwI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ZpNKVbiPRZPAjkm80%2FFmpVGKmEI%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "潮汕年味渐浓进入倒计时",
-      "category": "生活"
+      "summary": "《十万狂花入梦来》迎来大结局",
+      "category": "娱乐"
     },
     {
       "rank": 22,
-      "title": "薯塔至今还没人比我切得长",
-      "hot": 8036909,
+      "title": "谁能召唤雷神之锤",
+      "hot": 7704949,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%96%AF%E5%A1%94%E8%87%B3%E4%BB%8A%E8%BF%98%E6%B2%A1%E4%BA%BA%E6%AF%94%E6%88%91%E5%88%87%E5%BE%97%E9%95%BF",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oM1MNJKDjBpERAie9AGIJp8AwhAugnfMV8PBin~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=BiH9tuBq%2F6X8yAJO1%2FkaY10i7Jc%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E8%B0%81%E8%83%BD%E5%8F%AC%E5%94%A4%E9%9B%B7%E7%A5%9E%E4%B9%8B%E9%94%A4",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oIEgN1RAVBo7Cge81BIA8iiA4HBBqhBFmvJeMD~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KPKfupLYyPjm4RStSHObQML7g28%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -881,23 +887,23 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796018738,
-        "group_id": "7712971677952529683",
-        "hot_value": 8036909,
+        "event_time": 1796107819,
+        "group_id": "6928388301180327175",
+        "hot_value": 7704949,
         "hotlist_param": "{\"version\":1}",
         "label": 9,
         "position": 22,
         "related_words": null,
-        "sentence_id": "2772328",
-        "sentence_tag": 1003,
-        "video_count": 10,
-        "word": "薯塔至今还没人比我切得长",
+        "sentence_id": "2774282",
+        "sentence_tag": 1001,
+        "video_count": 6,
+        "word": "谁能召唤雷神之锤",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oM1MNJKDjBpERAie9AGIJp8AwhAugnfMV8PBin",
+          "uri": "tos-cn-p-0015/oIEgN1RAVBo7Cge81BIA8iiA4HBBqhBFmvJeMD",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oM1MNJKDjBpERAie9AGIJp8AwhAugnfMV8PBin~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=BiH9tuBq%2F6X8yAJO1%2FkaY10i7Jc%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oM1MNJKDjBpERAie9AGIJp8AwhAugnfMV8PBin~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=f6DWeKqyMGFMNczdcglSc0X3%2B2o%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oM1MNJKDjBpERAie9AGIJp8AwhAugnfMV8PBin~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=C3N9Et%2FSewAbFikNta%2B5zDeqUsA%3D&from=3218412987"
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oIEgN1RAVBo7Cge81BIA8iiA4HBBqhBFmvJeMD~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KPKfupLYyPjm4RStSHObQML7g28%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oIEgN1RAVBo7Cge81BIA8iiA4HBBqhBFmvJeMD~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=VGxNAdzPAzBMKNNx8%2BDpV2lyH7E%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIEgN1RAVBo7Cge81BIA8iiA4HBBqhBFmvJeMD~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KMO3KVMRhvLIX7ycKH9XQo%2FCk%2FY%3D&from=3218412987"
           ]
         },
         "word_sub_board": [
@@ -905,16 +911,16 @@
         ],
         "word_type": 1
       },
-      "summary": "网友晒薯塔切得超长引热议",
-      "category": "生活"
+      "summary": "网友热议谁能召唤雷神之锤",
+      "category": "其他"
     },
     {
       "rank": 23,
-      "title": "摄影师拍到神舟返回绝美画面",
-      "hot": 7903278,
+      "title": "此刻的生活好多修罗场",
+      "hot": 7702054,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2",
-      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/ooEDR59AQAAfbQIMQrfghAaFDBFVYpDDKXTZTr~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=I1ja3PnZOGqALILeu0aAb3TN1ng%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A5%BD%E5%A4%9A%E4%BF%AE%E7%BD%97%E5%9C%BA",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooQnAQh8FKphifB7vqHWPIXOweqMuQgJAh3f4D~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J0g%2B7Ijxra14NPErINpythTPGQU%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -924,120 +930,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796000642,
-        "group_id": "7713063254147634432",
-        "hot_value": 7903278,
-        "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 23,
-        "related_words": null,
-        "sentence_id": "2771693",
-        "sentence_tag": 6000,
-        "video_count": 4,
-        "word": "摄影师拍到神舟返回绝美画面",
-        "word_cover": {
-          "uri": "tos-cn-p-0015/ooEDR59AQAAfbQIMQrfghAaFDBFVYpDDKXTZTr",
-          "url_list": [
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/ooEDR59AQAAfbQIMQrfghAaFDBFVYpDDKXTZTr~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=I1ja3PnZOGqALILeu0aAb3TN1ng%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ooEDR59AQAAfbQIMQrfghAaFDBFVYpDDKXTZTr~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=81zJaqOq%2FtfdsypIim3xGdrf6kA%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ooEDR59AQAAfbQIMQrfghAaFDBFVYpDDKXTZTr~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=xtVzc5U0CMM7xB78aWVyxcoA%2FzY%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "摄影师拍到神舟返回绝美画面",
-      "category": "科技"
-    },
-    {
-      "rank": 24,
-      "title": "黎家盈称祖国是最坚实的靠山",
-      "hot": 7842955,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%A7%B0%E7%A5%96%E5%9B%BD%E6%98%AF%E6%9C%80%E5%9D%9A%E5%AE%9E%E7%9A%84%E9%9D%A0%E5%B1%B1",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0WBfIQGAnfCVsbLe9W7BLAHgpZizGgbVdTgSG~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8a%2F0leh1lUrMgeDkNiamojhsTfE%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795993996,
-        "group_id": "7712638290025059603",
-        "hot_value": 7842955,
-        "hotlist_param": "{\"version\":1}",
-        "label": 0,
-        "position": 24,
-        "related_words": null,
-        "sentence_id": "2771616",
-        "sentence_tag": 6000,
-        "video_count": 9,
-        "word": "黎家盈称祖国是最坚实的靠山",
-        "word_cover": {
-          "uri": "tos-cn-p-0015/o0WBfIQGAnfCVsbLe9W7BLAHgpZizGgbVdTgSG",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0WBfIQGAnfCVsbLe9W7BLAHgpZizGgbVdTgSG~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8a%2F0leh1lUrMgeDkNiamojhsTfE%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0WBfIQGAnfCVsbLe9W7BLAHgpZizGgbVdTgSG~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=6BgQvHGpOopw%2Fr33ZkDWkedhWQ8%3D&from=3218412987",
-            "https://p3-sign.douyinpic.com/tos-cn-p-0015/o0WBfIQGAnfCVsbLe9W7BLAHgpZizGgbVdTgSG~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8SAMcAqctvKCNyWldekQlaXU%2BpQ%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "黎家盈称祖国是最坚实靠山",
-      "category": "社会民生"
-    },
-    {
-      "rank": 25,
-      "title": "此刻的生活关系好抓马",
-      "hot": 7839184,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%B3%E7%B3%BB%E5%A5%BD%E6%8A%93%E9%A9%AC",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEe3uWHMbWzRIAIv2QaLWBIGCSfKGQ7MAfGACB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=o1sKXOsf2uxdKV0p%2BNiHZ7pOwhk%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1796018378,
-        "group_id": "7713781768994821418",
-        "hot_value": 7839184,
+        "event_time": 1796102819,
+        "group_id": "7713549074838869263",
+        "hot_value": 7702054,
         "hotlist_param": "{\"version\":1}",
         "label": 5,
-        "position": 25,
+        "position": 23,
         "related_words": null,
-        "sentence_id": "2772311",
+        "sentence_id": "2774101",
         "sentence_tag": 2002,
-        "video_count": 3,
-        "word": "此刻的生活关系好抓马",
+        "video_count": 2,
+        "word": "此刻的生活好多修罗场",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oEe3uWHMbWzRIAIv2QaLWBIGCSfKGQ7MAfGACB",
+          "uri": "tos-cn-p-0015c000-ce/ooQnAQh8FKphifB7vqHWPIXOweqMuQgJAh3f4D",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEe3uWHMbWzRIAIv2QaLWBIGCSfKGQ7MAfGACB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=o1sKXOsf2uxdKV0p%2BNiHZ7pOwhk%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oEe3uWHMbWzRIAIv2QaLWBIGCSfKGQ7MAfGACB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=FfMkFycCWc%2BFQvgnaKb2znMAc%2FY%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oEe3uWHMbWzRIAIv2QaLWBIGCSfKGQ7MAfGACB~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Rd89u6eokH97TkTcUizc3WGI60A%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooQnAQh8FKphifB7vqHWPIXOweqMuQgJAh3f4D~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J0g%2B7Ijxra14NPErINpythTPGQU%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooQnAQh8FKphifB7vqHWPIXOweqMuQgJAh3f4D~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=iLg%2BisaKAJuOm%2FUBgPGlKa75%2Ffw%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ooQnAQh8FKphifB7vqHWPIXOweqMuQgJAh3f4D~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qNCVq9FDFxmIr29oEd3ImdBVU%2Fg%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "网友感叹当下生活关系好抓马",
+      "summary": "生活处处是修罗场引共鸣",
       "category": "生活"
     },
     {
-      "rank": 26,
-      "title": "你正缘名字里有什么字",
-      "hot": 7800535,
+      "rank": 24,
+      "title": "2026星光大赏首批阵容名单",
+      "hot": 7698771,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%BD%A0%E6%AD%A3%E7%BC%98%E5%90%8D%E5%AD%97%E9%87%8C%E6%9C%89%E4%BB%80%E4%B9%88%E5%AD%97",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMSLCBE4rYE8DeNECqFEwwDUABA98QPIEDfJeC~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2t77SAaEjv77VpXSS4IOgUqHips%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%90%8D%E5%8D%95",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocMDDIaQD508jBP6gEfyACDeDFmc3rAALyE91O~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wejIzNte3MCCFjhttGVV3ta1Ciw%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1047,40 +971,120 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796019284,
-        "group_id": "7615479975822726449",
-        "hot_value": 7800535,
+        "event_time": 1796101781,
+        "group_id": "7712751554856539443",
+        "hot_value": 7698771,
         "hotlist_param": "{\"version\":1}",
-        "label": 9,
-        "position": 26,
+        "label": 3,
+        "position": 24,
         "related_words": null,
-        "sentence_id": "2772341",
-        "sentence_tag": 1003,
-        "video_count": 10,
-        "word": "你正缘名字里有什么字",
+        "sentence_id": "2774050",
+        "sentence_tag": 2006,
+        "video_count": 1,
+        "word": "2026星光大赏首批阵容名单",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oMSLCBE4rYE8DeNECqFEwwDUABA98QPIEDfJeC",
+          "uri": "tos-cn-p-0015/ocMDDIaQD508jBP6gEfyACDeDFmc3rAALyE91O",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMSLCBE4rYE8DeNECqFEwwDUABA98QPIEDfJeC~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2t77SAaEjv77VpXSS4IOgUqHips%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMSLCBE4rYE8DeNECqFEwwDUABA98QPIEDfJeC~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=WhRv2pOYRnYimmUoV6a3OcOjVoQ%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMSLCBE4rYE8DeNECqFEwwDUABA98QPIEDfJeC~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=IGG8%2B3EHV6miwFZDCenoTESv8e4%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocMDDIaQD508jBP6gEfyACDeDFmc3rAALyE91O~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=wejIzNte3MCCFjhttGVV3ta1Ciw%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ocMDDIaQD508jBP6gEfyACDeDFmc3rAALyE91O~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=EKRlbd%2BlbGECRV4zoKpdh14yMAg%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/ocMDDIaQD508jBP6gEfyACDeDFmc3rAALyE91O~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=LZ%2F%2BYvE6cpWvUemcVeHDPnsft8E%3D&from=3218412987"
           ]
         },
-        "word_sub_board": [
-          3
-        ],
+        "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "测你正缘名字里有什么字",
+      "summary": "2026星光大赏首批阵容公布",
+      "category": "娱乐"
+    },
+    {
+      "rank": 25,
+      "title": "准备给现发团上点才艺",
+      "hot": 7691256,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E5%87%86%E5%A4%87%E7%BB%99%E7%8E%B0%E5%8F%91%E5%9B%A2%E4%B8%8A%E7%82%B9%E6%89%8D%E8%89%BA",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/owfNBAaE7GjfjfAm3AAtyQAGIAdWHuDnzG4BFE~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=zApsJ%2Bj34z9ropQ20FqzIUxdmDA%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796094801,
+        "group_id": "7713173307798295844",
+        "hot_value": 7691256,
+        "hotlist_param": "{\"version\":1}",
+        "label": 3,
+        "position": 25,
+        "related_words": null,
+        "sentence_id": "2773809",
+        "sentence_tag": 20003,
+        "video_count": 3,
+        "word": "准备给现发团上点才艺",
+        "word_cover": {
+          "uri": "tos-cn-i-0813c001/owfNBAaE7GjfjfAm3AAtyQAGIAdWHuDnzG4BFE",
+          "url_list": [
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/owfNBAaE7GjfjfAm3AAtyQAGIAdWHuDnzG4BFE~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=zApsJ%2Bj34z9ropQ20FqzIUxdmDA%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-i-0813c001/owfNBAaE7GjfjfAm3AAtyQAGIAdWHuDnzG4BFE~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=2pPi%2BoD%2FydsJ0EvTykpiTP%2FsNz0%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/owfNBAaE7GjfjfAm3AAtyQAGIAdWHuDnzG4BFE~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=gT30Q3ts0gmrKhtgTQ%2BPhupYkvU%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "现发团准备展示才艺引期待",
+      "category": "娱乐"
+    },
+    {
+      "rank": 26,
+      "title": "现发团贾冰版冷面教程点赞超千万",
+      "hot": 7690277,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%91%E5%9B%A2%E8%B4%BE%E5%86%B0%E7%89%88%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B%E7%82%B9%E8%B5%9E%E8%B6%85%E5%8D%83%E4%B8%87",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQ0AaInID1SeICSqAEfAAKDaOFePVWBBIrQ7mA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=0nnyfRqj3uIecPtesjMVtEC3mn0%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796117540,
+        "group_id": "7713607729164522752",
+        "hot_value": 7690277,
+        "hotlist_param": "{\"version\":1}",
+        "label": 3,
+        "position": 26,
+        "related_words": null,
+        "sentence_id": "2774706",
+        "sentence_tag": 2003,
+        "video_count": 3,
+        "word": "现发团贾冰版冷面教程点赞超千万",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/oQ0AaInID1SeICSqAEfAAKDaOFePVWBBIrQ7mA",
+          "url_list": [
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQ0AaInID1SeICSqAEfAAKDaOFePVWBBIrQ7mA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=0nnyfRqj3uIecPtesjMVtEC3mn0%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQ0AaInID1SeICSqAEfAAKDaOFePVWBBIrQ7mA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=U8Mg6jfUm7cKYaNYmntWycJ2ERs%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oQ0AaInID1SeICSqAEfAAKDaOFePVWBBIrQ7mA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=eQIWxyWLrbOFzUw2cczW%2BKQRij8%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "贾冰版冷面教程点赞破千万",
       "category": "娱乐"
     },
     {
       "rank": 27,
-      "title": "沈星回灵辉之王新日卡PV",
-      "hot": 7796602,
+      "title": "张杰跨年演唱会官宣",
+      "hot": 7689644,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%B2%88%E6%98%9F%E5%9B%9E%E7%81%B5%E8%BE%89%E4%B9%8B%E7%8E%8B%E6%96%B0%E6%97%A5%E5%8D%A1PV",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osdfEWMH7BB7wge5eZQgLQCA19cAMBcyGW8kcg~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=i%2FemNVsVx94%2BvWKtL2Tdu7Rk6oY%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%AE%98%E5%AE%A3",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAAOHiIEEw1wDhf6UinO7AAsulnwAArBCyeA8~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=tSkG5zq%2FSTwoz%2FkMXMy%2B25kS0eQ%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1090,38 +1094,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796017440,
-        "group_id": "7712399213129831718",
-        "hot_value": 7796602,
+        "event_time": 1796102744,
+        "group_id": "7209827209989051652",
+        "hot_value": 7689644,
         "hotlist_param": "{\"version\":1}",
-        "label": 1,
+        "label": 3,
         "position": 27,
         "related_words": null,
-        "sentence_id": "2772282",
-        "sentence_tag": 12000,
-        "video_count": 3,
-        "word": "沈星回灵辉之王新日卡PV",
+        "sentence_id": "2774099",
+        "sentence_tag": 2005,
+        "video_count": 1,
+        "word": "张杰跨年演唱会官宣",
         "word_cover": {
-          "uri": "tos-cn-p-0015/osdfEWMH7BB7wge5eZQgLQCA19cAMBcyGW8kcg",
+          "uri": "tos-cn-i-0813c000-ce/oUAAOHiIEEw1wDhf6UinO7AAsulnwAArBCyeA8",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/osdfEWMH7BB7wge5eZQgLQCA19cAMBcyGW8kcg~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=i%2FemNVsVx94%2BvWKtL2Tdu7Rk6oY%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/osdfEWMH7BB7wge5eZQgLQCA19cAMBcyGW8kcg~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=3zWfVj6KLF1EH9YkV6ANoIclXR8%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/osdfEWMH7BB7wge5eZQgLQCA19cAMBcyGW8kcg~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=YjrGI9cL7Rfp3wxdY7M37N8TATs%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAAOHiIEEw1wDhf6UinO7AAsulnwAArBCyeA8~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=tSkG5zq%2FSTwoz%2FkMXMy%2B25kS0eQ%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAAOHiIEEw1wDhf6UinO7AAsulnwAArBCyeA8~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KnQmodreI8fr%2FSsigxl27IUdmpg%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUAAOHiIEEw1wDhf6UinO7AAsulnwAArBCyeA8~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=FnEdwGqqugB9kYUTT5HFUV4jpHA%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "沈星回灵辉之王新日卡PV发布",
+      "summary": "张杰跨年演唱会正式官宣",
       "category": "娱乐"
     },
     {
       "rank": 28,
-      "title": "与黄景瑜抗衡的是贾冰的冷面教程",
-      "hot": 7762202,
+      "title": "探访神舟23着陆场背后的故事",
+      "hot": 7688577,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%B8%8E%E9%BB%84%E6%99%AF%E7%91%9C%E6%8A%97%E8%A1%A1%E7%9A%84%E6%98%AF%E8%B4%BE%E5%86%B0%E7%9A%84%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B",
-      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/ogf5XCTw9rfXEgEv2DuFTAGDBkmiCI9Lk9CABA~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=GaNspg%2BymTEuD2iHjBQLvwlXYX8%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%8E%A2%E8%AE%BF%E7%A5%9E%E8%88%9F23%E7%9D%80%E9%99%86%E5%9C%BA%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B",
+      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYo1BNDWifMinQDA2gbIhpSHeWBSBABwAPvIJC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=tg5YfXnHxCaqaTuVBiMSRmabrGk%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1131,38 +1135,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795940413,
-        "group_id": "7713473569778341146",
-        "hot_value": 7762202,
+        "event_time": 1796120842,
+        "group_id": "7713068977215739170",
+        "hot_value": 7688577,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
+        "label": 8,
         "position": 28,
         "related_words": null,
-        "sentence_id": "2770974",
-        "sentence_tag": 2012,
-        "video_count": 4,
-        "word": "与黄景瑜抗衡的是贾冰的冷面教程",
+        "sentence_id": "2774877",
+        "sentence_tag": 21000,
+        "video_count": 3,
+        "word": "探访神舟23着陆场背后的故事",
         "word_cover": {
-          "uri": "tos-cn-p-0015/ogf5XCTw9rfXEgEv2DuFTAGDBkmiCI9Lk9CABA",
+          "uri": "tos-cn-p-0015/oYo1BNDWifMinQDA2gbIhpSHeWBSBABwAPvIJC",
           "url_list": [
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/ogf5XCTw9rfXEgEv2DuFTAGDBkmiCI9Lk9CABA~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=GaNspg%2BymTEuD2iHjBQLvwlXYX8%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogf5XCTw9rfXEgEv2DuFTAGDBkmiCI9Lk9CABA~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=glFPdbKUrjVc6j4OOs8Hg0uCPHU%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ogf5XCTw9rfXEgEv2DuFTAGDBkmiCI9Lk9CABA~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=GDcmTwD%2Bma9c3xi%2F6wd3zMahs4Q%3D&from=3218412987"
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYo1BNDWifMinQDA2gbIhpSHeWBSBABwAPvIJC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=tg5YfXnHxCaqaTuVBiMSRmabrGk%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYo1BNDWifMinQDA2gbIhpSHeWBSBABwAPvIJC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=FJl0M9zLyDoIxrEoH7e%2FIHrbKkE%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYo1BNDWifMinQDA2gbIhpSHeWBSBABwAPvIJC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=iheD6W%2FAEWu0uPQNGUPLlC5OTbc%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "黄景瑜与贾冰冷面教程引热议",
-      "category": "娱乐"
+      "summary": "探访神舟23着陆场幕后故事",
+      "category": "科技"
     },
     {
       "rank": 29,
-      "title": "给闺蜜定制的男友快来认领了",
-      "hot": 7760541,
+      "title": "这婚盲选出来还结不结",
+      "hot": 7678367,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%BB%99%E9%97%BA%E8%9C%9C%E5%AE%9A%E5%88%B6%E7%9A%84%E7%94%B7%E5%8F%8B%E5%BF%AB%E6%9D%A5%E8%AE%A4%E9%A2%86%E4%BA%86",
-      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMAhBf8gAiYnIggywA1wiBvLE6ecASl30EAw8k~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=kAfXL%2BWR6ahLbY2H%2FJC8v3N0hVw%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E8%BF%99%E5%A9%9A%E7%9B%B2%E9%80%89%E5%87%BA%E6%9D%A5%E8%BF%98%E7%BB%93%E4%B8%8D%E7%BB%93",
+      "cover": "https://p5-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQVFEIF4Pen85t8KEBDAIEC59XrwsB4ABrEvfB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=o5XX1FQvb6gTx75Igm5Dziow9QY%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1172,23 +1176,23 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796018810,
-        "group_id": "7712899343522895145",
-        "hot_value": 7760541,
+        "event_time": 1796022912,
+        "group_id": "7712939029780698408",
+        "hot_value": 7678367,
         "hotlist_param": "{\"version\":1}",
         "label": 9,
         "position": 29,
         "related_words": null,
-        "sentence_id": "2772332",
+        "sentence_id": "2772491",
         "sentence_tag": 1003,
-        "video_count": 5,
-        "word": "给闺蜜定制的男友快来认领了",
+        "video_count": 6,
+        "word": "这婚盲选出来还结不结",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oMAhBf8gAiYnIggywA1wiBvLE6ecASl30EAw8k",
+          "uri": "tos-cn-p-0015c000-ce/oQVFEIF4Pen85t8KEBDAIEC59XrwsB4ABrEvfB",
           "url_list": [
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMAhBf8gAiYnIggywA1wiBvLE6ecASl30EAw8k~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=kAfXL%2BWR6ahLbY2H%2FJC8v3N0hVw%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMAhBf8gAiYnIggywA1wiBvLE6ecASl30EAw8k~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=v8fUi4qAu6RgzMd4WB4R40Ququw%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMAhBf8gAiYnIggywA1wiBvLE6ecASl30EAw8k~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2BOtTrlhRw7e4TiJOU4kypBk0Fbs%3D&from=3218412987"
+            "https://p5-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQVFEIF4Pen85t8KEBDAIEC59XrwsB4ABrEvfB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=o5XX1FQvb6gTx75Igm5Dziow9QY%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQVFEIF4Pen85t8KEBDAIEC59XrwsB4ABrEvfB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=eJxhS0t6QIIpzEBL%2Fwlob3Uwfiw%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQVFEIF4Pen85t8KEBDAIEC59XrwsB4ABrEvfB~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=DV7rLhdjx3GnETgwNrTWCraGbWQ%3D&from=3218412987"
           ]
         },
         "word_sub_board": [
@@ -1196,16 +1200,16 @@
         ],
         "word_type": 1
       },
-      "summary": "给闺蜜定制的男友快来认领",
-      "category": "生活"
+      "summary": "盲选婚姻是否该结引热议",
+      "category": "社会民生"
     },
     {
       "rank": 30,
-      "title": "第一桶金盲拼的才是真手气",
-      "hot": 7744996,
+      "title": "等待紫金3.0的我belike",
+      "hot": 7678329,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%AC%AC%E4%B8%80%E6%A1%B6%E9%87%91%E7%9B%B2%E6%8B%BC%E7%9A%84%E6%89%8D%E6%98%AF%E7%9C%9F%E6%89%8B%E6%B0%94",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o88LwPozWrpAiKQMtEhBaANPXotIMxuBi6Dar~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yQC2J%2F91geF2blBdn06X%2FPWbXDc%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E7%AD%89%E5%BE%85%E7%B4%AB%E9%87%913.0%E7%9A%84%E6%88%91belike",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8DNcCUwIBmDoIEa3f9lAAjALcO8ZgfKD5A3Fr~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=S0d6AzQvYJm8mmsyMEe6kr6C9jI%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1215,40 +1219,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796018899,
-        "group_id": "7712414676902450474",
-        "hot_value": 7744996,
+        "event_time": 1796086481,
+        "group_id": "7712843919625884938",
+        "hot_value": 7678329,
         "hotlist_param": "{\"version\":1}",
-        "label": 9,
+        "label": 3,
         "position": 30,
         "related_words": null,
-        "sentence_id": "2772336",
-        "sentence_tag": 1003,
-        "video_count": 7,
-        "word": "第一桶金盲拼的才是真手气",
+        "sentence_id": "2773496",
+        "sentence_tag": 12000,
+        "video_count": 3,
+        "word": "等待紫金3.0的我belike",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/o88LwPozWrpAiKQMtEhBaANPXotIMxuBi6Dar",
+          "uri": "tos-cn-p-0015/o8DNcCUwIBmDoIEa3f9lAAjALcO8ZgfKD5A3Fr",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o88LwPozWrpAiKQMtEhBaANPXotIMxuBi6Dar~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yQC2J%2F91geF2blBdn06X%2FPWbXDc%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o88LwPozWrpAiKQMtEhBaANPXotIMxuBi6Dar~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0dfMHAUQalVo1T%2B0OpanG0c6nkE%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o88LwPozWrpAiKQMtEhBaANPXotIMxuBi6Dar~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=NOlWLz41SYXUhbVDeiOuN%2FAkJtQ%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8DNcCUwIBmDoIEa3f9lAAjALcO8ZgfKD5A3Fr~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=S0d6AzQvYJm8mmsyMEe6kr6C9jI%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/o8DNcCUwIBmDoIEa3f9lAAjALcO8ZgfKD5A3Fr~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=CeQ%2FUgY2xgpUkA%2F67Nm8Y56sC1I%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o8DNcCUwIBmDoIEa3f9lAAjALcO8ZgfKD5A3Fr~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=3mYdftdw9QofR5LVrOEWcxwrVuE%3D&from=3218412987"
           ]
         },
-        "word_sub_board": [
-          3
-        ],
+        "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "第一桶金盲拼才是真手气",
-      "category": "财经"
+      "summary": "网友期待紫金3.0上线",
+      "category": "其他"
     },
     {
       "rank": 31,
-      "title": "能告诉我这凳子放这合适吗",
-      "hot": 7734503,
+      "title": "明星们就这样暴力长开",
+      "hot": 7677840,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%83%BD%E5%91%8A%E8%AF%89%E6%88%91%E8%BF%99%E5%87%B3%E5%AD%90%E6%94%BE%E8%BF%99%E5%90%88%E9%80%82%E5%90%97",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4FQAIsB2eaIsAheSBeJwQe1tWsGDELRIq5Cgh~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yni6Yw17Ul8B2N9Vvb3su72sat8%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAAqWp3jFFPMevA782EXZBeg8QfJAAglWQ1QY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Yp6ygLrocRgDal%2B%2Bqjc5UOCUMsk%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1258,23 +1260,23 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796011844,
-        "group_id": "7713097258326070568",
-        "hot_value": 7734503,
+        "event_time": 1796028529,
+        "group_id": "7712025661708539146",
+        "hot_value": 7677840,
         "hotlist_param": "{\"version\":1}",
         "label": 9,
         "position": 31,
         "related_words": null,
-        "sentence_id": "2772097",
+        "sentence_id": "2772751",
         "sentence_tag": 1001,
-        "video_count": 10,
-        "word": "能告诉我这凳子放这合适吗",
+        "video_count": 5,
+        "word": "明星们就这样暴力长开",
         "word_cover": {
-          "uri": "tos-cn-p-0015/o4FQAIsB2eaIsAheSBeJwQe1tWsGDELRIq5Cgh",
+          "uri": "tos-cn-i-0813c000-ce/oEAAqWp3jFFPMevA782EXZBeg8QfJAAglWQ1QY",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4FQAIsB2eaIsAheSBeJwQe1tWsGDELRIq5Cgh~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=yni6Yw17Ul8B2N9Vvb3su72sat8%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o4FQAIsB2eaIsAheSBeJwQe1tWsGDELRIq5Cgh~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=LdWSuU5nnA7uAQbs%2BFQ4vafGkak%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o4FQAIsB2eaIsAheSBeJwQe1tWsGDELRIq5Cgh~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ROFnGfQfR8UeNHZxUaPodNoF%2F94%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAAqWp3jFFPMevA782EXZBeg8QfJAAglWQ1QY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Yp6ygLrocRgDal%2B%2Bqjc5UOCUMsk%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAAqWp3jFFPMevA782EXZBeg8QfJAAglWQ1QY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=71z430x5kN3PhCPyXx4PTyVDj6c%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oEAAqWp3jFFPMevA782EXZBeg8QfJAAglWQ1QY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=gw8xDodzRE%2FEpUEUOqf7d3QnUB8%3D&from=3218412987"
           ]
         },
         "word_sub_board": [
@@ -1282,16 +1284,16 @@
         ],
         "word_type": 1
       },
-      "summary": "网友问凳子放这合适吗",
-      "category": "生活"
+      "summary": "明星颜值暴力长开引讨论",
+      "category": "娱乐"
     },
     {
       "rank": 32,
-      "title": "冬天属于短外套还是长外套",
-      "hot": 7734348,
+      "title": "毛孩子版就这样暴力长开",
+      "hot": 7675719,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5JRb8EV%2BszD8DQfYBfC%2BXrjUyN0%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%AF%9B%E5%AD%A9%E5%AD%90%E7%89%88%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oIfD8eGQpAP2GKAQACZIAnIINCILIH1bsefrAA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=G8yKXl5wMZirZr1w%2B3OjuH6WKOg%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1301,38 +1303,40 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796008534,
-        "group_id": "7704863709839381814",
-        "hot_value": 7734348,
+        "event_time": 1796024596,
+        "group_id": "7712667358225143090",
+        "hot_value": 7675719,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 9,
         "position": 32,
         "related_words": null,
-        "sentence_id": "2771994",
-        "sentence_tag": 16000,
-        "video_count": 3,
-        "word": "冬天属于短外套还是长外套",
+        "sentence_id": "2772559",
+        "sentence_tag": 1001,
+        "video_count": 10,
+        "word": "毛孩子版就这样暴力长开",
         "word_cover": {
-          "uri": "tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v",
+          "uri": "tos-cn-i-0813c001/oIfD8eGQpAP2GKAQACZIAnIINCILIH1bsefrAA",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5JRb8EV%2BszD8DQfYBfC%2BXrjUyN0%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=BVezPNPqslB8wOy3LsCchBca3Wc%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=wjC8smpUQiKoGxsE%2Fp1HnME%2BYT4%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oIfD8eGQpAP2GKAQACZIAnIINCILIH1bsefrAA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=G8yKXl5wMZirZr1w%2B3OjuH6WKOg%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oIfD8eGQpAP2GKAQACZIAnIINCILIH1bsefrAA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=BPJmN%2F%2FHOYpRGZhrJqnd35BfOek%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oIfD8eGQpAP2GKAQACZIAnIINCILIH1bsefrAA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=NJmVqIPB3XSK7RvdNtvdqCz9wUs%3D&from=3218412987"
           ]
         },
-        "word_sub_board": null,
+        "word_sub_board": [
+          3
+        ],
         "word_type": 1
       },
-      "summary": "冬天穿短外套还是长外套引讨论",
+      "summary": "毛孩子暴力长开萌态引关注",
       "category": "生活"
     },
     {
       "rank": 33,
-      "title": "非洲菊花环好出片",
-      "hot": 7730409,
+      "title": "凭手气拆今日妆容盲盒",
+      "hot": 7671313,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=rfp3iRKCfJigQBN8NgNrLwMg4CE%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%87%AD%E6%89%8B%E6%B0%94%E6%8B%86%E4%BB%8A%E6%97%A5%E5%A6%86%E5%AE%B9%E7%9B%B2%E7%9B%92",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4K1TMi5OBRo9bBAiavwIGad4AwDFIsPWIPuC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=NCyoMc8Deh%2B4MIRDV8spwNKFb1w%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1342,38 +1346,204 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796018746,
-        "group_id": "7712687077637133619",
-        "hot_value": 7730409,
+        "event_time": 1796023035,
+        "group_id": "7712994061636392211",
+        "hot_value": 7671313,
         "hotlist_param": "{\"version\":1}",
-        "label": 1,
+        "label": 9,
         "position": 33,
         "related_words": null,
-        "sentence_id": "2772330",
-        "sentence_tag": 16000,
-        "video_count": 5,
-        "word": "非洲菊花环好出片",
+        "sentence_id": "2772496",
+        "sentence_tag": 1003,
+        "video_count": 4,
+        "word": "凭手气拆今日妆容盲盒",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7",
+          "uri": "tos-cn-p-0015c000-ce/o4K1TMi5OBRo9bBAiavwIGad4AwDFIsPWIPuC",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=rfp3iRKCfJigQBN8NgNrLwMg4CE%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Xzp39LzPseJ%2FotY4m1xRZYFMB%2Fc%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0vBO%2F3TaYYhIVqmvrda%2Fl5nWZ0E%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4K1TMi5OBRo9bBAiavwIGad4AwDFIsPWIPuC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=NCyoMc8Deh%2B4MIRDV8spwNKFb1w%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4K1TMi5OBRo9bBAiavwIGad4AwDFIsPWIPuC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=jMuQt0w7fWaFrwAiTl1oKdvIILs%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4K1TMi5OBRo9bBAiavwIGad4AwDFIsPWIPuC~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=2Pm0z9mzjyI1BqS2efiGyuVoAA4%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": [
+          3
+        ],
+        "word_type": 1
+      },
+      "summary": "手气拆妆容盲盒玩法走红",
+      "category": "生活"
+    },
+    {
+      "rank": 34,
+      "title": "孙亚洲没想到55岁有一劫",
+      "hot": 7670964,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E5%AD%99%E4%BA%9A%E6%B4%B2%E6%B2%A1%E6%83%B3%E5%88%B055%E5%B2%81%E6%9C%89%E4%B8%80%E5%8A%AB",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ok5wENiR8bCDLkCNABBAIHh1eS1gABQAKoiBfY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=WARD26GR7gMwLuhHANYvtobfXxk%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796098669,
+        "group_id": "7712490123980690703",
+        "hot_value": 7670964,
+        "hotlist_param": "{\"version\":1}",
+        "label": 3,
+        "position": 34,
+        "related_words": null,
+        "sentence_id": "2773941",
+        "sentence_tag": 2003,
+        "video_count": 3,
+        "word": "孙亚洲没想到55岁有一劫",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/ok5wENiR8bCDLkCNABBAIHh1eS1gABQAKoiBfY",
+          "url_list": [
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/ok5wENiR8bCDLkCNABBAIHh1eS1gABQAKoiBfY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=WARD26GR7gMwLuhHANYvtobfXxk%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/ok5wENiR8bCDLkCNABBAIHh1eS1gABQAKoiBfY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Eo3I35KYCVoCxytvlcb6emZEPUs%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/ok5wENiR8bCDLkCNABBAIHh1eS1gABQAKoiBfY~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=%2BIvb2Y8Gln3EyvqJy2bLS6%2BQHfo%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "非洲菊花环拍照好出片",
+      "summary": "孙亚洲55岁遭遇一劫引关注",
+      "category": "社会民生"
+    },
+    {
+      "rank": 35,
+      "title": "陀思妥耶夫斯基简直在写我",
+      "hot": 7669499,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E9%99%80%E6%80%9D%E5%A6%A5%E8%80%B6%E5%A4%AB%E6%96%AF%E5%9F%BA%E7%AE%80%E7%9B%B4%E5%9C%A8%E5%86%99%E6%88%91",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oA0f2qKqQIUNes4C0psDZGxEMQvfMMxeAAhLY2~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=szKroY06FgWpt8yrWjt1LwUMfAA%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796104349,
+        "group_id": "7713522358305494272",
+        "hot_value": 7669499,
+        "hotlist_param": "{\"version\":1}",
+        "label": 3,
+        "position": 35,
+        "related_words": null,
+        "sentence_id": "2774154",
+        "sentence_tag": 20002,
+        "video_count": 3,
+        "word": "陀思妥耶夫斯基简直在写我",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/oA0f2qKqQIUNes4C0psDZGxEMQvfMMxeAAhLY2",
+          "url_list": [
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oA0f2qKqQIUNes4C0psDZGxEMQvfMMxeAAhLY2~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=szKroY06FgWpt8yrWjt1LwUMfAA%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oA0f2qKqQIUNes4C0psDZGxEMQvfMMxeAAhLY2~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=lVHzMb%2BsoYftqR5yioian5P1lPc%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oA0f2qKqQIUNes4C0psDZGxEMQvfMMxeAAhLY2~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=2uByYFFGCIxAckUvPDV6wxWyJao%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "网友称陀思妥耶夫斯基写自己",
+      "category": "其他"
+    },
+    {
+      "rank": 36,
+      "title": "EXO KASE小分队新歌上线",
+      "hot": 7669157,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/EXO%20KASE%E5%B0%8F%E5%88%86%E9%98%9F%E6%96%B0%E6%AD%8C%E4%B8%8A%E7%BA%BF",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogPW1iVIAhAOixRU5IP5waMVO1DwEKoXJBJ5i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=et4dr7Xy1KlMiQHEKe9I%2BCmlFwE%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796121886,
+        "group_id": "7714032881823290687",
+        "hot_value": 7669157,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 36,
+        "related_words": null,
+        "sentence_id": "2774925",
+        "sentence_tag": 2005,
+        "video_count": 3,
+        "word": "EXO KASE小分队新歌上线",
+        "word_cover": {
+          "uri": "tos-cn-p-0015c000-ce/ogPW1iVIAhAOixRU5IP5waMVO1DwEKoXJBJ5i",
+          "url_list": [
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogPW1iVIAhAOixRU5IP5waMVO1DwEKoXJBJ5i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=et4dr7Xy1KlMiQHEKe9I%2BCmlFwE%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogPW1iVIAhAOixRU5IP5waMVO1DwEKoXJBJ5i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=hEEzhkZ8%2F4Rx5LfHKMI%2BqAvis%2FI%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ogPW1iVIAhAOixRU5IP5waMVO1DwEKoXJBJ5i~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=vpvGL3IcfeOlVa9zd6JbnJJBmcQ%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "EXO KASE小分队新歌上线",
+      "category": "娱乐"
+    },
+    {
+      "rank": 37,
+      "title": "忧郁风冷都女穿搭的感觉至上",
+      "hot": 7666794,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E5%BF%A7%E9%83%81%E9%A3%8E%E5%86%B7%E9%83%BD%E5%A5%B3%E7%A9%BF%E6%90%AD%E7%9A%84%E6%84%9F%E8%A7%89%E8%87%B3%E4%B8%8A",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okaU7AfseCICex9YAuwnENFEGiyMVrJsD2EcCA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=O3TPg%2FnFFrAPisQzZ6fCKBtFu2o%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796120815,
+        "group_id": "7713611669704348963",
+        "hot_value": 7666794,
+        "hotlist_param": "{\"version\":1}",
+        "label": 3,
+        "position": 37,
+        "related_words": null,
+        "sentence_id": "2774876",
+        "sentence_tag": 16000,
+        "video_count": 3,
+        "word": "忧郁风冷都女穿搭的感觉至上",
+        "word_cover": {
+          "uri": "tos-cn-p-0015c000-ce/okaU7AfseCICex9YAuwnENFEGiyMVrJsD2EcCA",
+          "url_list": [
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okaU7AfseCICex9YAuwnENFEGiyMVrJsD2EcCA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=O3TPg%2FnFFrAPisQzZ6fCKBtFu2o%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okaU7AfseCICex9YAuwnENFEGiyMVrJsD2EcCA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=JVplGoyvDdE7NRLxlJOyKJRHPFE%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/okaU7AfseCICex9YAuwnENFEGiyMVrJsD2EcCA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=JBi1pEP6%2FEDQIBoqcF7eciCE2rg%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "忧郁冷都女穿搭风格受追捧",
       "category": "生活"
     },
     {
-      "rank": 34,
+      "rank": 38,
       "title": "即将迎来2026年盛大退场",
-      "hot": 7730167,
+      "hot": 7655693,
       "hotText": "",
       "url": "https://www.douyin.com/search/%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A52026%E5%B9%B4%E7%9B%9B%E5%A4%A7%E9%80%80%E5%9C%BA",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=vWNEhT07GSDLQ4sOTkp96f%2B2S6A%3D&from=3218412987",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=9EzomllHYxXjLQ%2FIGfYhpIRtlbA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1385,191 +1555,21 @@
         "drift_info": null,
         "event_time": 1796008861,
         "group_id": "7711570996009260331",
-        "hot_value": 7730167,
-        "hotlist_param": "{\"version\":1}",
-        "label": 9,
-        "position": 34,
-        "related_words": null,
-        "sentence_id": "2772007",
-        "sentence_tag": 1001,
-        "video_count": 3,
-        "word": "即将迎来2026年盛大退场",
-        "word_cover": {
-          "uri": "tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=vWNEhT07GSDLQ4sOTkp96f%2B2S6A%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2QeO1Ly%2FGBvDmwJ%2BCn%2BtHg%2BapG8%3D&from=3218412987",
-            "https://p3-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=uk9yvR%2BlcbUoRmMdM8rWQNeJhH4%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": [
-          3
-        ],
-        "word_type": 1
-      },
-      "summary": "即将迎来2026年盛大退场",
-      "category": "其他"
-    },
-    {
-      "rank": 35,
-      "title": "本萌宠神图有了",
-      "hot": 7724568,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%9C%AC%E8%90%8C%E5%AE%A0%E7%A5%9E%E5%9B%BE%E6%9C%89%E4%BA%86",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oEAFaEjIGe2m4ExeAIeNAFAAGLr1AWBBpzE7rL~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2BhJd8AekOEaM%2BNkkE0LS84EbHhE%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1796011274,
-        "group_id": "7712480676045444387",
-        "hot_value": 7724568,
-        "hotlist_param": "{\"version\":1}",
-        "label": 9,
-        "position": 35,
-        "related_words": null,
-        "sentence_id": "2772084",
-        "sentence_tag": 1001,
-        "video_count": 10,
-        "word": "本萌宠神图有了",
-        "word_cover": {
-          "uri": "tos-cn-i-0813c001/oEAFaEjIGe2m4ExeAIeNAFAAGLr1AWBBpzE7rL",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/oEAFaEjIGe2m4ExeAIeNAFAAGLr1AWBBpzE7rL~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2BhJd8AekOEaM%2BNkkE0LS84EbHhE%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oEAFaEjIGe2m4ExeAIeNAFAAGLr1AWBBpzE7rL~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=EejbQf1HPTFv66zPMs1tPrsLV48%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/oEAFaEjIGe2m4ExeAIeNAFAAGLr1AWBBpzE7rL~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=YNX1XrRIg00xW%2FCwvGeJhoRxGbY%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": [
-          3
-        ],
-        "word_type": 1
-      },
-      "summary": "本萌宠神图有了",
-      "category": "生活"
-    },
-    {
-      "rank": 36,
-      "title": "aespa翻跳恋爱的条件",
-      "hot": 7724002,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/aespa%E7%BF%BB%E8%B7%B3%E6%81%8B%E7%88%B1%E7%9A%84%E6%9D%A1%E4%BB%B6",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcizBPwMYhhmzAvAsLXEIHK45P5jKilU7Bia~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=wH8v0pQJAHCreuxt02afml%2FOr60%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795964884,
-        "group_id": "7703932973717361947",
-        "hot_value": 7724002,
-        "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 36,
-        "related_words": null,
-        "sentence_id": "2771589",
-        "sentence_tag": 2012,
-        "video_count": 1,
-        "word": "aespa翻跳恋爱的条件",
-        "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oYcizBPwMYhhmzAvAsLXEIHK45P5jKilU7Bia",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcizBPwMYhhmzAvAsLXEIHK45P5jKilU7Bia~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=wH8v0pQJAHCreuxt02afml%2FOr60%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcizBPwMYhhmzAvAsLXEIHK45P5jKilU7Bia~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=D2qCgUBJV4i%2F5%2B%2BQkEnIEgzLw%2Fc%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oYcizBPwMYhhmzAvAsLXEIHK45P5jKilU7Bia~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=sOFMSE4KsN%2BwE%2B72yH7TS1KxL%2Fg%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "aespa翻跳恋爱的条件引关注",
-      "category": "娱乐"
-    },
-    {
-      "rank": 37,
-      "title": "上天安排的最大嘛",
-      "hot": 7718828,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%B8%8A%E5%A4%A9%E5%AE%89%E6%8E%92%E7%9A%84%E6%9C%80%E5%A4%A7%E5%98%9B",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oMEIALhhiiAT8hGgIeqBD8zFUSnB8z1KjAxfB4~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=PpdIhSjeSIn9WP0uvD%2BEBzOJhP0%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795931723,
-        "group_id": "6595888694652048643",
-        "hot_value": 7718828,
-        "hotlist_param": "{\"version\":1}",
-        "label": 9,
-        "position": 37,
-        "related_words": null,
-        "sentence_id": "2770729",
-        "sentence_tag": 1001,
-        "video_count": 2,
-        "word": "上天安排的最大嘛",
-        "word_cover": {
-          "uri": "tos-cn-p-0015/oMEIALhhiiAT8hGgIeqBD8zFUSnB8z1KjAxfB4",
-          "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oMEIALhhiiAT8hGgIeqBD8zFUSnB8z1KjAxfB4~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=PpdIhSjeSIn9WP0uvD%2BEBzOJhP0%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMEIALhhiiAT8hGgIeqBD8zFUSnB8z1KjAxfB4~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ds7W6sJv7Ao%2FnfDRwFWozhBSjuo%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMEIALhhiiAT8hGgIeqBD8zFUSnB8z1KjAxfB4~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2B9dT4MG0AGsIa3nvCNCsPQWmIkE%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": [
-          3
-        ],
-        "word_type": 1
-      },
-      "summary": "上天安排的最大嘛引共鸣",
-      "category": "其他"
-    },
-    {
-      "rank": 38,
-      "title": "谁的宿舍还没两只鸵鸟了",
-      "hot": 7710718,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%B0%81%E7%9A%84%E5%AE%BF%E8%88%8D%E8%BF%98%E6%B2%A1%E4%B8%A4%E5%8F%AA%E9%B8%B5%E9%B8%9F%E4%BA%86",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM1hU0j2IhWhCDNAEtsKcEAdBeiTrefbAwtBwi~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2qgnqGbYBJ2BPQGJgnntRWkY7aY%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795927124,
-        "group_id": "7712471126844757302",
-        "hot_value": 7710718,
+        "hot_value": 7655693,
         "hotlist_param": "{\"version\":1}",
         "label": 9,
         "position": 38,
         "related_words": null,
-        "sentence_id": "2770600",
+        "sentence_id": "2772007",
         "sentence_tag": 1001,
-        "video_count": 3,
-        "word": "谁的宿舍还没两只鸵鸟了",
+        "video_count": 5,
+        "word": "即将迎来2026年盛大退场",
         "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oM1hU0j2IhWhCDNAEtsKcEAdBeiTrefbAwtBwi",
+          "uri": "tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM1hU0j2IhWhCDNAEtsKcEAdBeiTrefbAwtBwi~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2qgnqGbYBJ2BPQGJgnntRWkY7aY%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM1hU0j2IhWhCDNAEtsKcEAdBeiTrefbAwtBwi~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=MwiJLl9FU1zqkW621dM8CXKNwNM%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM1hU0j2IhWhCDNAEtsKcEAdBeiTrefbAwtBwi~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2bMs6STHWaQS0GA9PD1C06wE9jA%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=9EzomllHYxXjLQ%2FIGfYhpIRtlbA%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=TbyYUslPt9t493AeM6s564hjP%2BA%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oAWJGYwIifBAhn6iIJCuA1BN0A1EeAAAETvCvR~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=tKKx%2Buc3DHLbMQ40WWOJZ0RTUrc%3D&from=3218412987"
           ]
         },
         "word_sub_board": [
@@ -1577,16 +1577,16 @@
         ],
         "word_type": 1
       },
-      "summary": "谁的宿舍还没两只鸵鸟了",
+      "summary": "网友感慨2026年盛大退场",
       "category": "生活"
     },
     {
       "rank": 39,
-      "title": "凤凰专访歌手毕夏",
-      "hot": 7710210,
+      "title": "小u郁达成首个女瓦千分亚服第一",
+      "hot": 7653498,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%87%A4%E5%87%B0%E4%B8%93%E8%AE%BF%E6%AD%8C%E6%89%8B%E6%AF%95%E5%A4%8F",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQCIh8CeWIbSA2WAi1mgB2B4ifvDAB7EQI7MZv~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5pZbyjZmT1%2BDbuEuBnviaE9pyU4%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%B0%8Fu%E9%83%81%E8%BE%BE%E6%88%90%E9%A6%96%E4%B8%AA%E5%A5%B3%E7%93%A6%E5%8D%83%E5%88%86%E4%BA%9A%E6%9C%8D%E7%AC%AC%E4%B8%80",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYOPEiLPiszIikwIupQsVTtdAxaBAN9S5IDID~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=7VKmrffyrcddlDFCJkEJYbwivRo%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1596,38 +1596,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796005031,
-        "group_id": "7712799073758172458",
-        "hot_value": 7710210,
+        "event_time": 1796042989,
+        "group_id": "7713936526342460714",
+        "hot_value": 7653498,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 17,
         "position": 39,
         "related_words": null,
-        "sentence_id": "2771844",
-        "sentence_tag": 2012,
-        "video_count": 2,
-        "word": "凤凰专访歌手毕夏",
+        "sentence_id": "2773271",
+        "sentence_tag": 12000,
+        "video_count": 3,
+        "word": "小u郁达成首个女瓦千分亚服第一",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oQCIh8CeWIbSA2WAi1mgB2B4ifvDAB7EQI7MZv",
+          "uri": "tos-cn-p-0015/oYOPEiLPiszIikwIupQsVTtdAxaBAN9S5IDID",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQCIh8CeWIbSA2WAi1mgB2B4ifvDAB7EQI7MZv~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5pZbyjZmT1%2BDbuEuBnviaE9pyU4%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQCIh8CeWIbSA2WAi1mgB2B4ifvDAB7EQI7MZv~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=g0kU8kTaEVPKO9lZd22dgaasS%2FQ%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQCIh8CeWIbSA2WAi1mgB2B4ifvDAB7EQI7MZv~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=bhOmWcvR6jopBqfAbtRETWNrx10%3D&from=3218412987"
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYOPEiLPiszIikwIupQsVTtdAxaBAN9S5IDID~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=7VKmrffyrcddlDFCJkEJYbwivRo%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYOPEiLPiszIikwIupQsVTtdAxaBAN9S5IDID~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=0GvQOiYoX2zxG%2FnfmaO7D10G%2B2M%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oYOPEiLPiszIikwIupQsVTtdAxaBAN9S5IDID~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J5ZBidfr4huFVBgIHko%2BqLHMW2Y%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "凤凰专访歌手毕夏",
-      "category": "娱乐"
+      "summary": "小u郁达成女瓦千分亚服第一",
+      "category": "体育"
     },
     {
       "rank": 40,
-      "title": "巴彦淖尔鲜辣酱火出圈",
-      "hot": 7708146,
+      "title": "把蓝调雪花下在自拍里",
+      "hot": 7651689,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%B7%B4%E5%BD%A6%E6%B7%96%E5%B0%94%E9%B2%9C%E8%BE%A3%E9%85%B1%E7%81%AB%E5%87%BA%E5%9C%88",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQyezhiQNXd0xMN3AgG7AmgIBfA6iAEggBC1gI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=MSISOQ%2BrQ6oUV0siQvGGuZ6omvA%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E6%8A%8A%E8%93%9D%E8%B0%83%E9%9B%AA%E8%8A%B1%E4%B8%8B%E5%9C%A8%E8%87%AA%E6%8B%8D%E9%87%8C",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8RDDfsxAEDoQUVlFCrwFBMNIw9VAOs0wEQeKU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=L2U75hGdF1wAG4oA2aWWda2nvQQ%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1637,79 +1637,40 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796002706,
-        "group_id": "7712679159307539754",
-        "hot_value": 7708146,
+        "event_time": 1796114240,
+        "group_id": "7714144972535403816",
+        "hot_value": 7651689,
         "hotlist_param": "{\"version\":1}",
-        "label": 0,
+        "label": 9,
         "position": 40,
         "related_words": null,
-        "sentence_id": "2771752",
-        "sentence_tag": 9000,
-        "video_count": 2,
-        "word": "巴彦淖尔鲜辣酱火出圈",
+        "sentence_id": "2774544",
+        "sentence_tag": 1003,
+        "video_count": 5,
+        "word": "把蓝调雪花下在自拍里",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oQyezhiQNXd0xMN3AgG7AmgIBfA6iAEggBC1gI",
+          "uri": "tos-cn-p-0015c000-ce/o8RDDfsxAEDoQUVlFCrwFBMNIw9VAOs0wEQeKU",
           "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQyezhiQNXd0xMN3AgG7AmgIBfA6iAEggBC1gI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=MSISOQ%2BrQ6oUV0siQvGGuZ6omvA%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQyezhiQNXd0xMN3AgG7AmgIBfA6iAEggBC1gI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=0oMr2TizPXpcZuhIRMza6Fb8n6o%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQyezhiQNXd0xMN3AgG7AmgIBfA6iAEggBC1gI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=HgWEHfpqoWCA%2Bghpq7gMSTHNPYY%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8RDDfsxAEDoQUVlFCrwFBMNIw9VAOs0wEQeKU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=L2U75hGdF1wAG4oA2aWWda2nvQQ%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8RDDfsxAEDoQUVlFCrwFBMNIw9VAOs0wEQeKU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=J0M0ou%2B4aRkmJjgDUXNkxj41lSA%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8RDDfsxAEDoQUVlFCrwFBMNIw9VAOs0wEQeKU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=nISMkGX6128Dr92ULws0G9ectoA%3D&from=3218412987"
           ]
         },
-        "word_sub_board": null,
+        "word_sub_board": [
+          3
+        ],
         "word_type": 1
       },
-      "summary": "巴彦淖尔鲜辣酱火出圈",
-      "category": "社会民生"
-    },
-    {
-      "rank": 41,
-      "title": "同学你成人礼穿什么",
-      "hot": 7707199,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%90%8C%E5%AD%A6%E4%BD%A0%E6%88%90%E4%BA%BA%E7%A4%BC%E7%A9%BF%E4%BB%80%E4%B9%88",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQE2EoEDK4fEAeDBjrYJAplIhDFJs9ACtrBXBw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=SqZX39ZQlwMEkTfyCsNTVsLPCCw%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795954673,
-        "group_id": "7614019736737912121",
-        "hot_value": 7707199,
-        "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 41,
-        "related_words": null,
-        "sentence_id": "2771383",
-        "sentence_tag": 16000,
-        "video_count": 1,
-        "word": "同学你成人礼穿什么",
-        "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oQE2EoEDK4fEAeDBjrYJAplIhDFJs9ACtrBXBw",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQE2EoEDK4fEAeDBjrYJAplIhDFJs9ACtrBXBw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=SqZX39ZQlwMEkTfyCsNTVsLPCCw%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQE2EoEDK4fEAeDBjrYJAplIhDFJs9ACtrBXBw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=RBRJHx3VtYoED9yA%2FUyT0Qc5220%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQE2EoEDK4fEAeDBjrYJAplIhDFJs9ACtrBXBw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8A1t10VcSE4A8eIxp0%2BnJhXnsY8%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "成人礼穿什么引热议",
+      "summary": "蓝调雪花自拍滤镜流行",
       "category": "生活"
     },
     {
-      "rank": 42,
-      "title": "两京十五日热度破万",
-      "hot": 7707046,
+      "rank": 41,
+      "title": "王者荣耀孙膑玩法升级",
+      "hot": 7649952,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%83%AD%E5%BA%A6%E7%A0%B4%E4%B8%87",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYAKPCIgNmAFyErvgO9PfCfZLyDdABBIvEJrwK~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=TjGrRiutaH1cTHwskxNfnKXFj1w%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%AD%99%E8%86%91%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/oIWWGYchvCPQDAL7UBMg6yPEeHBGAMewe2PGIU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=W2c4d8Yicj2Bc7r%2B14HTEMDPChE%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1719,38 +1680,38 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795929201,
-        "group_id": "7604869146526684470",
-        "hot_value": 7707046,
+        "event_time": 1796100699,
+        "group_id": "7693089351820219683",
+        "hot_value": 7649952,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 42,
+        "label": 0,
+        "position": 41,
         "related_words": null,
-        "sentence_id": "2770657",
-        "sentence_tag": 2002,
-        "video_count": 2,
-        "word": "两京十五日热度破万",
+        "sentence_id": "2774005",
+        "sentence_tag": 12000,
+        "video_count": 1,
+        "word": "王者荣耀孙膑玩法升级",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oYAKPCIgNmAFyErvgO9PfCfZLyDdABBIvEJrwK",
+          "uri": "tos-cn-p-0015/oIWWGYchvCPQDAL7UBMg6yPEeHBGAMewe2PGIU",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYAKPCIgNmAFyErvgO9PfCfZLyDdABBIvEJrwK~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=TjGrRiutaH1cTHwskxNfnKXFj1w%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYAKPCIgNmAFyErvgO9PfCfZLyDdABBIvEJrwK~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2BaNU9i2jJjOR8STJANndC%2B0Z4Rw%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYAKPCIgNmAFyErvgO9PfCfZLyDdABBIvEJrwK~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=lG0IRPSpPkhnGXz3XdWQ3eDJO0s%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oIWWGYchvCPQDAL7UBMg6yPEeHBGAMewe2PGIU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=W2c4d8Yicj2Bc7r%2B14HTEMDPChE%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/oIWWGYchvCPQDAL7UBMg6yPEeHBGAMewe2PGIU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=t4JBkgDCxJs7ZBxB8pKpG0vrhTM%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oIWWGYchvCPQDAL7UBMg6yPEeHBGAMewe2PGIU~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=O3KSQtKk7EkdvbJAQ61fJRU%2Bt30%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "两京十五日热度破万",
+      "summary": "王者荣耀孙膑玩法升级",
       "category": "娱乐"
     },
     {
-      "rank": 43,
-      "title": "秋冬温柔紫色系穿搭",
-      "hot": 7704660,
+      "rank": 42,
+      "title": "冬季要把可可系大衣焊在身上",
+      "hot": 7649575,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E6%B8%A9%E6%9F%94%E7%B4%AB%E8%89%B2%E7%B3%BB%E7%A9%BF%E6%90%AD",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813/oQKJgCDAAIrAFAhYnDfC9cTZheYNVlAIAEA0aE~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ruUC5KvE5y5GxdwK4gr3FMjr%2Bhg%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%86%AC%E5%AD%A3%E8%A6%81%E6%8A%8A%E5%8F%AF%E5%8F%AF%E7%B3%BB%E5%A4%A7%E8%A1%A3%E7%84%8A%E5%9C%A8%E8%BA%AB%E4%B8%8A",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813/o0rAENNAADEjDgAAsOuCfFo1qAN7IIV59TDeuA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ngyyKx5mtaUOhhPpoMu%2Fd%2FG4eUA%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1760,38 +1721,79 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1795916907,
-        "group_id": "7561034233377674531",
-        "hot_value": 7704660,
+        "event_time": 1796097756,
+        "group_id": "7712450783845094683",
+        "hot_value": 7649575,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 43,
+        "label": 17,
+        "position": 42,
         "related_words": null,
-        "sentence_id": "2770349",
+        "sentence_id": "2773911",
         "sentence_tag": 16000,
         "video_count": 3,
-        "word": "秋冬温柔紫色系穿搭",
+        "word": "冬季要把可可系大衣焊在身上",
         "word_cover": {
-          "uri": "tos-cn-i-0813/oQKJgCDAAIrAFAhYnDfC9cTZheYNVlAIAEA0aE",
+          "uri": "tos-cn-i-0813/o0rAENNAADEjDgAAsOuCfFo1qAN7IIV59TDeuA",
           "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813/oQKJgCDAAIrAFAhYnDfC9cTZheYNVlAIAEA0aE~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ruUC5KvE5y5GxdwK4gr3FMjr%2Bhg%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-i-0813/oQKJgCDAAIrAFAhYnDfC9cTZheYNVlAIAEA0aE~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=j96%2BVeDMHn1zIetyuob8BRWj9f0%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/oQKJgCDAAIrAFAhYnDfC9cTZheYNVlAIAEA0aE~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=qYtdq%2Ff6j622YTh8d9K1AKuErxM%3D&from=3218412987"
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813/o0rAENNAADEjDgAAsOuCfFo1qAN7IIV59TDeuA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ngyyKx5mtaUOhhPpoMu%2Fd%2FG4eUA%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813/o0rAENNAADEjDgAAsOuCfFo1qAN7IIV59TDeuA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=4bZamQM4HJMvh9nQbHNKokr0JWY%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813/o0rAENNAADEjDgAAsOuCfFo1qAN7IIV59TDeuA~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=vYDmBEej0Y6RbudDr3oFh1%2BjCtw%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "秋冬温柔紫色系穿搭推荐",
+      "summary": "冬季可可系大衣穿搭推荐",
+      "category": "生活"
+    },
+    {
+      "rank": 43,
+      "title": "等一场十二月的奇迹",
+      "hot": 7649295,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo4MgiCEAe9CAIDEBCFrA0ADwin6AEoKfNDAg7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=j1ApHNqfLMVyY2%2Bkz%2BVnmQPFmT4%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796047023,
+        "group_id": "7156933202656761121",
+        "hot_value": 7649295,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 43,
+        "related_words": null,
+        "sentence_id": "2773360",
+        "sentence_tag": 20002,
+        "video_count": 6,
+        "word": "等一场十二月的奇迹",
+        "word_cover": {
+          "uri": "tos-cn-i-0813c000-ce/oo4MgiCEAe9CAIDEBCFrA0ADwin6AEoKfNDAg7",
+          "url_list": [
+            "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo4MgiCEAe9CAIDEBCFrA0ADwin6AEoKfNDAg7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=j1ApHNqfLMVyY2%2Bkz%2BVnmQPFmT4%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo4MgiCEAe9CAIDEBCFrA0ADwin6AEoKfNDAg7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=p1pdVSbLIS1iWuQRrxYHvkGu1wU%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-i-0813c000-ce/oo4MgiCEAe9CAIDEBCFrA0ADwin6AEoKfNDAg7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=iw8W3MYC%2FUS5E1ES77YexfgmRQY%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "期待十二月奇迹到来",
       "category": "生活"
     },
     {
       "rank": 44,
-      "title": "十秒搞定妈生卧蚕画法",
-      "hot": 7704175,
+      "title": "味精填海脑洞笑到肚子疼",
+      "hot": 7647914,
       "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%8D%81%E7%A7%92%E6%90%9E%E5%AE%9A%E5%A6%88%E7%94%9F%E5%8D%A7%E8%9A%95%E7%94%BB%E6%B3%95",
-      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/o4jciQ2Ai7Hv8wLBIPAB5uaDvAInPY0UdIIYw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=f26GdDkeyRQz293eIFzrTxejbEM%3D&from=3218412987",
+      "url": "https://www.douyin.com/search/%E5%91%B3%E7%B2%BE%E5%A1%AB%E6%B5%B7%E8%84%91%E6%B4%9E%E7%AC%91%E5%88%B0%E8%82%9A%E5%AD%90%E7%96%BC",
+      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYzQgE6I9UtQrAjfTtKCQcghlDCDABFHCFYAeI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qcgAQb5arQXjO4f9rhEUbtb5JuI%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1801,79 +1803,161 @@
         "discuss_video_count": 1,
         "display_style": 0,
         "drift_info": null,
-        "event_time": 1796007830,
-        "group_id": "7713129881677485327",
-        "hot_value": 7704175,
-        "hotlist_param": "{\"version\":1}",
-        "label": 0,
-        "position": 44,
-        "related_words": null,
-        "sentence_id": "2771957",
-        "sentence_tag": 16000,
-        "video_count": 2,
-        "word": "十秒搞定妈生卧蚕画法",
-        "word_cover": {
-          "uri": "tos-cn-p-0015/o4jciQ2Ai7Hv8wLBIPAB5uaDvAInPY0UdIIYw",
-          "url_list": [
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/o4jciQ2Ai7Hv8wLBIPAB5uaDvAInPY0UdIIYw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=f26GdDkeyRQz293eIFzrTxejbEM%3D&from=3218412987",
-            "https://p5-sign.douyinpic.com/tos-cn-p-0015/o4jciQ2Ai7Hv8wLBIPAB5uaDvAInPY0UdIIYw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=WS9O1y5OaXE0VCTN63oVSlIQae0%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4jciQ2Ai7Hv8wLBIPAB5uaDvAInPY0UdIIYw~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=74%2BgyNGsxnlLSLqU%2Fv5%2FfeqCkio%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "十秒搞定妈生卧蚕画法",
-      "category": "生活"
-    },
-    {
-      "rank": 45,
-      "title": "谁不想接姜月初飞升事业运",
-      "hot": 7704123,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E8%B0%81%E4%B8%8D%E6%83%B3%E6%8E%A5%E5%A7%9C%E6%9C%88%E5%88%9D%E9%A3%9E%E5%8D%87%E4%BA%8B%E4%B8%9A%E8%BF%90",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYQBIbaLAL3wTT31woiA4wCBEzBYgupIPviUD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5A5nHE8awd4QuctebiCUWUPrTSc%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795921208,
-        "group_id": "7712463486630876435",
-        "hot_value": 7704123,
+        "event_time": 1796036923,
+        "group_id": "7712063354224071946",
+        "hot_value": 7647914,
         "hotlist_param": "{\"version\":1}",
         "label": 3,
-        "position": 45,
+        "position": 44,
         "related_words": null,
-        "sentence_id": "2770471",
+        "sentence_id": "2773109",
         "sentence_tag": 13000,
-        "video_count": 6,
-        "word": "谁不想接姜月初飞升事业运",
+        "video_count": 1,
+        "word": "味精填海脑洞笑到肚子疼",
         "word_cover": {
-          "uri": "tos-cn-p-0015/oYQBIbaLAL3wTT31woiA4wCBEzBYgupIPviUD",
+          "uri": "tos-cn-p-0015/oYzQgE6I9UtQrAjfTtKCQcghlDCDABFHCFYAeI",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYQBIbaLAL3wTT31woiA4wCBEzBYgupIPviUD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=5A5nHE8awd4QuctebiCUWUPrTSc%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYQBIbaLAL3wTT31woiA4wCBEzBYgupIPviUD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=AV6PzVqY0Utot3lpaX5hdji8%2FU4%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYQBIbaLAL3wTT31woiA4wCBEzBYgupIPviUD~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=xswUMYPYbljxfI0gl%2BIYYMsBiHQ%3D&from=3218412987"
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oYzQgE6I9UtQrAjfTtKCQcghlDCDABFHCFYAeI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qcgAQb5arQXjO4f9rhEUbtb5JuI%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYzQgE6I9UtQrAjfTtKCQcghlDCDABFHCFYAeI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=4F1FjXwspaHWgOS8J86n16S8uFk%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYzQgE6I9UtQrAjfTtKCQcghlDCDABFHCFYAeI~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=D9%2FeIXaDP08l1lQE0TRaChya87o%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
         "word_type": 1
       },
-      "summary": "姜月初飞升事业运引热议",
+      "summary": "味精填海脑洞搞笑引热议",
       "category": "娱乐"
     },
     {
+      "rank": 45,
+      "title": "开封大爷的炸萝卜丸子到底多好吃",
+      "hot": 7647623,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E5%BC%80%E5%B0%81%E5%A4%A7%E7%88%B7%E7%9A%84%E7%82%B8%E8%90%9D%E5%8D%9C%E4%B8%B8%E5%AD%90%E5%88%B0%E5%BA%95%E5%A4%9A%E5%A5%BD%E5%90%83",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o8GCFfiAAubGKpiUaen7JpetBBBLW7IWAgYgxd~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=lsOwf76UDJmuDunzVVxB3NKkoDI%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796002446,
+        "group_id": "7712810273795544383",
+        "hot_value": 7647623,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 45,
+        "related_words": null,
+        "sentence_id": "2771745",
+        "sentence_tag": 9000,
+        "video_count": 3,
+        "word": "开封大爷的炸萝卜丸子到底多好吃",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/o8GCFfiAAubGKpiUaen7JpetBBBLW7IWAgYgxd",
+          "url_list": [
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o8GCFfiAAubGKpiUaen7JpetBBBLW7IWAgYgxd~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=lsOwf76UDJmuDunzVVxB3NKkoDI%3D&from=3218412987",
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015/o8GCFfiAAubGKpiUaen7JpetBBBLW7IWAgYgxd~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=KgzDVq4mgYIchfDmGrD%2B4O4uJg4%3D&from=3218412987",
+            "https://p3-sign.douyinpic.com/tos-cn-p-0015/o8GCFfiAAubGKpiUaen7JpetBBBLW7IWAgYgxd~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=ImwThxJEXRGsWXbJWqU0%2BJUFyH0%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "开封大爷炸萝卜丸子走红",
+      "category": "生活"
+    },
+    {
       "rank": 46,
+      "title": "非洲菊花环好出片",
+      "hot": 7645481,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E9%9D%9E%E6%B4%B2%E8%8F%8A%E8%8A%B1%E7%8E%AF%E5%A5%BD%E5%87%BA%E7%89%87",
+      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qr2OHshahVgCFoOCHkTgYvnf%2B%2Fs%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796018746,
+        "group_id": "7712687077637133619",
+        "hot_value": 7645481,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 46,
+        "related_words": null,
+        "sentence_id": "2772330",
+        "sentence_tag": 16000,
+        "video_count": 5,
+        "word": "非洲菊花环好出片",
+        "word_cover": {
+          "uri": "tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7",
+          "url_list": [
+            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=qr2OHshahVgCFoOCHkTgYvnf%2B%2Fs%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=Kr5iyXLIXgwtVvx1wyRUMF5Jp7M%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/okEYCj4ELz9MLQ1IrBFrAHQDw4ofiElTfADAH7~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=yNAThYOAP8yawCoyqAG5mHsZ4LM%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "非洲菊花环拍照出片",
+      "category": "生活"
+    },
+    {
+      "rank": 47,
+      "title": "冬天属于短外套还是长外套",
+      "hot": 7644512,
+      "hotText": "",
+      "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%B1%9E%E4%BA%8E%E7%9F%AD%E5%A4%96%E5%A5%97%E8%BF%98%E6%98%AF%E9%95%BF%E5%A4%96%E5%A5%97",
+      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=C%2B3NQtXtigU3SUFuRwFpODM1n3w%3D&from=3218412987",
+      "source": "douyin",
+      "sourceName": "抖音",
+      "raw": {
+        "article_detail_count": 0,
+        "aweme_infos": null,
+        "can_extend_detail": false,
+        "discuss_video_count": 1,
+        "display_style": 0,
+        "drift_info": null,
+        "event_time": 1796008534,
+        "group_id": "7704863709839381814",
+        "hot_value": 7644512,
+        "hotlist_param": "{\"version\":1}",
+        "label": 0,
+        "position": 47,
+        "related_words": null,
+        "sentence_id": "2771994",
+        "sentence_tag": 16000,
+        "video_count": 3,
+        "word": "冬天属于短外套还是长外套",
+        "word_cover": {
+          "uri": "tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v",
+          "url_list": [
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=C%2B3NQtXtigU3SUFuRwFpODM1n3w%3D&from=3218412987",
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=3CL3L0RvvBetms%2FvHvGt%2BFDmZ9c%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/o0B0QeWuvfIJJKSMCGMAQfM22HsAPEoDfOQI8v~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=yVbYGLs4fKCEZEBnol4m1qIcDAg%3D&from=3218412987"
+          ]
+        },
+        "word_sub_board": null,
+        "word_type": 1
+      },
+      "summary": "冬天短外套与长外套之争",
+      "category": "生活"
+    },
+    {
+      "rank": 48,
       "title": "把繁荣主义带进冬天",
-      "hot": 7699586,
+      "hot": 7643661,
       "hotText": "",
       "url": "https://www.douyin.com/search/%E6%8A%8A%E7%B9%81%E8%8D%A3%E4%B8%BB%E4%B9%89%E5%B8%A6%E8%BF%9B%E5%86%AC%E5%A4%A9",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=6UbI4HeS4fzsMbF6LuZS3mbanVQ%3D&from=3218412987",
+      "cover": "https://p9-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=EwYdoatc5%2Bcp96g8Mab9V7uGYAQ%3D&from=3218412987",
       "source": "douyin",
       "sourceName": "抖音",
       "raw": {
@@ -1885,10 +1969,10 @@
         "drift_info": null,
         "event_time": 1796005608,
         "group_id": "7708786280301417769",
-        "hot_value": 7699586,
+        "hot_value": 7643661,
         "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 46,
+        "label": 0,
+        "position": 48,
         "related_words": null,
         "sentence_id": "2771866",
         "sentence_tag": 16000,
@@ -1897,9 +1981,9 @@
         "word_cover": {
           "uri": "tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN",
           "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=6UbI4HeS4fzsMbF6LuZS3mbanVQ%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=OYym0sT2zJ4Xs%2FRkS7lkMShASrI%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=cZ6ErwqDwwY3mbMaGvppFmhzSBA%3D&from=3218412987"
+            "https://p9-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=EwYdoatc5%2Bcp96g8Mab9V7uGYAQ%3D&from=3218412987",
+            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=eh3vElw%2Bmy9LWnv0oyVpZKPvllk%3D&from=3218412987",
+            "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQ1fQ3UGAi27AgUXWpggxwXJBXBwaH8eCf48MN~noop.jpeg?lk3s=bfd515bb&x-expires=1796162400&x-signature=pN9tQsyd%2FLrUT6XBHOwMOaYECAQ%3D&from=3218412987"
           ]
         },
         "word_sub_board": null,
@@ -1907,170 +1991,6 @@
       },
       "summary": "把繁荣主义带进冬天",
       "category": "其他"
-    },
-    {
-      "rank": 47,
-      "title": "冬日户外穿搭日记",
-      "hot": 7696077,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%88%B7%E5%A4%96%E7%A9%BF%E6%90%AD%E6%97%A5%E8%AE%B0",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/okDduNIAMAALSIffAZ2TPIeUAjG4CIAQfAGs4R~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=iABYb6ZX5LSjBZC0BtiBOaknx6U%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795919036,
-        "group_id": "7314465011073815844",
-        "hot_value": 7696077,
-        "hotlist_param": "{\"version\":1}",
-        "label": 3,
-        "position": 47,
-        "related_words": null,
-        "sentence_id": "2770412",
-        "sentence_tag": 16000,
-        "video_count": 3,
-        "word": "冬日户外穿搭日记",
-        "word_cover": {
-          "uri": "tos-cn-i-0813c001/okDduNIAMAALSIffAZ2TPIeUAjG4CIAQfAGs4R",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813c001/okDduNIAMAALSIffAZ2TPIeUAjG4CIAQfAGs4R~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=iABYb6ZX5LSjBZC0BtiBOaknx6U%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-i-0813c001/okDduNIAMAALSIffAZ2TPIeUAjG4CIAQfAGs4R~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=ESnVo3pN0Zg5pmAWymof0KEbEGU%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-i-0813c001/okDduNIAMAALSIffAZ2TPIeUAjG4CIAQfAGs4R~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=vZbmSFg4pgeeGq4JwSRjvvZXJ1o%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "冬日户外穿搭日记分享",
-      "category": "生活"
-    },
-    {
-      "rank": 48,
-      "title": "和伍六七一起守护小鸡岛",
-      "hot": 7693160,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E5%92%8C%E4%BC%8D%E5%85%AD%E4%B8%83%E4%B8%80%E8%B5%B7%E5%AE%88%E6%8A%A4%E5%B0%8F%E9%B8%A1%E5%B2%9B",
-      "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/c8335bd1bc8e401a9e4b69c6d53caea5~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=CSBWw49%2FgVoCbObAHdfjd9m%2BYFw%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795936430,
-        "group_id": "6948488258666550531",
-        "hot_value": 7693160,
-        "hotlist_param": "{\"version\":1}",
-        "label": 0,
-        "position": 48,
-        "related_words": null,
-        "sentence_id": "2770862",
-        "sentence_tag": 13000,
-        "video_count": 3,
-        "word": "和伍六七一起守护小鸡岛",
-        "word_cover": {
-          "uri": "tos-cn-i-dy/c8335bd1bc8e401a9e4b69c6d53caea5",
-          "url_list": [
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/c8335bd1bc8e401a9e4b69c6d53caea5~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=CSBWw49%2FgVoCbObAHdfjd9m%2BYFw%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-i-dy/c8335bd1bc8e401a9e4b69c6d53caea5~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=%2FmOWAxQw1P9Mp0XT%2BNUcFvw9TBY%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-i-dy/c8335bd1bc8e401a9e4b69c6d53caea5~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=8WpIBxUYnECbOHUju%2BBvMh7eXWw%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "和伍六七一起守护小鸡岛",
-      "category": "娱乐"
-    },
-    {
-      "rank": 49,
-      "title": "秋冬基础款搭配公式",
-      "hot": 7683960,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%90%AD%E9%85%8D%E5%85%AC%E5%BC%8F",
-      "cover": "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUEXAloCrFAAHAsAIrEDhjfyQAMewsmgEeVZ39~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Wk04P%2B%2F92VCoZty7xAwkil7xfRQ%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795920174,
-        "group_id": "7541683595540157731",
-        "hot_value": 7683960,
-        "hotlist_param": "{\"version\":1}",
-        "label": 0,
-        "position": 49,
-        "related_words": null,
-        "sentence_id": "2770448",
-        "sentence_tag": 16000,
-        "video_count": 3,
-        "word": "秋冬基础款搭配公式",
-        "word_cover": {
-          "uri": "tos-cn-i-0813c000-ce/oUEXAloCrFAAHAsAIrEDhjfyQAMewsmgEeVZ39",
-          "url_list": [
-            "https://p11-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUEXAloCrFAAHAsAIrEDhjfyQAMewsmgEeVZ39~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=Wk04P%2B%2F92VCoZty7xAwkil7xfRQ%3D&from=3218412987",
-            "https://p26-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUEXAloCrFAAHAsAIrEDhjfyQAMewsmgEeVZ39~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=2jSHSX3gG3depjQ22Kf%2FD%2F5hAm4%3D&from=3218412987",
-            "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUEXAloCrFAAHAsAIrEDhjfyQAMewsmgEeVZ39~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=HopexSdR8gqo69P9Q7U126e0QZk%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "秋冬基础款搭配公式",
-      "category": "生活"
-    },
-    {
-      "rank": 50,
-      "title": "沉浸式吃巧克力",
-      "hot": 7682101,
-      "hotText": "",
-      "url": "https://www.douyin.com/search/%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B",
-      "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIgE4SrQVbPDbB8SwQnkqfEeFAA9oEChFub5QI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=7GmGFHx%2Bgl%2FSZFfLy%2Bynf7A7QWg%3D&from=3218412987",
-      "source": "douyin",
-      "sourceName": "抖音",
-      "raw": {
-        "article_detail_count": 0,
-        "aweme_infos": null,
-        "can_extend_detail": false,
-        "discuss_video_count": 1,
-        "display_style": 0,
-        "drift_info": null,
-        "event_time": 1795921793,
-        "group_id": "6966801974017905931",
-        "hot_value": 7682101,
-        "hotlist_param": "{\"version\":1}",
-        "label": 0,
-        "position": 50,
-        "related_words": null,
-        "sentence_id": "2770489",
-        "sentence_tag": 9000,
-        "video_count": 3,
-        "word": "沉浸式吃巧克力",
-        "word_cover": {
-          "uri": "tos-cn-p-0015c000-ce/oIgE4SrQVbPDbB8SwQnkqfEeFAA9oEChFub5QI",
-          "url_list": [
-            "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIgE4SrQVbPDbB8SwQnkqfEeFAA9oEChFub5QI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=7GmGFHx%2Bgl%2FSZFfLy%2Bynf7A7QWg%3D&from=3218412987",
-            "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIgE4SrQVbPDbB8SwQnkqfEeFAA9oEChFub5QI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=c%2F2SAdrq2uZxyKR41Lw62itmmNU%3D&from=3218412987",
-            "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oIgE4SrQVbPDbB8SwQnkqfEeFAA9oEChFub5QI~noop.jpeg?lk3s=bfd515bb&x-expires=1796047200&x-signature=q%2FLDnw6B4nKlwrx%2FFhA4KdCQTVM%3D&from=3218412987"
-          ]
-        },
-        "word_sub_board": null,
-        "word_type": 1
-      },
-      "summary": "沉浸式吃巧克力体验",
-      "category": "生活"
     }
   ],
   "error": "",
