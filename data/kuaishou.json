@@ -1,1135 +1,1135 @@
 {
   "id": "kuaishou",
   "name": "快手",
-  "updatedAt": "2026-12-23T14:56:27+08:00",
+  "updatedAt": "2026-12-24T15:08:34+08:00",
   "status": "ok",
   "items": [
     {
       "rank": 1,
-      "title": "美国著名演员伊斯特伍德去世",
-      "hot": 13282000,
+      "title": "长津湖战役胜利76周年",
+      "hot": 12075000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%BE%8E%E5%9B%BD%E8%91%97%E5%90%8D%E6%BC%94%E5%91%98%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96",
-      "cover": "./data/covers/2e7c5680443cbaf2.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A976%E5%91%A8%E5%B9%B4",
+      "cover": "./data/covers/53c36b5663906e52.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 1,
-        "title": "美国著名演员伊斯特伍德去世",
-        "heat": "1328.2万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%BE%8E%E5%9B%BD%E8%91%97%E5%90%8D%E6%BC%94%E5%91%98%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96",
+        "title": "长津湖战役胜利76周年",
+        "heat": "1207.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A976%E5%91%A8%E5%B9%B4",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "美国著名演员伊斯特伍德去世"
+          "origin_id": "长津湖战役胜利76周年"
         }
       },
-      "summary": "美国演员伊斯特伍德去世",
-      "category": "娱乐"
+      "summary": "长津湖战役胜利76周年纪念",
+      "category": "社会民生"
     },
     {
       "rank": 2,
-      "title": "徐刘蔚被双开",
-      "hot": 12868000,
+      "title": "辽宁一渔船发生翻扣7人失联",
+      "hot": 12070000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E5%8F%8C%E5%BC%80",
-      "cover": "./data/covers/ef726a35b13b7879.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%BE%BD%E5%AE%81%E4%B8%80%E6%B8%94%E8%88%B9%E5%8F%91%E7%94%9F%E7%BF%BB%E6%89%A37%E4%BA%BA%E5%A4%B1%E8%81%94",
+      "cover": "./data/covers/fff09684b924e530.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 2,
-        "title": "徐刘蔚被双开",
-        "heat": "1286.8万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E5%8F%8C%E5%BC%80",
+        "title": "辽宁一渔船发生翻扣7人失联",
+        "heat": "1207万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%BE%BD%E5%AE%81%E4%B8%80%E6%B8%94%E8%88%B9%E5%8F%91%E7%94%9F%E7%BF%BB%E6%89%A37%E4%BA%BA%E5%A4%B1%E8%81%94",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "徐刘蔚被双开"
+          "origin_id": "辽宁一渔船发生翻扣7人失联"
         }
       },
-      "summary": "徐刘蔚被双开",
+      "summary": "辽宁渔船翻扣7人失联",
       "category": "社会民生"
     },
     {
       "rank": 3,
-      "title": "两家在华日企擅自大量出口金属镓",
-      "hot": 12453000,
+      "title": "双节临近花市热气腾腾",
+      "hot": 12067000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%A4%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%97%A5%E4%BC%81%E6%93%85%E8%87%AA%E5%A4%A7%E9%87%8F%E5%87%BA%E5%8F%A3%E9%87%91%E5%B1%9E%E9%95%93",
-      "cover": "./data/covers/95183dc1457a354e.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%8C%E8%8A%82%E4%B8%B4%E8%BF%91%E8%8A%B1%E5%B8%82%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE",
+      "cover": "./data/covers/6eda40bcd0881847.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 3,
-        "title": "两家在华日企擅自大量出口金属镓",
-        "heat": "1245.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%A4%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%97%A5%E4%BC%81%E6%93%85%E8%87%AA%E5%A4%A7%E9%87%8F%E5%87%BA%E5%8F%A3%E9%87%91%E5%B1%9E%E9%95%93",
+        "title": "双节临近花市热气腾腾",
+        "heat": "1206.7万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%8C%E8%8A%82%E4%B8%B4%E8%BF%91%E8%8A%B1%E5%B8%82%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "两家在华日企擅自大量出口金属镓"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "双节临近花市热气腾腾"
         }
       },
-      "summary": "两家在华日企擅自大量出口金属镓",
-      "category": "财经"
+      "summary": "双节临近花市生意红火",
+      "category": "生活"
     },
     {
       "rank": 4,
-      "title": "新规后电视开机仍有广告的原因",
-      "hot": 11428000,
+      "title": "儿科医生性侵70余人获刑12年",
+      "hot": 12066000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%96%B0%E8%A7%84%E5%90%8E%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%BB%8D%E6%9C%89%E5%B9%BF%E5%91%8A%E7%9A%84%E5%8E%9F%E5%9B%A0",
-      "cover": "./data/covers/118380fb33967fd1.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4",
+      "cover": "./data/covers/9c517ec0663d9a48.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 4,
-        "title": "新规后电视开机仍有广告的原因",
-        "heat": "1142.8万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%96%B0%E8%A7%84%E5%90%8E%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E4%BB%8D%E6%9C%89%E5%B9%BF%E5%91%8A%E7%9A%84%E5%8E%9F%E5%9B%A0",
+        "title": "儿科医生性侵70余人获刑12年",
+        "heat": "1206.6万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%84%BF%E7%A7%91%E5%8C%BB%E7%94%9F%E6%80%A7%E4%BE%B570%E4%BD%99%E4%BA%BA%E8%8E%B7%E5%88%9112%E5%B9%B4",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "新规后电视开机仍有广告的原因"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "儿科医生性侵70余人获刑12年"
         }
       },
-      "summary": "新规后电视开机仍有广告的原因",
+      "summary": "儿科医生性侵70余人获刑12年",
       "category": "社会民生"
     },
     {
       "rank": 5,
-      "title": "刘德华伴舞赖文慧红馆首现身",
-      "hot": 11113000,
+      "title": "零下40度到底冷到什么程度",
+      "hot": 12065000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%88%98%E5%BE%B7%E5%8D%8E%E4%BC%B4%E8%88%9E%E8%B5%96%E6%96%87%E6%85%A7%E7%BA%A2%E9%A6%86%E9%A6%96%E7%8E%B0%E8%BA%AB",
-      "cover": "./data/covers/e65eab612556486c.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9B%B6%E4%B8%8B40%E5%BA%A6%E5%88%B0%E5%BA%95%E5%86%B7%E5%88%B0%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%A6",
+      "cover": "./data/covers/8e4d48b92e51f11f.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 5,
-        "title": "刘德华伴舞赖文慧红馆首现身",
-        "heat": "1111.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%88%98%E5%BE%B7%E5%8D%8E%E4%BC%B4%E8%88%9E%E8%B5%96%E6%96%87%E6%85%A7%E7%BA%A2%E9%A6%86%E9%A6%96%E7%8E%B0%E8%BA%AB",
+        "title": "零下40度到底冷到什么程度",
+        "heat": "1206.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9B%B6%E4%B8%8B40%E5%BA%A6%E5%88%B0%E5%BA%95%E5%86%B7%E5%88%B0%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%A6",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "刘德华伴舞赖文慧红馆首现身"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "零下40度到底冷到什么程度"
         }
       },
-      "summary": "刘德华伴舞赖文慧红馆首现身",
-      "category": "娱乐"
+      "summary": "零下40度到底有多冷引热议",
+      "category": "生活"
     },
     {
       "rank": 6,
-      "title": "用写给自己的文案让2026幸福收尾",
-      "hot": 10956000,
+      "title": "俄警告美勿对古巴轻举妄动",
+      "hot": 11860000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%94%A8%E5%86%99%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84%E6%96%87%E6%A1%88%E8%AE%A92026%E5%B9%B8%E7%A6%8F%E6%94%B6%E5%B0%BE",
-      "cover": "./data/covers/dbffab584f4eb977.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BF%84%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%8B%BF%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BD%BB%E4%B8%BE%E5%A6%84%E5%8A%A8",
+      "cover": "./data/covers/1744fb3eeb14b479.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 6,
-        "title": "用写给自己的文案让2026幸福收尾",
-        "heat": "1095.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%94%A8%E5%86%99%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84%E6%96%87%E6%A1%88%E8%AE%A92026%E5%B9%B8%E7%A6%8F%E6%94%B6%E5%B0%BE",
+        "title": "俄警告美勿对古巴轻举妄动",
+        "heat": "1186万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BF%84%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%8B%BF%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BD%BB%E4%B8%BE%E5%A6%84%E5%8A%A8",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "用写给自己的文案让2026幸福收尾"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "俄警告美勿对古巴轻举妄动"
         }
       },
-      "summary": "用文案让2026幸福收尾",
-      "category": "生活"
+      "summary": "俄警告美勿对古巴轻举妄动",
+      "category": "其他"
     },
     {
       "rank": 7,
-      "title": "朱一龙成都街拍",
-      "hot": 10877000,
+      "title": "隐瞒之事丈夫自曝从未爱过妻子",
+      "hot": 11536000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9C%B1%E4%B8%80%E9%BE%99%E6%88%90%E9%83%BD%E8%A1%97%E6%8B%8D",
-      "cover": "./data/covers/b0b446fc8c580ac2.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9A%90%E7%9E%92%E4%B9%8B%E4%BA%8B%E4%B8%88%E5%A4%AB%E8%87%AA%E6%9B%9D%E4%BB%8E%E6%9C%AA%E7%88%B1%E8%BF%87%E5%A6%BB%E5%AD%90",
+      "cover": "./data/covers/47cf8da1ea586c74.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 7,
-        "title": "朱一龙成都街拍",
-        "heat": "1087.7万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9C%B1%E4%B8%80%E9%BE%99%E6%88%90%E9%83%BD%E8%A1%97%E6%8B%8D",
+        "title": "隐瞒之事丈夫自曝从未爱过妻子",
+        "heat": "1153.6万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9A%90%E7%9E%92%E4%B9%8B%E4%BA%8B%E4%B8%88%E5%A4%AB%E8%87%AA%E6%9B%9D%E4%BB%8E%E6%9C%AA%E7%88%B1%E8%BF%87%E5%A6%BB%E5%AD%90",
         "extra": {
           "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
           "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "朱一龙成都街拍"
+          "origin_id": "隐瞒之事丈夫自曝从未爱过妻子"
         }
       },
-      "summary": "朱一龙成都街拍",
-      "category": "娱乐"
+      "summary": "丈夫自曝从未爱过妻子引热议",
+      "category": "社会民生"
     },
     {
       "rank": 8,
-      "title": "胡先煦那英合唱白天不懂夜的黑",
-      "hot": 10837000,
+      "title": "2026这一年的你辛苦了",
+      "hot": 11374000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%83%A1%E5%85%88%E7%85%A6%E9%82%A3%E8%8B%B1%E5%90%88%E5%94%B1%E7%99%BD%E5%A4%A9%E4%B8%8D%E6%87%82%E5%A4%9C%E7%9A%84%E9%BB%91",
-      "cover": "./data/covers/ce627565b84d6053.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=2026%E8%BF%99%E4%B8%80%E5%B9%B4%E7%9A%84%E4%BD%A0%E8%BE%9B%E8%8B%A6%E4%BA%86",
+      "cover": "./data/covers/edb69ed608cfe477.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 8,
-        "title": "胡先煦那英合唱白天不懂夜的黑",
-        "heat": "1083.7万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%83%A1%E5%85%88%E7%85%A6%E9%82%A3%E8%8B%B1%E5%90%88%E5%94%B1%E7%99%BD%E5%A4%A9%E4%B8%8D%E6%87%82%E5%A4%9C%E7%9A%84%E9%BB%91",
+        "title": "2026这一年的你辛苦了",
+        "heat": "1137.4万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=2026%E8%BF%99%E4%B8%80%E5%B9%B4%E7%9A%84%E4%BD%A0%E8%BE%9B%E8%8B%A6%E4%BA%86",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "胡先煦那英合唱白天不懂夜的黑"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_exclusive3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_exclusive3x.png",
+          "origin_id": "2026这一年的你辛苦了"
         }
       },
-      "summary": "胡先煦那英合唱白天不懂夜的黑",
-      "category": "娱乐"
+      "summary": "2026年辛苦了引共鸣",
+      "category": "生活"
     },
     {
       "rank": 9,
-      "title": "台南一宿舍大火有多人伤亡",
-      "hot": 10798000,
+      "title": "香港把夹公仔列入赌博修例规管",
+      "hot": 11212000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%B0%E5%8D%97%E4%B8%80%E5%AE%BF%E8%88%8D%E5%A4%A7%E7%81%AB%E6%9C%89%E5%A4%9A%E4%BA%BA%E4%BC%A4%E4%BA%A1",
-      "cover": "./data/covers/9587f13c9f9937a9.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%A6%99%E6%B8%AF%E6%8A%8A%E5%A4%B9%E5%85%AC%E4%BB%94%E5%88%97%E5%85%A5%E8%B5%8C%E5%8D%9A%E4%BF%AE%E4%BE%8B%E8%A7%84%E7%AE%A1",
+      "cover": "./data/covers/1a5e329d46a7f8a5.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 9,
-        "title": "台南一宿舍大火有多人伤亡",
-        "heat": "1079.8万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%B0%E5%8D%97%E4%B8%80%E5%AE%BF%E8%88%8D%E5%A4%A7%E7%81%AB%E6%9C%89%E5%A4%9A%E4%BA%BA%E4%BC%A4%E4%BA%A1",
+        "title": "香港把夹公仔列入赌博修例规管",
+        "heat": "1121.2万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%A6%99%E6%B8%AF%E6%8A%8A%E5%A4%B9%E5%85%AC%E4%BB%94%E5%88%97%E5%85%A5%E8%B5%8C%E5%8D%9A%E4%BF%AE%E4%BE%8B%E8%A7%84%E7%AE%A1",
         "extra": {
           "icon": "https://images.weserv.nl/?url=hw2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
           "original_url": "https://hw2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "台南一宿舍大火有多人伤亡"
+          "origin_id": "香港把夹公仔列入赌博修例规管"
         }
       },
-      "summary": "台南一宿舍大火有多人伤亡",
+      "summary": "香港将夹公仔列入赌博规管",
       "category": "社会民生"
     },
     {
       "rank": 10,
-      "title": "31岁女子被送进戒网瘾机构遭虐待",
-      "hot": 10587000,
+      "title": "郭二娃被执行死刑",
+      "hot": 11010000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=31%E5%B2%81%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%80%81%E8%BF%9B%E6%88%92%E7%BD%91%E7%98%BE%E6%9C%BA%E6%9E%84%E9%81%AD%E8%99%90%E5%BE%85",
-      "cover": "./data/covers/68a131863d2facc7.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
+      "cover": "./data/covers/709005b88d3e9e73.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 10,
-        "title": "31岁女子被送进戒网瘾机构遭虐待",
-        "heat": "1058.7万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=31%E5%B2%81%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%80%81%E8%BF%9B%E6%88%92%E7%BD%91%E7%98%BE%E6%9C%BA%E6%9E%84%E9%81%AD%E8%99%90%E5%BE%85",
+        "title": "郭二娃被执行死刑",
+        "heat": "1101万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "31岁女子被送进戒网瘾机构遭虐待"
+          "origin_id": "郭二娃被执行死刑"
         }
       },
-      "summary": "31岁女子被送戒网瘾机构遭虐待",
+      "summary": "郭二娃被执行死刑",
       "category": "社会民生"
     },
     {
       "rank": 11,
-      "title": "厄尔尼诺现象预计于1月达到峰值",
-      "hot": 10376000,
+      "title": "新加坡巴士连撞45车司机被击毙",
+      "hot": 10576000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E7%8E%B0%E8%B1%A1%E9%A2%84%E8%AE%A1%E4%BA%8E1%E6%9C%88%E8%BE%BE%E5%88%B0%E5%B3%B0%E5%80%BC",
-      "cover": "./data/covers/67391a395a51ae3e.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B7%B4%E5%A3%AB%E8%BF%9E%E6%92%9E45%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E5%87%BB%E6%AF%99",
+      "cover": "./data/covers/968b230f60ea16b2.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 11,
-        "title": "厄尔尼诺现象预计于1月达到峰值",
-        "heat": "1037.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E7%8E%B0%E8%B1%A1%E9%A2%84%E8%AE%A1%E4%BA%8E1%E6%9C%88%E8%BE%BE%E5%88%B0%E5%B3%B0%E5%80%BC",
+        "title": "新加坡巴士连撞45车司机被击毙",
+        "heat": "1057.6万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%B7%B4%E5%A3%AB%E8%BF%9E%E6%92%9E45%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%A2%AB%E5%87%BB%E6%AF%99",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "厄尔尼诺现象预计于1月达到峰值"
+          "origin_id": "新加坡巴士连撞45车司机被击毙"
         }
       },
-      "summary": "厄尔尼诺现象预计1月达峰值",
+      "summary": "新加坡巴士连撞45车司机被击毙",
       "category": "其他"
     },
     {
       "rank": 12,
-      "title": "伊朗当局未直接回应特朗普会晤",
-      "hot": 10354000,
+      "title": "沈腾爆料王建华想选热巴杨超越",
+      "hot": 10546000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BC%8A%E6%9C%97%E5%BD%93%E5%B1%80%E6%9C%AA%E7%9B%B4%E6%8E%A5%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E4%BC%9A%E6%99%A4",
-      "cover": "./data/covers/178a3fbcdd094ba2.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%88%E8%85%BE%E7%88%86%E6%96%99%E7%8E%8B%E5%BB%BA%E5%8D%8E%E6%83%B3%E9%80%89%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A",
+      "cover": "./data/covers/938aad466d79d596.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 12,
-        "title": "伊朗当局未直接回应特朗普会晤",
-        "heat": "1035.4万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BC%8A%E6%9C%97%E5%BD%93%E5%B1%80%E6%9C%AA%E7%9B%B4%E6%8E%A5%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E4%BC%9A%E6%99%A4",
+        "title": "沈腾爆料王建华想选热巴杨超越",
+        "heat": "1054.6万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%88%E8%85%BE%E7%88%86%E6%96%99%E7%8E%8B%E5%BB%BA%E5%8D%8E%E6%83%B3%E9%80%89%E7%83%AD%E5%B7%B4%E6%9D%A8%E8%B6%85%E8%B6%8A",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "伊朗当局未直接回应特朗普会晤"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "沈腾爆料王建华想选热巴杨超越"
         }
       },
-      "summary": "伊朗当局未直接回应特朗普会晤",
-      "category": "其他"
+      "summary": "沈腾爆料王建华选角意向",
+      "category": "娱乐"
     },
     {
       "rank": 13,
-      "title": "孙怡在哈尔滨体验包粘豆包",
-      "hot": 10318000,
+      "title": "长春冰雪新天地开园倒计时",
+      "hot": 10505000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%AD%99%E6%80%A1%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E4%BD%93%E9%AA%8C%E5%8C%85%E7%B2%98%E8%B1%86%E5%8C%85",
-      "cover": "./data/covers/ce716f651a819454.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%98%A5%E5%86%B0%E9%9B%AA%E6%96%B0%E5%A4%A9%E5%9C%B0%E5%BC%80%E5%9B%AD%E5%80%92%E8%AE%A1%E6%97%B6",
+      "cover": "./data/covers/54d6ad905ac17c69.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 13,
-        "title": "孙怡在哈尔滨体验包粘豆包",
-        "heat": "1031.8万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%AD%99%E6%80%A1%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E4%BD%93%E9%AA%8C%E5%8C%85%E7%B2%98%E8%B1%86%E5%8C%85",
+        "title": "长春冰雪新天地开园倒计时",
+        "heat": "1050.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%95%BF%E6%98%A5%E5%86%B0%E9%9B%AA%E6%96%B0%E5%A4%A9%E5%9C%B0%E5%BC%80%E5%9B%AD%E5%80%92%E8%AE%A1%E6%97%B6",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "孙怡在哈尔滨体验包粘豆包"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "长春冰雪新天地开园倒计时"
         }
       },
-      "summary": "孙怡在哈尔滨体验包粘豆包",
-      "category": "娱乐"
+      "summary": "长春冰雪新天地开园倒计时",
+      "category": "生活"
     },
     {
       "rank": 14,
-      "title": "张杰连续四年举办跨年演唱会",
-      "hot": 10300000,
+      "title": "王者协助警方抓获外挂牟利团伙",
+      "hot": 10477000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BC%A0%E6%9D%B0%E8%BF%9E%E7%BB%AD%E5%9B%9B%E5%B9%B4%E4%B8%BE%E5%8A%9E%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cover": "./data/covers/75fbdbb91e03124d.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%8E%8B%E8%80%85%E5%8D%8F%E5%8A%A9%E8%AD%A6%E6%96%B9%E6%8A%93%E8%8E%B7%E5%A4%96%E6%8C%82%E7%89%9F%E5%88%A9%E5%9B%A2%E4%BC%99",
+      "cover": "./data/covers/0eae4de5c3576a09.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 14,
-        "title": "张杰连续四年举办跨年演唱会",
-        "heat": "1030万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BC%A0%E6%9D%B0%E8%BF%9E%E7%BB%AD%E5%9B%9B%E5%B9%B4%E4%B8%BE%E5%8A%9E%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "title": "王者协助警方抓获外挂牟利团伙",
+        "heat": "1047.7万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%8E%8B%E8%80%85%E5%8D%8F%E5%8A%A9%E8%AD%A6%E6%96%B9%E6%8A%93%E8%8E%B7%E5%A4%96%E6%8C%82%E7%89%9F%E5%88%A9%E5%9B%A2%E4%BC%99",
         "extra": {
           "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
           "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "张杰连续四年举办跨年演唱会"
+          "origin_id": "王者协助警方抓获外挂牟利团伙"
         }
       },
-      "summary": "张杰连续四年办跨年演唱会",
-      "category": "娱乐"
+      "summary": "王者协助警方抓获外挂团伙",
+      "category": "社会民生"
     },
     {
       "rank": 15,
-      "title": "冬天室温低于18℃血压易失控",
-      "hot": 10282000,
+      "title": "上海75岁阿姨低价卖掉千万房产",
+      "hot": 10453000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%86%AC%E5%A4%A9%E5%AE%A4%E6%B8%A9%E4%BD%8E%E4%BA%8E18%E2%84%83%E8%A1%80%E5%8E%8B%E6%98%93%E5%A4%B1%E6%8E%A7",
-      "cover": "./data/covers/eecc51db4819c7c6.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8A%E6%B5%B775%E5%B2%81%E9%98%BF%E5%A7%A8%E4%BD%8E%E4%BB%B7%E5%8D%96%E6%8E%89%E5%8D%83%E4%B8%87%E6%88%BF%E4%BA%A7",
+      "cover": "./data/covers/0c0d125faf8c5187.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 15,
-        "title": "冬天室温低于18℃血压易失控",
-        "heat": "1028.2万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%86%AC%E5%A4%A9%E5%AE%A4%E6%B8%A9%E4%BD%8E%E4%BA%8E18%E2%84%83%E8%A1%80%E5%8E%8B%E6%98%93%E5%A4%B1%E6%8E%A7",
+        "title": "上海75岁阿姨低价卖掉千万房产",
+        "heat": "1045.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8A%E6%B5%B775%E5%B2%81%E9%98%BF%E5%A7%A8%E4%BD%8E%E4%BB%B7%E5%8D%96%E6%8E%89%E5%8D%83%E4%B8%87%E6%88%BF%E4%BA%A7",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "冬天室温低于18℃血压易失控"
+          "origin_id": "上海75岁阿姨低价卖掉千万房产"
         }
       },
-      "summary": "室温低于18℃血压易失控",
-      "category": "生活"
+      "summary": "上海75岁阿姨低价卖千万房产",
+      "category": "社会民生"
     },
     {
       "rank": 16,
-      "title": "78年前的今天7名甲级战犯被绞死",
-      "hot": 10255000,
+      "title": "102岁老人每天120个俯卧撑",
+      "hot": 10424000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=78%E5%B9%B4%E5%89%8D%E7%9A%84%E4%BB%8A%E5%A4%A97%E5%90%8D%E7%94%B2%E7%BA%A7%E6%88%98%E7%8A%AF%E8%A2%AB%E7%BB%9E%E6%AD%BB",
-      "cover": "./data/covers/b0a44d9e8b75e763.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=102%E5%B2%81%E8%80%81%E4%BA%BA%E6%AF%8F%E5%A4%A9120%E4%B8%AA%E4%BF%AF%E5%8D%A7%E6%92%91",
+      "cover": "./data/covers/411d05565ee49849.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 16,
-        "title": "78年前的今天7名甲级战犯被绞死",
-        "heat": "1025.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=78%E5%B9%B4%E5%89%8D%E7%9A%84%E4%BB%8A%E5%A4%A97%E5%90%8D%E7%94%B2%E7%BA%A7%E6%88%98%E7%8A%AF%E8%A2%AB%E7%BB%9E%E6%AD%BB",
+        "title": "102岁老人每天120个俯卧撑",
+        "heat": "1042.4万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=102%E5%B2%81%E8%80%81%E4%BA%BA%E6%AF%8F%E5%A4%A9120%E4%B8%AA%E4%BF%AF%E5%8D%A7%E6%92%91",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "78年前的今天7名甲级战犯被绞死"
+          "origin_id": "102岁老人每天120个俯卧撑"
         }
       },
-      "summary": "78年前7名甲级战犯被绞死",
-      "category": "其他"
+      "summary": "102岁老人每天做120个俯卧撑",
+      "category": "社会民生"
     },
     {
       "rank": 17,
-      "title": "国际空间站冷却系统发生故障",
-      "hot": 10231000,
+      "title": "一口冻土豆拼出万里山河安",
+      "hot": 10398000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99%E5%86%B7%E5%8D%B4%E7%B3%BB%E7%BB%9F%E5%8F%91%E7%94%9F%E6%95%85%E9%9A%9C",
-      "cover": "./data/covers/8f1b1b902d7ea1c2.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%80%E5%8F%A3%E5%86%BB%E5%9C%9F%E8%B1%86%E6%8B%BC%E5%87%BA%E4%B8%87%E9%87%8C%E5%B1%B1%E6%B2%B3%E5%AE%89",
+      "cover": "./data/covers/a80882e80d1cd30c.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 17,
-        "title": "国际空间站冷却系统发生故障",
-        "heat": "1023.1万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%9B%BD%E9%99%85%E7%A9%BA%E9%97%B4%E7%AB%99%E5%86%B7%E5%8D%B4%E7%B3%BB%E7%BB%9F%E5%8F%91%E7%94%9F%E6%95%85%E9%9A%9C",
+        "title": "一口冻土豆拼出万里山河安",
+        "heat": "1039.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%80%E5%8F%A3%E5%86%BB%E5%9C%9F%E8%B1%86%E6%8B%BC%E5%87%BA%E4%B8%87%E9%87%8C%E5%B1%B1%E6%B2%B3%E5%AE%89",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "国际空间站冷却系统发生故障"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "一口冻土豆拼出万里山河安"
         }
       },
-      "summary": "国际空间站冷却系统故障",
-      "category": "科技"
+      "summary": "冻土豆拼出万里山河安",
+      "category": "社会民生"
     },
     {
       "rank": 18,
-      "title": "医生建议鞋子隔天换着穿",
-      "hot": 10206000,
+      "title": "紫色大丽花 女霸总沦陷小狼狗",
+      "hot": 10375000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8C%BB%E7%94%9F%E5%BB%BA%E8%AE%AE%E9%9E%8B%E5%AD%90%E9%9A%94%E5%A4%A9%E6%8D%A2%E7%9D%80%E7%A9%BF",
-      "cover": "./data/covers/b4c0b68c1c69df8f.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1+%E5%A5%B3%E9%9C%B8%E6%80%BB%E6%B2%A6%E9%99%B7%E5%B0%8F%E7%8B%BC%E7%8B%97",
+      "cover": "./data/covers/0c1615a115e440fc.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 18,
-        "title": "医生建议鞋子隔天换着穿",
-        "heat": "1020.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8C%BB%E7%94%9F%E5%BB%BA%E8%AE%AE%E9%9E%8B%E5%AD%90%E9%9A%94%E5%A4%A9%E6%8D%A2%E7%9D%80%E7%A9%BF",
+        "title": "紫色大丽花 女霸总沦陷小狼狗",
+        "heat": "1037.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1+%E5%A5%B3%E9%9C%B8%E6%80%BB%E6%B2%A6%E9%99%B7%E5%B0%8F%E7%8B%BC%E7%8B%97",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "医生建议鞋子隔天换着穿"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "紫色大丽花 女霸总沦陷小狼狗"
         }
       },
-      "summary": "医生建议鞋子隔天换着穿",
-      "category": "生活"
+      "summary": "紫色大丽花女霸总沦陷小狼狗",
+      "category": "娱乐"
     },
     {
       "rank": 19,
-      "title": "小熊猫打架输了咬游客一家",
-      "hot": 10180000,
+      "title": "请你抱着我创意手势舞",
+      "hot": 10363000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B0%8F%E7%86%8A%E7%8C%AB%E6%89%93%E6%9E%B6%E8%BE%93%E4%BA%86%E5%92%AC%E6%B8%B8%E5%AE%A2%E4%B8%80%E5%AE%B6",
-      "cover": "./data/covers/99994b08cfedad20.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%AF%B7%E4%BD%A0%E6%8A%B1%E7%9D%80%E6%88%91%E5%88%9B%E6%84%8F%E6%89%8B%E5%8A%BF%E8%88%9E",
+      "cover": "./data/covers/e1fde82f011a85e8.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 19,
-        "title": "小熊猫打架输了咬游客一家",
-        "heat": "1018万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B0%8F%E7%86%8A%E7%8C%AB%E6%89%93%E6%9E%B6%E8%BE%93%E4%BA%86%E5%92%AC%E6%B8%B8%E5%AE%A2%E4%B8%80%E5%AE%B6",
+        "title": "请你抱着我创意手势舞",
+        "heat": "1036.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%AF%B7%E4%BD%A0%E6%8A%B1%E7%9D%80%E6%88%91%E5%88%9B%E6%84%8F%E6%89%8B%E5%8A%BF%E8%88%9E",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "小熊猫打架输了咬游客一家"
+          "origin_id": "请你抱着我创意手势舞"
         }
       },
-      "summary": "小熊猫打架输了咬游客一家",
-      "category": "社会民生"
+      "summary": "请你抱着我创意手势舞走红",
+      "category": "娱乐"
     },
     {
       "rank": 20,
-      "title": "日本教师性暴力受处分人数创新高",
-      "hot": 10135000,
+      "title": "2027年现房销售将有序推进",
+      "hot": 10351000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%A5%E6%9C%AC%E6%95%99%E5%B8%88%E6%80%A7%E6%9A%B4%E5%8A%9B%E5%8F%97%E5%A4%84%E5%88%86%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98",
-      "cover": "./data/covers/e89b74f7b415e860.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=2027%E5%B9%B4%E7%8E%B0%E6%88%BF%E9%94%80%E5%94%AE%E5%B0%86%E6%9C%89%E5%BA%8F%E6%8E%A8%E8%BF%9B",
+      "cover": "./data/covers/facdf037d3caa9d7.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 20,
-        "title": "日本教师性暴力受处分人数创新高",
-        "heat": "1013.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%A5%E6%9C%AC%E6%95%99%E5%B8%88%E6%80%A7%E6%9A%B4%E5%8A%9B%E5%8F%97%E5%A4%84%E5%88%86%E4%BA%BA%E6%95%B0%E5%88%9B%E6%96%B0%E9%AB%98",
+        "title": "2027年现房销售将有序推进",
+        "heat": "1035.1万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=2027%E5%B9%B4%E7%8E%B0%E6%88%BF%E9%94%80%E5%94%AE%E5%B0%86%E6%9C%89%E5%BA%8F%E6%8E%A8%E8%BF%9B",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "日本教师性暴力受处分人数创新高"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "2027年现房销售将有序推进"
         }
       },
-      "summary": "日本教师性暴力处分创新高",
-      "category": "社会民生"
+      "summary": "2027年现房销售将有序推进",
+      "category": "财经"
     },
     {
       "rank": 21,
-      "title": "冬季咳嗽试试香油蜂蜜水",
-      "hot": 10111000,
+      "title": "芬兰空军击落不明飞行物",
+      "hot": 10331000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%86%AC%E5%AD%A3%E5%92%B3%E5%97%BD%E8%AF%95%E8%AF%95%E9%A6%99%E6%B2%B9%E8%9C%82%E8%9C%9C%E6%B0%B4",
-      "cover": "./data/covers/1254f56d5c2e83d0.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%8A%AC%E5%85%B0%E7%A9%BA%E5%86%9B%E5%87%BB%E8%90%BD%E4%B8%8D%E6%98%8E%E9%A3%9E%E8%A1%8C%E7%89%A9",
+      "cover": "./data/covers/947163f45a60d7fc.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 21,
-        "title": "冬季咳嗽试试香油蜂蜜水",
-        "heat": "1011.1万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%86%AC%E5%AD%A3%E5%92%B3%E5%97%BD%E8%AF%95%E8%AF%95%E9%A6%99%E6%B2%B9%E8%9C%82%E8%9C%9C%E6%B0%B4",
+        "title": "芬兰空军击落不明飞行物",
+        "heat": "1033.1万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%8A%AC%E5%85%B0%E7%A9%BA%E5%86%9B%E5%87%BB%E8%90%BD%E4%B8%8D%E6%98%8E%E9%A3%9E%E8%A1%8C%E7%89%A9",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "冬季咳嗽试试香油蜂蜜水"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "芬兰空军击落不明飞行物"
         }
       },
-      "summary": "冬季咳嗽试试香油蜂蜜水",
-      "category": "生活"
+      "summary": "芬兰空军击落不明飞行物",
+      "category": "其他"
     },
     {
       "rank": 22,
-      "title": "数据赋能服务业16条举措发布",
-      "hot": 10063000,
+      "title": "心诉徐检为优秀徒弟骄傲",
+      "hot": 10304000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%95%B0%E6%8D%AE%E8%B5%8B%E8%83%BD%E6%9C%8D%E5%8A%A1%E4%B8%9A16%E6%9D%A1%E4%B8%BE%E6%8E%AA%E5%8F%91%E5%B8%83",
-      "cover": "./data/covers/53e104b08eb52234.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BF%83%E8%AF%89%E5%BE%90%E6%A3%80%E4%B8%BA%E4%BC%98%E7%A7%80%E5%BE%92%E5%BC%9F%E9%AA%84%E5%82%B2",
+      "cover": "./data/covers/146f1d0e297e24a6.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 22,
-        "title": "数据赋能服务业16条举措发布",
-        "heat": "1006.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%95%B0%E6%8D%AE%E8%B5%8B%E8%83%BD%E6%9C%8D%E5%8A%A1%E4%B8%9A16%E6%9D%A1%E4%B8%BE%E6%8E%AA%E5%8F%91%E5%B8%83",
+        "title": "心诉徐检为优秀徒弟骄傲",
+        "heat": "1030.4万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BF%83%E8%AF%89%E5%BE%90%E6%A3%80%E4%B8%BA%E4%BC%98%E7%A7%80%E5%BE%92%E5%BC%9F%E9%AA%84%E5%82%B2",
         "extra": {
           "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
           "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "数据赋能服务业16条举措发布"
+          "origin_id": "心诉徐检为优秀徒弟骄傲"
         }
       },
-      "summary": "数据赋能服务业16条举措发布",
-      "category": "财经"
+      "summary": "心诉徐检为优秀徒弟骄傲",
+      "category": "娱乐"
     },
     {
       "rank": 23,
-      "title": "哈尔滨交警讲雾天行车三宝",
-      "hot": 10042000,
+      "title": "女子11年前农村结婚照走红",
+      "hot": 10276000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%93%88%E5%B0%94%E6%BB%A8%E4%BA%A4%E8%AD%A6%E8%AE%B2%E9%9B%BE%E5%A4%A9%E8%A1%8C%E8%BD%A6%E4%B8%89%E5%AE%9D",
-      "cover": "./data/covers/3f96bfc366aa46a9.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%9011%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E8%B5%B0%E7%BA%A2",
+      "cover": "./data/covers/e9d9d2b37a5c7998.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 23,
-        "title": "哈尔滨交警讲雾天行车三宝",
-        "heat": "1004.2万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%93%88%E5%B0%94%E6%BB%A8%E4%BA%A4%E8%AD%A6%E8%AE%B2%E9%9B%BE%E5%A4%A9%E8%A1%8C%E8%BD%A6%E4%B8%89%E5%AE%9D",
+        "title": "女子11年前农村结婚照走红",
+        "heat": "1027.6万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%9011%E5%B9%B4%E5%89%8D%E5%86%9C%E6%9D%91%E7%BB%93%E5%A9%9A%E7%85%A7%E8%B5%B0%E7%BA%A2",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "哈尔滨交警讲雾天行车三宝"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "女子11年前农村结婚照走红"
         }
       },
-      "summary": "哈尔滨交警讲雾天行车三宝",
+      "summary": "女子11年前农村结婚照走红",
       "category": "社会民生"
     },
     {
       "rank": 24,
-      "title": "毛主席纪念堂12月26日开放公告",
-      "hot": 10015000,
+      "title": "可以预约和你一起跨年吗",
+      "hot": 10263000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%BA%AA%E5%BF%B5%E5%A0%8212%E6%9C%8826%E6%97%A5%E5%BC%80%E6%94%BE%E5%85%AC%E5%91%8A",
-      "cover": "./data/covers/ef61596323bc91ff.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%AF%E4%BB%A5%E9%A2%84%E7%BA%A6%E5%92%8C%E4%BD%A0%E4%B8%80%E8%B5%B7%E8%B7%A8%E5%B9%B4%E5%90%97",
+      "cover": "./data/covers/08e32b8b21f6a10c.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 24,
-        "title": "毛主席纪念堂12月26日开放公告",
-        "heat": "1001.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%BA%AA%E5%BF%B5%E5%A0%8212%E6%9C%8826%E6%97%A5%E5%BC%80%E6%94%BE%E5%85%AC%E5%91%8A",
+        "title": "可以预约和你一起跨年吗",
+        "heat": "1026.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%AF%E4%BB%A5%E9%A2%84%E7%BA%A6%E5%92%8C%E4%BD%A0%E4%B8%80%E8%B5%B7%E8%B7%A8%E5%B9%B4%E5%90%97",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "毛主席纪念堂12月26日开放公告"
+          "origin_id": "可以预约和你一起跨年吗"
         }
       },
-      "summary": "毛主席纪念堂12月26日开放",
-      "category": "其他"
+      "summary": "可以预约和你一起跨年吗",
+      "category": "生活"
     },
     {
       "rank": 25,
-      "title": "无业丈夫躺平逼妻生三胎",
-      "hot": 9993000,
+      "title": "我的年度手工封神作品",
+      "hot": 10249000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%A0%E4%B8%9A%E4%B8%88%E5%A4%AB%E8%BA%BA%E5%B9%B3%E9%80%BC%E5%A6%BB%E7%94%9F%E4%B8%89%E8%83%8E",
-      "cover": "./data/covers/2505a6a432397d25.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%89%8B%E5%B7%A5%E5%B0%81%E7%A5%9E%E4%BD%9C%E5%93%81",
+      "cover": "./data/covers/a15f269f04b9d94a.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 25,
-        "title": "无业丈夫躺平逼妻生三胎",
-        "heat": "999.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%A0%E4%B8%9A%E4%B8%88%E5%A4%AB%E8%BA%BA%E5%B9%B3%E9%80%BC%E5%A6%BB%E7%94%9F%E4%B8%89%E8%83%8E",
+        "title": "我的年度手工封神作品",
+        "heat": "1024.9万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E6%89%8B%E5%B7%A5%E5%B0%81%E7%A5%9E%E4%BD%9C%E5%93%81",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "无业丈夫躺平逼妻生三胎"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_exclusive3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_exclusive3x.png",
+          "origin_id": "我的年度手工封神作品"
         }
       },
-      "summary": "无业丈夫躺平逼妻生三胎",
-      "category": "社会民生"
+      "summary": "我的年度手工封神作品",
+      "category": "生活"
     },
     {
       "rank": 26,
-      "title": "老铁调出酒鬼女神同款酒",
-      "hot": 9965000,
+      "title": "8岁小女孩每天睡前要被捶一顿",
+      "hot": 10227000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%80%81%E9%93%81%E8%B0%83%E5%87%BA%E9%85%92%E9%AC%BC%E5%A5%B3%E7%A5%9E%E5%90%8C%E6%AC%BE%E9%85%92",
-      "cover": "./data/covers/3c43dd7ea543c490.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=8%E5%B2%81%E5%B0%8F%E5%A5%B3%E5%AD%A9%E6%AF%8F%E5%A4%A9%E7%9D%A1%E5%89%8D%E8%A6%81%E8%A2%AB%E6%8D%B6%E4%B8%80%E9%A1%BF",
+      "cover": "./data/covers/493e5decb1e5777d.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 26,
-        "title": "老铁调出酒鬼女神同款酒",
-        "heat": "996.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%80%81%E9%93%81%E8%B0%83%E5%87%BA%E9%85%92%E9%AC%BC%E5%A5%B3%E7%A5%9E%E5%90%8C%E6%AC%BE%E9%85%92",
+        "title": "8岁小女孩每天睡前要被捶一顿",
+        "heat": "1022.7万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=8%E5%B2%81%E5%B0%8F%E5%A5%B3%E5%AD%A9%E6%AF%8F%E5%A4%A9%E7%9D%A1%E5%89%8D%E8%A6%81%E8%A2%AB%E6%8D%B6%E4%B8%80%E9%A1%BF",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "老铁调出酒鬼女神同款酒"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "8岁小女孩每天睡前要被捶一顿"
         }
       },
-      "summary": "老铁调出酒鬼女神同款酒",
-      "category": "生活"
+      "summary": "8岁女孩每天睡前要被捶一顿",
+      "category": "社会民生"
     },
     {
       "rank": 27,
-      "title": "女子穿单薄的衣服在湖边坐了很久",
-      "hot": 9945000,
+      "title": "韩国电池业10余家企业破产",
+      "hot": 10203000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%95%E8%96%84%E7%9A%84%E8%A1%A3%E6%9C%8D%E5%9C%A8%E6%B9%96%E8%BE%B9%E5%9D%90%E4%BA%86%E5%BE%88%E4%B9%85",
-      "cover": "./data/covers/9e40a7b7b92a9936.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9F%A9%E5%9B%BD%E7%94%B5%E6%B1%A0%E4%B8%9A10%E4%BD%99%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%A0%B4%E4%BA%A7",
+      "cover": "./data/covers/2d6e5ca9dae18917.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 27,
-        "title": "女子穿单薄的衣服在湖边坐了很久",
-        "heat": "994.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%90%E7%A9%BF%E5%8D%95%E8%96%84%E7%9A%84%E8%A1%A3%E6%9C%8D%E5%9C%A8%E6%B9%96%E8%BE%B9%E5%9D%90%E4%BA%86%E5%BE%88%E4%B9%85",
+        "title": "韩国电池业10余家企业破产",
+        "heat": "1020.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9F%A9%E5%9B%BD%E7%94%B5%E6%B1%A0%E4%B8%9A10%E4%BD%99%E5%AE%B6%E4%BC%81%E4%B8%9A%E7%A0%B4%E4%BA%A7",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "女子穿单薄的衣服在湖边坐了很久"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "韩国电池业10余家企业破产"
         }
       },
-      "summary": "女子穿单薄衣服湖边久坐",
-      "category": "社会民生"
+      "summary": "韩国电池业10余家企业破产",
+      "category": "财经"
     },
     {
       "rank": 28,
-      "title": "中国女数学家王虹再获国际大奖",
-      "hot": 9924000,
+      "title": "2026这些喝彩见证向上的中国",
+      "hot": 10148000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%8E%8B%E8%99%B9%E5%86%8D%E8%8E%B7%E5%9B%BD%E9%99%85%E5%A4%A7%E5%A5%96",
-      "cover": "./data/covers/a2585f9439387556.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=2026%E8%BF%99%E4%BA%9B%E5%96%9D%E5%BD%A9%E8%A7%81%E8%AF%81%E5%90%91%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD",
+      "cover": "./data/covers/1b1142a712ea6475.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 28,
-        "title": "中国女数学家王虹再获国际大奖",
-        "heat": "992.4万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%8E%8B%E8%99%B9%E5%86%8D%E8%8E%B7%E5%9B%BD%E9%99%85%E5%A4%A7%E5%A5%96",
+        "title": "2026这些喝彩见证向上的中国",
+        "heat": "1014.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=2026%E8%BF%99%E4%BA%9B%E5%96%9D%E5%BD%A9%E8%A7%81%E8%AF%81%E5%90%91%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "中国女数学家王虹再获国际大奖"
+          "origin_id": "2026这些喝彩见证向上的中国"
         }
       },
-      "summary": "女数学家王虹再获国际大奖",
-      "category": "科技"
+      "summary": "2026这些喝彩见证向上的中国",
+      "category": "社会民生"
     },
     {
       "rank": 29,
-      "title": "我们生活在南京官宣马嘉祺张子枫",
-      "hot": 9899000,
+      "title": "把食物拉过来一口吃掉",
+      "hot": 10133000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E4%BB%AC%E7%94%9F%E6%B4%BB%E5%9C%A8%E5%8D%97%E4%BA%AC%E5%AE%98%E5%AE%A3%E9%A9%AC%E5%98%89%E7%A5%BA%E5%BC%A0%E5%AD%90%E6%9E%AB",
-      "cover": "./data/covers/130dae0f8ba9e6aa.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%8A%8A%E9%A3%9F%E7%89%A9%E6%8B%89%E8%BF%87%E6%9D%A5%E4%B8%80%E5%8F%A3%E5%90%83%E6%8E%89",
+      "cover": "./data/covers/4400ca9d547fdab1.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 29,
-        "title": "我们生活在南京官宣马嘉祺张子枫",
-        "heat": "989.9万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%88%91%E4%BB%AC%E7%94%9F%E6%B4%BB%E5%9C%A8%E5%8D%97%E4%BA%AC%E5%AE%98%E5%AE%A3%E9%A9%AC%E5%98%89%E7%A5%BA%E5%BC%A0%E5%AD%90%E6%9E%AB",
+        "title": "把食物拉过来一口吃掉",
+        "heat": "1013.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%8A%8A%E9%A3%9F%E7%89%A9%E6%8B%89%E8%BF%87%E6%9D%A5%E4%B8%80%E5%8F%A3%E5%90%83%E6%8E%89",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "我们生活在南京官宣马嘉祺张子枫"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "把食物拉过来一口吃掉"
         }
       },
-      "summary": "我们生活在南京官宣主演",
-      "category": "娱乐"
+      "summary": "把食物拉过来一口吃掉",
+      "category": "生活"
     },
     {
       "rank": 30,
-      "title": "王者伏鹤长安少年PV上线",
-      "hot": 9873000,
+      "title": "上海遇害富豪与嫌犯相识近30年",
+      "hot": 10118000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%8E%8B%E8%80%85%E4%BC%8F%E9%B9%A4%E9%95%BF%E5%AE%89%E5%B0%91%E5%B9%B4PV%E4%B8%8A%E7%BA%BF",
-      "cover": "./data/covers/41d5ea3353568ac6.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8A%E6%B5%B7%E9%81%87%E5%AE%B3%E5%AF%8C%E8%B1%AA%E4%B8%8E%E5%AB%8C%E7%8A%AF%E7%9B%B8%E8%AF%86%E8%BF%9130%E5%B9%B4",
+      "cover": "./data/covers/9b54f8c0393c1c59.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 30,
-        "title": "王者伏鹤长安少年PV上线",
-        "heat": "987.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%8E%8B%E8%80%85%E4%BC%8F%E9%B9%A4%E9%95%BF%E5%AE%89%E5%B0%91%E5%B9%B4PV%E4%B8%8A%E7%BA%BF",
+        "title": "上海遇害富豪与嫌犯相识近30年",
+        "heat": "1011.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8A%E6%B5%B7%E9%81%87%E5%AE%B3%E5%AF%8C%E8%B1%AA%E4%B8%8E%E5%AB%8C%E7%8A%AF%E7%9B%B8%E8%AF%86%E8%BF%9130%E5%B9%B4",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "王者伏鹤长安少年PV上线"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "上海遇害富豪与嫌犯相识近30年"
         }
       },
-      "summary": "王者伏鹤长安少年PV上线",
-      "category": "娱乐"
+      "summary": "上海遇害富豪与嫌犯相识近30年",
+      "category": "社会民生"
     },
     {
       "rank": 31,
-      "title": "河南60岁女子不吸烟却确诊肺癌",
-      "hot": 9850000,
+      "title": "女孩比螃蟹手势舞",
+      "hot": 10093000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%B3%E5%8D%9760%E5%B2%81%E5%A5%B3%E5%AD%90%E4%B8%8D%E5%90%B8%E7%83%9F%E5%8D%B4%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
-      "cover": "./data/covers/5d27fd793603ba78.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%A9%E6%AF%94%E8%9E%83%E8%9F%B9%E6%89%8B%E5%8A%BF%E8%88%9E",
+      "cover": "./data/covers/5a7f4aaa41030cfc.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 31,
-        "title": "河南60岁女子不吸烟却确诊肺癌",
-        "heat": "985万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%B3%E5%8D%9760%E5%B2%81%E5%A5%B3%E5%AD%90%E4%B8%8D%E5%90%B8%E7%83%9F%E5%8D%B4%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
+        "title": "女孩比螃蟹手势舞",
+        "heat": "1009.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%B3%E5%AD%A9%E6%AF%94%E8%9E%83%E8%9F%B9%E6%89%8B%E5%8A%BF%E8%88%9E",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "河南60岁女子不吸烟却确诊肺癌"
+          "origin_id": "女孩比螃蟹手势舞"
         }
       },
-      "summary": "60岁女子不吸烟确诊肺癌",
-      "category": "社会民生"
+      "summary": "女孩比螃蟹手势舞走红",
+      "category": "娱乐"
     },
     {
       "rank": 32,
-      "title": "当2026跨年夜开启爽文模式",
-      "hot": 9830000,
+      "title": "NexT1DE组合的舞台reaction",
+      "hot": 10067000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BD%932026%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%BC%80%E5%90%AF%E7%88%BD%E6%96%87%E6%A8%A1%E5%BC%8F",
-      "cover": "./data/covers/c04d74657c4aecf1.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=NexT1DE%E7%BB%84%E5%90%88%E7%9A%84%E8%88%9E%E5%8F%B0reaction",
+      "cover": "./data/covers/70346fc94d436ea7.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 32,
-        "title": "当2026跨年夜开启爽文模式",
-        "heat": "983万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%BD%932026%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%BC%80%E5%90%AF%E7%88%BD%E6%96%87%E6%A8%A1%E5%BC%8F",
+        "title": "NexT1DE组合的舞台reaction",
+        "heat": "1006.7万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=NexT1DE%E7%BB%84%E5%90%88%E7%9A%84%E8%88%9E%E5%8F%B0reaction",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "当2026跨年夜开启爽文模式"
+          "icon": "https://images.weserv.nl/?url=ty2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_exclusive3x.png",
+          "original_url": "https://ty2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_exclusive3x.png",
+          "origin_id": "NexT1DE组合的舞台reaction"
         }
       },
-      "summary": "2026跨年夜开启爽文模式",
+      "summary": "NexT1DE组合舞台反应引关注",
       "category": "娱乐"
     },
     {
       "rank": 33,
-      "title": "朝鲜：日本再次暴露危险侵略意图",
-      "hot": 9800000,
+      "title": "苏丹西部遭袭致16平民死亡",
+      "hot": 10040000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE",
-      "cover": "./data/covers/56bafeb3ca579f67.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%8B%8F%E4%B8%B9%E8%A5%BF%E9%83%A8%E9%81%AD%E8%A2%AD%E8%87%B416%E5%B9%B3%E6%B0%91%E6%AD%BB%E4%BA%A1",
+      "cover": "./data/covers/01337e2bd8ef1a13.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 33,
-        "title": "朝鲜：日本再次暴露危险侵略意图",
-        "heat": "980万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9C%9D%E9%B2%9C%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%86%8D%E6%AC%A1%E6%9A%B4%E9%9C%B2%E5%8D%B1%E9%99%A9%E4%BE%B5%E7%95%A5%E6%84%8F%E5%9B%BE",
+        "title": "苏丹西部遭袭致16平民死亡",
+        "heat": "1004万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%8B%8F%E4%B8%B9%E8%A5%BF%E9%83%A8%E9%81%AD%E8%A2%AD%E8%87%B416%E5%B9%B3%E6%B0%91%E6%AD%BB%E4%BA%A1",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "朝鲜：日本再次暴露危险侵略意图"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "苏丹西部遭袭致16平民死亡"
         }
       },
-      "summary": "朝鲜称日本暴露危险侵略意图",
-      "category": "其他"
+      "summary": "苏丹西部遭袭致16名平民死亡",
+      "category": "社会民生"
     },
     {
       "rank": 34,
-      "title": "养老金调整的重点方向明确了",
-      "hot": 9773000,
+      "title": "时间感知挑战",
+      "hot": 10029000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%85%BB%E8%80%81%E9%87%91%E8%B0%83%E6%95%B4%E7%9A%84%E9%87%8D%E7%82%B9%E6%96%B9%E5%90%91%E6%98%8E%E7%A1%AE%E4%BA%86",
-      "cover": "./data/covers/6d71fa9afbc3921c.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%B6%E9%97%B4%E6%84%9F%E7%9F%A5%E6%8C%91%E6%88%98",
+      "cover": "./data/covers/2ed3ba0f9dd7d37d.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 34,
-        "title": "养老金调整的重点方向明确了",
-        "heat": "977.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%85%BB%E8%80%81%E9%87%91%E8%B0%83%E6%95%B4%E7%9A%84%E9%87%8D%E7%82%B9%E6%96%B9%E5%90%91%E6%98%8E%E7%A1%AE%E4%BA%86",
+        "title": "时间感知挑战",
+        "heat": "1002.9万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%97%B6%E9%97%B4%E6%84%9F%E7%9F%A5%E6%8C%91%E6%88%98",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "养老金调整的重点方向明确了"
+          "origin_id": "时间感知挑战"
         }
       },
-      "summary": "养老金调整重点方向明确",
-      "category": "社会民生"
+      "summary": "时间感知挑战引发热议",
+      "category": "其他"
     },
     {
       "rank": 35,
-      "title": "贵州松桃一国企欠款超7年难执行",
-      "hot": 9753000,
+      "title": "两子非亲生男子前妻与堂哥有染",
+      "hot": 10019000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%B4%B5%E5%B7%9E%E6%9D%BE%E6%A1%83%E4%B8%80%E5%9B%BD%E4%BC%81%E6%AC%A0%E6%AC%BE%E8%B6%857%E5%B9%B4%E9%9A%BE%E6%89%A7%E8%A1%8C",
-      "cover": "./data/covers/6b9c6edccf8b9ae8.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%A4%E5%AD%90%E9%9D%9E%E4%BA%B2%E7%94%9F%E7%94%B7%E5%AD%90%E5%89%8D%E5%A6%BB%E4%B8%8E%E5%A0%82%E5%93%A5%E6%9C%89%E6%9F%93",
+      "cover": "./data/covers/3de08b51709068b8.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 35,
-        "title": "贵州松桃一国企欠款超7年难执行",
-        "heat": "975.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%B4%B5%E5%B7%9E%E6%9D%BE%E6%A1%83%E4%B8%80%E5%9B%BD%E4%BC%81%E6%AC%A0%E6%AC%BE%E8%B6%857%E5%B9%B4%E9%9A%BE%E6%89%A7%E8%A1%8C",
+        "title": "两子非亲生男子前妻与堂哥有染",
+        "heat": "1001.9万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%A4%E5%AD%90%E9%9D%9E%E4%BA%B2%E7%94%9F%E7%94%B7%E5%AD%90%E5%89%8D%E5%A6%BB%E4%B8%8E%E5%A0%82%E5%93%A5%E6%9C%89%E6%9F%93",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "贵州松桃一国企欠款超7年难执行"
+          "origin_id": "两子非亲生男子前妻与堂哥有染"
         }
       },
-      "summary": "贵州国企欠款超7年难执行",
+      "summary": "男子两子非亲生，前妻与堂哥有染",
       "category": "社会民生"
     },
     {
       "rank": 36,
-      "title": "BLG官宣Daeny续约两年",
-      "hot": 9729000,
+      "title": "山东流感以甲型H1N1为主",
+      "hot": 9995000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=BLG%E5%AE%98%E5%AE%A3Daeny%E7%BB%AD%E7%BA%A6%E4%B8%A4%E5%B9%B4",
-      "cover": "./data/covers/d011acb28955fb1f.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B1%B1%E4%B8%9C%E6%B5%81%E6%84%9F%E4%BB%A5%E7%94%B2%E5%9E%8BH1N1%E4%B8%BA%E4%B8%BB",
+      "cover": "./data/covers/9e13ae3d9db3558e.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 36,
-        "title": "BLG官宣Daeny续约两年",
-        "heat": "972.9万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=BLG%E5%AE%98%E5%AE%A3Daeny%E7%BB%AD%E7%BA%A6%E4%B8%A4%E5%B9%B4",
+        "title": "山东流感以甲型H1N1为主",
+        "heat": "999.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B1%B1%E4%B8%9C%E6%B5%81%E6%84%9F%E4%BB%A5%E7%94%B2%E5%9E%8BH1N1%E4%B8%BA%E4%B8%BB",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "BLG官宣Daeny续约两年"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "山东流感以甲型H1N1为主"
         }
       },
-      "summary": "BLG官宣Daeny续约两年",
-      "category": "娱乐"
+      "summary": "山东流感以甲型H1N1为主",
+      "category": "社会民生"
     },
     {
       "rank": 37,
-      "title": "湛江百富洋沉船3人遇难3人失联",
-      "hot": 9701000,
+      "title": "少将杨瑞杰任北京市委常委",
+      "hot": 9968000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B9%9B%E6%B1%9F%E7%99%BE%E5%AF%8C%E6%B4%8B%E6%B2%89%E8%88%B93%E4%BA%BA%E9%81%87%E9%9A%BE3%E4%BA%BA%E5%A4%B1%E8%81%94",
-      "cover": "./data/covers/703239879e2e6743.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B0%91%E5%B0%86%E6%9D%A8%E7%91%9E%E6%9D%B0%E4%BB%BB%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%B8%B8%E5%A7%94",
+      "cover": "./data/covers/30ee8cdcbbc98993.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 37,
-        "title": "湛江百富洋沉船3人遇难3人失联",
-        "heat": "970.1万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B9%9B%E6%B1%9F%E7%99%BE%E5%AF%8C%E6%B4%8B%E6%B2%89%E8%88%B93%E4%BA%BA%E9%81%87%E9%9A%BE3%E4%BA%BA%E5%A4%B1%E8%81%94",
+        "title": "少将杨瑞杰任北京市委常委",
+        "heat": "996.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B0%91%E5%B0%86%E6%9D%A8%E7%91%9E%E6%9D%B0%E4%BB%BB%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%B8%B8%E5%A7%94",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "湛江百富洋沉船3人遇难3人失联"
+          "origin_id": "少将杨瑞杰任北京市委常委"
         }
       },
-      "summary": "湛江沉船3人遇难3人失联",
+      "summary": "少将杨瑞杰任北京市委常委",
       "category": "社会民生"
     },
     {
       "rank": 38,
-      "title": "东方卫视跨年官宣第二波阵容",
-      "hot": 9676000,
+      "title": "沈腾夫妇与白敬亭聚餐被拍到",
+      "hot": 9945000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E5%AE%98%E5%AE%A3%E7%AC%AC%E4%BA%8C%E6%B3%A2%E9%98%B5%E5%AE%B9",
-      "cover": "./data/covers/29ef66ff452132ec.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%88%E8%85%BE%E5%A4%AB%E5%A6%87%E4%B8%8E%E7%99%BD%E6%95%AC%E4%BA%AD%E8%81%9A%E9%A4%90%E8%A2%AB%E6%8B%8D%E5%88%B0",
+      "cover": "./data/covers/0ff49ed9b565d97d.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 38,
-        "title": "东方卫视跨年官宣第二波阵容",
-        "heat": "967.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E5%AE%98%E5%AE%A3%E7%AC%AC%E4%BA%8C%E6%B3%A2%E9%98%B5%E5%AE%B9",
+        "title": "沈腾夫妇与白敬亭聚餐被拍到",
+        "heat": "994.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%B2%88%E8%85%BE%E5%A4%AB%E5%A6%87%E4%B8%8E%E7%99%BD%E6%95%AC%E4%BA%AD%E8%81%9A%E9%A4%90%E8%A2%AB%E6%8B%8D%E5%88%B0",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "东方卫视跨年官宣第二波阵容"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "沈腾夫妇与白敬亭聚餐被拍到"
         }
       },
-      "summary": "东方卫视跨年官宣二波阵容",
+      "summary": "沈腾夫妇与白敬亭聚餐被拍",
       "category": "娱乐"
     },
     {
       "rank": 39,
-      "title": "为何最强厄尔尼诺年寒潮这么多",
-      "hot": 9655000,
+      "title": "双胞胎姐妹案被告再发死亡威胁",
+      "hot": 9915000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%BA%E4%BD%95%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%B9%B4%E5%AF%92%E6%BD%AE%E8%BF%99%E4%B9%88%E5%A4%9A",
-      "cover": "./data/covers/ab6488c2c95e1d60.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A7%90%E5%A6%B9%E6%A1%88%E8%A2%AB%E5%91%8A%E5%86%8D%E5%8F%91%E6%AD%BB%E4%BA%A1%E5%A8%81%E8%83%81",
+      "cover": "./data/covers/e3f22e1cdcaa307a.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 39,
-        "title": "为何最强厄尔尼诺年寒潮这么多",
-        "heat": "965.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%BA%E4%BD%95%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%B9%B4%E5%AF%92%E6%BD%AE%E8%BF%99%E4%B9%88%E5%A4%9A",
+        "title": "双胞胎姐妹案被告再发死亡威胁",
+        "heat": "991.5万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8F%8C%E8%83%9E%E8%83%8E%E5%A7%90%E5%A6%B9%E6%A1%88%E8%A2%AB%E5%91%8A%E5%86%8D%E5%8F%91%E6%AD%BB%E4%BA%A1%E5%A8%81%E8%83%81",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "为何最强厄尔尼诺年寒潮这么多"
+          "origin_id": "双胞胎姐妹案被告再发死亡威胁"
         }
       },
-      "summary": "最强厄尔尼诺年寒潮频发原因",
+      "summary": "双胞胎姐妹案被告再发死亡威胁",
       "category": "社会民生"
     },
     {
       "rank": 40,
-      "title": "李乃文吐槽的是谁",
-      "hot": 9616000,
+      "title": "奇妙萌可大电影2定档1月1日",
+      "hot": 9888000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9D%8E%E4%B9%83%E6%96%87%E5%90%90%E6%A7%BD%E7%9A%84%E6%98%AF%E8%B0%81",
-      "cover": "./data/covers/34f2da41bf0e3381.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%87%E5%A6%99%E8%90%8C%E5%8F%AF%E5%A4%A7%E7%94%B5%E5%BD%B12%E5%AE%9A%E6%A1%A31%E6%9C%881%E6%97%A5",
+      "cover": "./data/covers/2eef4b345f7aefa7.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 40,
-        "title": "李乃文吐槽的是谁",
-        "heat": "961.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%9D%8E%E4%B9%83%E6%96%87%E5%90%90%E6%A7%BD%E7%9A%84%E6%98%AF%E8%B0%81",
+        "title": "奇妙萌可大电影2定档1月1日",
+        "heat": "988.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%A5%87%E5%A6%99%E8%90%8C%E5%8F%AF%E5%A4%A7%E7%94%B5%E5%BD%B12%E5%AE%9A%E6%A1%A31%E6%9C%881%E6%97%A5",
         "extra": {
-          "icon": null,
-          "original_url": null,
-          "origin_id": "李乃文吐槽的是谁"
+          "icon": "https://images.weserv.nl/?url=tx2.a.yximgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
+          "original_url": "https://tx2.a.yximgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
+          "origin_id": "奇妙萌可大电影2定档1月1日"
         }
       },
-      "summary": "李乃文吐槽对象引猜测",
+      "summary": "奇妙萌可大电影2定档1月1日",
       "category": "娱乐"
     },
     {
       "rank": 41,
-      "title": "33人团伙盗墓数月什么都没挖到",
-      "hot": 9577000,
+      "title": "爆炸化工厂5年前曾查出安全问题",
+      "hot": 9861000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=33%E4%BA%BA%E5%9B%A2%E4%BC%99%E7%9B%97%E5%A2%93%E6%95%B0%E6%9C%88%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E6%8C%96%E5%88%B0",
-      "cover": "./data/covers/4bd5af6591d6dcf4.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%825%E5%B9%B4%E5%89%8D%E6%9B%BE%E6%9F%A5%E5%87%BA%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98",
+      "cover": "./data/covers/f23cfa325ff66423.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 41,
-        "title": "33人团伙盗墓数月什么都没挖到",
-        "heat": "957.7万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=33%E4%BA%BA%E5%9B%A2%E4%BC%99%E7%9B%97%E5%A2%93%E6%95%B0%E6%9C%88%E4%BB%80%E4%B9%88%E9%83%BD%E6%B2%A1%E6%8C%96%E5%88%B0",
+        "title": "爆炸化工厂5年前曾查出安全问题",
+        "heat": "986.1万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%825%E5%B9%B4%E5%89%8D%E6%9B%BE%E6%9F%A5%E5%87%BA%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "33人团伙盗墓数月什么都没挖到"
+          "origin_id": "爆炸化工厂5年前曾查出安全问题"
         }
       },
-      "summary": "33人盗墓团伙数月一无所获",
+      "summary": "爆炸化工厂5年前曾查出安全问题",
       "category": "社会民生"
     },
     {
       "rank": 42,
-      "title": "拉齐奥2比1国米夺意超杯",
-      "hot": 9555000,
+      "title": "春晚羊年吉祥物竟是星星人",
+      "hot": 9833000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%8B%89%E9%BD%90%E5%A5%A52%E6%AF%941%E5%9B%BD%E7%B1%B3%E5%A4%BA%E6%84%8F%E8%B6%85%E6%9D%AF",
-      "cover": "./data/covers/d919ab6da158f694.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%98%A5%E6%99%9A%E7%BE%8A%E5%B9%B4%E5%90%89%E7%A5%A5%E7%89%A9%E7%AB%9F%E6%98%AF%E6%98%9F%E6%98%9F%E4%BA%BA",
+      "cover": "./data/covers/3618eeff6649e099.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 42,
-        "title": "拉齐奥2比1国米夺意超杯",
-        "heat": "955.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%8B%89%E9%BD%90%E5%A5%A52%E6%AF%941%E5%9B%BD%E7%B1%B3%E5%A4%BA%E6%84%8F%E8%B6%85%E6%9D%AF",
+        "title": "春晚羊年吉祥物竟是星星人",
+        "heat": "983.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%98%A5%E6%99%9A%E7%BE%8A%E5%B9%B4%E5%90%89%E7%A5%A5%E7%89%A9%E7%AB%9F%E6%98%AF%E6%98%9F%E6%98%9F%E4%BA%BA",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "拉齐奥2比1国米夺意超杯"
+          "origin_id": "春晚羊年吉祥物竟是星星人"
         }
       },
-      "summary": "拉齐奥2比1国米夺意超杯",
-      "category": "体育"
+      "summary": "春晚羊年吉祥物竟是星星人",
+      "category": "娱乐"
     },
     {
       "rank": 43,
-      "title": "中国驻沙特使馆发紧急提醒",
-      "hot": 9525000,
+      "title": "韩国3岁男童尿湿尿布被父虐死",
+      "hot": 9812000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E4%BD%BF%E9%A6%86%E5%8F%91%E7%B4%A7%E6%80%A5%E6%8F%90%E9%86%92",
-      "cover": "./data/covers/4435c80c1aee10a0.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9F%A9%E5%9B%BD3%E5%B2%81%E7%94%B7%E7%AB%A5%E5%B0%BF%E6%B9%BF%E5%B0%BF%E5%B8%83%E8%A2%AB%E7%88%B6%E8%99%90%E6%AD%BB",
+      "cover": "./data/covers/1a3beacec4fce5d1.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 43,
-        "title": "中国驻沙特使馆发紧急提醒",
-        "heat": "952.5万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E4%BD%BF%E9%A6%86%E5%8F%91%E7%B4%A7%E6%80%A5%E6%8F%90%E9%86%92",
+        "title": "韩国3岁男童尿湿尿布被父虐死",
+        "heat": "981.2万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%9F%A9%E5%9B%BD3%E5%B2%81%E7%94%B7%E7%AB%A5%E5%B0%BF%E6%B9%BF%E5%B0%BF%E5%B8%83%E8%A2%AB%E7%88%B6%E8%99%90%E6%AD%BB",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "中国驻沙特使馆发紧急提醒"
+          "origin_id": "韩国3岁男童尿湿尿布被父虐死"
         }
       },
-      "summary": "中国驻沙特使馆发紧急提醒",
+      "summary": "韩国3岁男童尿湿尿布被父虐死",
       "category": "社会民生"
     },
     {
       "rank": 44,
-      "title": "金包钨骗过光谱仪",
-      "hot": 9502000,
+      "title": "巴基斯坦空袭阿富汗双方说法不一",
+      "hot": 9788000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%87%91%E5%8C%85%E9%92%A8%E9%AA%97%E8%BF%87%E5%85%89%E8%B0%B1%E4%BB%AA",
-      "cover": "./data/covers/e3c8389038706473.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%A9%BA%E8%A2%AD%E9%98%BF%E5%AF%8C%E6%B1%97%E5%8F%8C%E6%96%B9%E8%AF%B4%E6%B3%95%E4%B8%8D%E4%B8%80",
+      "cover": "./data/covers/0da9363e48d7d7fa.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 44,
-        "title": "金包钨骗过光谱仪",
-        "heat": "950.2万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%87%91%E5%8C%85%E9%92%A8%E9%AA%97%E8%BF%87%E5%85%89%E8%B0%B1%E4%BB%AA",
+        "title": "巴基斯坦空袭阿富汗双方说法不一",
+        "heat": "978.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%A9%BA%E8%A2%AD%E9%98%BF%E5%AF%8C%E6%B1%97%E5%8F%8C%E6%96%B9%E8%AF%B4%E6%B3%95%E4%B8%8D%E4%B8%80",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "金包钨骗过光谱仪"
+          "origin_id": "巴基斯坦空袭阿富汗双方说法不一"
         }
       },
-      "summary": "金包钨骗过光谱仪",
-      "category": "科技"
+      "summary": "巴基斯坦空袭阿富汗双方说法不一",
+      "category": "其他"
     },
     {
       "rank": 45,
-      "title": "恒大海花岛将易主",
-      "hot": 9476000,
+      "title": "谢霆锋现身偶像刘德华演唱会",
+      "hot": 9763000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E6%81%92%E5%A4%A7%E6%B5%B7%E8%8A%B1%E5%B2%9B%E5%B0%86%E6%98%93%E4%B8%BB",
-      "cover": "./data/covers/a8f2680774293c9c.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E8%B0%A2%E9%9C%86%E9%94%8B%E7%8E%B0%E8%BA%AB%E5%81%B6%E5%83%8F%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cover": "./data/covers/432b96709f498cac.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 45,
-        "title": "恒大海花岛将易主",
-        "heat": "947.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E6%81%92%E5%A4%A7%E6%B5%B7%E8%8A%B1%E5%B2%9B%E5%B0%86%E6%98%93%E4%B8%BB",
+        "title": "谢霆锋现身偶像刘德华演唱会",
+        "heat": "976.3万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E8%B0%A2%E9%9C%86%E9%94%8B%E7%8E%B0%E8%BA%AB%E5%81%B6%E5%83%8F%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "恒大海花岛将易主"
+          "origin_id": "谢霆锋现身偶像刘德华演唱会"
         }
       },
-      "summary": "恒大海花岛将易主",
-      "category": "财经"
+      "summary": "谢霆锋现身偶像刘德华演唱会",
+      "category": "娱乐"
     },
     {
       "rank": 46,
-      "title": "东北烧烤200元吃2000串",
-      "hot": 9450000,
+      "title": "喜羊羊能上羊年春晚吗",
+      "hot": 9739000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%9C%E5%8C%97%E7%83%A7%E7%83%A4200%E5%85%83%E5%90%832000%E4%B8%B2",
-      "cover": "./data/covers/c98c3c2d5d79332b.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%83%BD%E4%B8%8A%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%90%97",
+      "cover": "./data/covers/e2e58f876ff2b63b.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 46,
-        "title": "东北烧烤200元吃2000串",
-        "heat": "945万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%9C%E5%8C%97%E7%83%A7%E7%83%A4200%E5%85%83%E5%90%832000%E4%B8%B2",
+        "title": "喜羊羊能上羊年春晚吗",
+        "heat": "973.9万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%83%BD%E4%B8%8A%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%90%97",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "东北烧烤200元吃2000串"
+          "origin_id": "喜羊羊能上羊年春晚吗"
         }
       },
-      "summary": "东北烧烤200元吃2000串",
-      "category": "生活"
+      "summary": "喜羊羊能否上羊年春晚引热议",
+      "category": "娱乐"
     },
     {
       "rank": 47,
-      "title": "不雅照敲诈信瞄准哪些群体",
-      "hot": 9426000,
+      "title": "俄罗斯大规模袭击乌克兰",
+      "hot": 9718000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8D%E9%9B%85%E7%85%A7%E6%95%B2%E8%AF%88%E4%BF%A1%E7%9E%84%E5%87%86%E5%93%AA%E4%BA%9B%E7%BE%A4%E4%BD%93",
-      "cover": "./data/covers/d28e8501139aed04.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BF%84%E7%BD%97%E6%96%AF%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB%E4%B9%8C%E5%85%8B%E5%85%B0",
+      "cover": "./data/covers/bb2b782e59199956.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 47,
-        "title": "不雅照敲诈信瞄准哪些群体",
-        "heat": "942.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%B8%8D%E9%9B%85%E7%85%A7%E6%95%B2%E8%AF%88%E4%BF%A1%E7%9E%84%E5%87%86%E5%93%AA%E4%BA%9B%E7%BE%A4%E4%BD%93",
+        "title": "俄罗斯大规模袭击乌克兰",
+        "heat": "971.8万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BF%84%E7%BD%97%E6%96%AF%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB%E4%B9%8C%E5%85%8B%E5%85%B0",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "不雅照敲诈信瞄准哪些群体"
+          "origin_id": "俄罗斯大规模袭击乌克兰"
         }
       },
-      "summary": "不雅照敲诈信瞄准群体分析",
-      "category": "社会民生"
+      "summary": "俄罗斯大规模袭击乌克兰",
+      "category": "其他"
     },
     {
       "rank": 48,
-      "title": "以色列学生竟称自己是纳粹",
-      "hot": 9403000,
+      "title": "高市被曝涉嫌违规接受政治捐款",
+      "hot": 9692000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BB%A5%E8%89%B2%E5%88%97%E5%AD%A6%E7%94%9F%E7%AB%9F%E7%A7%B0%E8%87%AA%E5%B7%B1%E6%98%AF%E7%BA%B3%E7%B2%B9",
-      "cover": "./data/covers/9cad5a4c79ce5ef5.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%AB%8C%E8%BF%9D%E8%A7%84%E6%8E%A5%E5%8F%97%E6%94%BF%E6%B2%BB%E6%8D%90%E6%AC%BE",
+      "cover": "./data/covers/399ebe563e65a2d4.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 48,
-        "title": "以色列学生竟称自己是纳粹",
-        "heat": "940.3万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E4%BB%A5%E8%89%B2%E5%88%97%E5%AD%A6%E7%94%9F%E7%AB%9F%E7%A7%B0%E8%87%AA%E5%B7%B1%E6%98%AF%E7%BA%B3%E7%B2%B9",
+        "title": "高市被曝涉嫌违规接受政治捐款",
+        "heat": "969.2万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%9B%9D%E6%B6%89%E5%AB%8C%E8%BF%9D%E8%A7%84%E6%8E%A5%E5%8F%97%E6%94%BF%E6%B2%BB%E6%8D%90%E6%AC%BE",
         "extra": {
-          "icon": "https://images.weserv.nl/?url=hw2.a.kwimgs.com%2Fudata%2Fpkg%2Fnebula-app%2Frank_tag_new3x.png",
-          "original_url": "https://hw2.a.kwimgs.com/udata/pkg/nebula-app/rank_tag_new3x.png",
-          "origin_id": "以色列学生竟称自己是纳粹"
+          "icon": null,
+          "original_url": null,
+          "origin_id": "高市被曝涉嫌违规接受政治捐款"
         }
       },
-      "summary": "以色列学生自称纳粹引争议",
+      "summary": "高市被曝涉嫌违规接受政治捐款",
       "category": "其他"
     },
     {
       "rank": 49,
-      "title": "麦克阿瑟叫嚣被志愿军打回老家",
-      "hot": 9396000,
+      "title": "半夜起床上厕所这个动作暗藏风险",
+      "hot": 9667000,
       "hotText": "",
-      "url": "https://www.kuaishou.com/search/video?searchKey=%E9%BA%A6%E5%85%8B%E9%98%BF%E7%91%9F%E5%8F%AB%E5%9A%A3%E8%A2%AB%E5%BF%97%E6%84%BF%E5%86%9B%E6%89%93%E5%9B%9E%E8%80%81%E5%AE%B6",
-      "cover": "./data/covers/cea96e4956076190.webp",
+      "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8D%8A%E5%A4%9C%E8%B5%B7%E5%BA%8A%E4%B8%8A%E5%8E%95%E6%89%80%E8%BF%99%E4%B8%AA%E5%8A%A8%E4%BD%9C%E6%9A%97%E8%97%8F%E9%A3%8E%E9%99%A9",
+      "cover": "./data/covers/a626b4a51d333fa4.webp",
       "source": "kuaishou",
       "sourceName": "快手",
       "raw": {
         "id": 49,
-        "title": "麦克阿瑟叫嚣被志愿军打回老家",
-        "heat": "939.6万",
-        "url": "https://www.kuaishou.com/search/video?searchKey=%E9%BA%A6%E5%85%8B%E9%98%BF%E7%91%9F%E5%8F%AB%E5%9A%A3%E8%A2%AB%E5%BF%97%E6%84%BF%E5%86%9B%E6%89%93%E5%9B%9E%E8%80%81%E5%AE%B6",
+        "title": "半夜起床上厕所这个动作暗藏风险",
+        "heat": "966.7万",
+        "url": "https://www.kuaishou.com/search/video?searchKey=%E5%8D%8A%E5%A4%9C%E8%B5%B7%E5%BA%8A%E4%B8%8A%E5%8E%95%E6%89%80%E8%BF%99%E4%B8%AA%E5%8A%A8%E4%BD%9C%E6%9A%97%E8%97%8F%E9%A3%8E%E9%99%A9",
         "extra": {
           "icon": null,
           "original_url": null,
-          "origin_id": "麦克阿瑟叫嚣被志愿军打回老家"
+          "origin_id": "半夜起床上厕所这个动作暗藏风险"
         }
       },
-      "summary": "麦克阿瑟被志愿军打回老家",
-      "category": "其他"
+      "summary": "半夜起床上厕所这个动作暗藏风险",
+      "category": "生活"
     }
   ],
   "error": "",
